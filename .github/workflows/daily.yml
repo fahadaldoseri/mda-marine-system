@@ -1,10 +1,13 @@
 # التشغيل اليومي بلا جلسة Claude (قرار فهد 2026-11-26).
 # الجدولة بأمر المالك 2026-11-28: 06:00 بتوقيت البحرين = 03:00 UTC. لا توقيت صيفي في البحرين.
-# cron: "0 3 * * *". تلغرام يبقى ملغى. النشر من الجدولة فقط إذا كان الحكم 0 أو 3.
-# 2026-11-28 09:28 البحرين: أمر المالك بتشغيل حقيقي ونشر لتاريخ 2026-11-28.
-# تلغرام ملغى بأمر المالك. لا إرسال.
+# cron: "0 3 * * *". تلغرام يبقى ملغى.
+# 2026-11-28 19:30 البحرين: أمر المالك بفصل الجلب عن الكتابة.
+# الجدولة تجلب المصادر وتحفظها في فرع fetch/D. لا نموذج، ولا كتابة، ولا نشر.
+# إن اكتمل الجلب بلا كاتب: سطر واحد «لا كاتب».
+# النشر اليدوي يبقى cloud_deliver على mda-bh.pages.dev، ومن ملفات الإجابة فقط، وفقط إذا كان الحكم 0 أو 3.
 # W010 تُشغَّل ببرومتها الكاملة. لا تقسيم. التقسيم ليس على هذا الفرع.
 # النشر فقط بحكم 0 أو 3.
+
 name: daily
 
 on:
@@ -45,7 +48,7 @@ jobs:
       BRAIN_DIR: /home/ubuntu/mda-marine-system/brain
       SITE_DIR: /home/ubuntu/mda-marine-system/site
       FALLBACK_DIR: /home/ubuntu/fallback
-      PUBLISH: ${{ github.event_name == 'schedule' || inputs.publish }}
+      PUBLISH: ${{ github.event_name == 'workflow_dispatch' && inputs.publish == true }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -71,26 +74,8 @@ jobs:
           git config --global user.name "seawatch-daily"
           git config --global user.email "seawatch-daily@users.noreply.github.com"
 
-      - name: النموذج المجاني (freellmapi) — اختياري
-        continue-on-error: true
-        env:
-          FREELLMAPI_GOOGLE_KEY: ${{ secrets.FREELLMAPI_GOOGLE_KEY }}
-          FREELLMAPI_GROQ_KEY: ${{ secrets.FREELLMAPI_GROQ_KEY }}
-          FREELLMAPI_OPENROUTER_KEY: ${{ secrets.FREELLMAPI_OPENROUTER_KEY }}
-          FREELLMAPI_CEREBRAS_KEY: ${{ secrets.FREELLMAPI_CEREBRAS_KEY }}
-          FREELLMAPI_MISTRAL_KEY: ${{ secrets.FREELLMAPI_MISTRAL_KEY }}
-          FREELLMAPI_NVIDIA_KEY: ${{ secrets.FREELLMAPI_NVIDIA_KEY }}
-          FREELLMAPI_COHERE_KEY: ${{ secrets.FREELLMAPI_COHERE_KEY }}
-          FREELLMAPI_CLOUDFLARE_KEY: ${{ secrets.FREELLMAPI_CLOUDFLARE_KEY }}
-          FREELLMAPI_ZHIPU_KEY: ${{ secrets.FREELLMAPI_ZHIPU_KEY }}
-          FREELLMAPI_AION_KEY: ${{ secrets.FREELLMAPI_AION_KEY }}
-          FREELLMAPI_MODELSCOPE_KEY: ${{ secrets.FREELLMAPI_MODELSCOPE_KEY }}
-          FREELLMAPI_SILICONFLOW_KEY: ${{ secrets.FREELLMAPI_SILICONFLOW_KEY }}
-        run: |
-          bash "$CANON/brain/tools/freellmapi_up.sh"
-          [ -f "$HOME/.freellmapi.env" ] || exit 0
-          cat "$HOME/.freellmapi.env" | sed -n 's/^export \(LLM_BASE_URL\|LLM_NODE\)=\(.*\)/\1=\2/p' >> "$GITHUB_ENV"
-          k=$(sed -n 's/^export LLM_API_KEY=//p' "$HOME/.freellmapi.env"); echo "::add-mask::$k"; echo "LLM_API_KEY=$k" >> "$GITHUB_ENV"
+      - name: لا نموذج للكتابة
+        run: echo "لا يُشغَّل نموذج الكتابة. الجدولة تجلب فقط، والكتابة من ملف إجابة وكيل حقيقي."
 
       - name: إجابات Claude الاحتياطية (إن وُجدت)
         working-directory: /home/ubuntu/mda-marine-system
@@ -141,7 +126,55 @@ jobs:
               print(k, v)
           PY
 
-      - name: الخط حتى G069 (خطوات الوكيل بالنموذج المجاني)
+      - name: جلب 06:00 بلا كتابة ولا نشر
+        if: github.event_name == 'schedule'
+        working-directory: /home/ubuntu/mda-marine-system/brain
+        run: |
+          set -euo pipefail
+          python3 tools/runbook.py run --date "$D" --only S000,S010,S015,S020,S030,S060
+          echo "لا كاتب"
+          echo "### لا كاتب" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: حفظ الجلب في فرع fetch/D بلا نشر
+        if: github.event_name == 'schedule' && success()
+        working-directory: /home/ubuntu/mda-marine-system
+        run: |
+          set -euo pipefail
+          python3 - "$D" << 'PY'
+          import os, sys, tarfile
+          date = sys.argv[1]
+          paths = [
+              f"brain/feeds/feeds-{date}.json",
+              f"brain/feeds/feeds-{date}.md",
+              f"brain/feeds/feeds-{date}.status.json",
+              f"brain/archive/originals/{date}",
+              f"brain/logs/runbook/{date}.jsonl",
+              f"brain/logs/runbook/{date}",
+          ]
+          existing = [p for p in paths if os.path.exists(p)]
+          if not existing:
+              print("لا مخرج جلب لحفظه")
+              raise SystemExit(0)
+          with tarfile.open("/tmp/fetch-out.tar", "w") as tar:
+              for path in existing:
+                  tar.add(path)
+          open("/tmp/fetch-has", "w", encoding="utf-8").write("\n".join(existing))
+          print("سيُحفظ:", " ".join(existing))
+          PY
+          if [ ! -f /tmp/fetch-has ]; then
+            exit 0
+          fi
+          git fetch -q origin main
+          git checkout -q -f -B "fetch/$D" origin/main
+          tar -xf /tmp/fetch-out.tar
+          git add -A brain/feeds brain/archive/originals brain/logs/runbook
+          python3 brain/validators/check_repo_secrets.py
+          git commit -q -m "جلب $D بلا كتابة ولا نشر" || exit 0
+          git push -q -f origin "fetch/$D"
+          echo "حُفظ الجلب: fetch/$D" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: الخط حتى G069 (ملفات الإجابة فقط، بلا نموذج)
+        if: github.event_name == 'workflow_dispatch'
         working-directory: /home/ubuntu/mda-marine-system/brain
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -150,8 +183,12 @@ jobs:
         run: |
           set +e
           AGENT_STEPS="${{ inputs.agent_steps || '8' }}"
-          echo "خطوات الوكيل: $AGENT_STEPS (1 = W010 فقط، بلا تقسيم)"
-          python3 tools/agent_write_llm.py --date "$D" --max-steps "$AGENT_STEPS" 2>&1 | tee /tmp/agent_loop.log; rc=${PIPESTATUS[0]}
+          echo "خطوات الوكيل: $AGENT_STEPS (ملفات الإجابة فقط)"
+          python3 tools/agent_write_llm.py --date "$D" --max-steps "$AGENT_STEPS" --answers-only 2>&1 | tee /tmp/agent_loop.log; rc=${PIPESTATUS[0]}
+          if [ "$rc" != 0 ]; then
+            echo "### لا كاتب" >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
           python3 tools/publish_verdict.py --date "$D"; v=$?
           echo "VERDICT=$v" >> "$GITHUB_ENV"
           echo "### حكم النشر $D: $v (خط $rc)" >> "$GITHUB_STEP_SUMMARY"

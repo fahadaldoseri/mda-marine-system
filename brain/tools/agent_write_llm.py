@@ -2,10 +2,12 @@
 """يكتب خطوات الوكيل (W010 وW030 وW020 وB004) بنموذج متوافق مع واجهة OpenAI بلا جلسة Claude.
 
 الاستعمال (من مجلد brain، مع BRAIN_DIR وSITE_DIR):
-  python3 tools/agent_write_llm.py --date D [--max-steps 8] [--tries 2]
+  python3 tools/agent_write_llm.py --date D [--max-steps 8] [--tries 2] [--answers-only]
 
 الحلقة: `runbook.py run` ← إن توقف عند خطوة وكيل (رمز 10) يُبنى البرومت نفسه الذي يطبعه المحرّك
-مع ملفات reads، ويُطلب من النموذج إرجاع ملفات writes المعلنة للخطوة فقط، ثم `runbook.py complete`.
+مع ملفات reads. مع --answers-only لا يُستدعى نموذج: تُقبل فقط ملفات الإجابة
+`FALLBACK_DIR/D/<خطوة>.answer.txt`، وإن غابت تُطبع «لا كاتب» ويتوقف بالرمز 2.
+بلا --answers-only يُطلب من النموذج إرجاع ملفات writes المعلنة للخطوة فقط، ثم `runbook.py complete`.
 إن رُفض الإتمام تُعاد المحاولة مع نص الرفض (حتى --tries)، ثم يتوقف بالرمز 2 ولا يتجاوز أي بوابة.
 
 المتغيرات: LLM_BASE_URL (مثال http://127.0.0.1:3001/v1 من freellmapi_up.sh) وLLM_API_KEY وLLM_MODEL (افتراضي auto).
@@ -30,6 +32,19 @@ import runbook  # noqa: E402
 
 MAX_FILE = 60_000  # حدّ كل ملف قراءة داخل البرومت (حرفًا)
 FILE_RE = re.compile(r"<<<\s*FILE:?[ \t]*([^\n>]+?)[ \t]*(?:>{1,3})?[ \t]*\r?\n(.*?)\r?\n[ \t]*<<<\s*END\s*>{0,3}[ \t]*(?=\r?\n|$)", re.S)
+NO_WRITER = object()
+
+
+def writer_text(step_id: str, date: str, answers_only: bool) -> str | None:
+    """نص ملف الإجابة إن وُجد. بلا ملف ومع answers_only: «لا كاتب» وNO_WRITER. وإلا None فيُستدعى النموذج."""
+    fb_dir = Path(os.environ.get("FALLBACK_DIR") or ROOT / "fallback") / date
+    answer = fb_dir / f"{step_id}.answer.txt"
+    if answer.is_file():
+        return answer.read_text(encoding="utf-8")
+    if answers_only:
+        print("لا كاتب")
+        return NO_WRITER
+    return None
 
 
 def sh(args: list[str]) -> subprocess.CompletedProcess:
@@ -322,6 +337,7 @@ def main() -> int:
     ap.add_argument("--date", required=True)
     ap.add_argument("--max-steps", type=int, default=8)
     ap.add_argument("--tries", type=int, default=2)
+    ap.add_argument("--answers-only", action="store_true")
     a = ap.parse_args()
     healed: list = []
     sys.path.insert(0, str(ROOT / "validators"))
@@ -339,10 +355,15 @@ def main() -> int:
         problems = ""
         fb_dir = Path(os.environ.get("FALLBACK_DIR") or ROOT / "fallback") / a.date
         answer = fb_dir / f"{s['id']}.answer.txt"
+        text = writer_text(s["id"], a.date, a.answers_only)
+        if text is NO_WRITER:
+            return 2
         for t in range(1, a.tries + 1):
-            print(f"▶ {s['id']}: محاولة {t} عبر " + ("إجابة Claude الاحتياطية" if answer.is_file() else "النموذج"))
+            print(f"▶ {s['id']}: محاولة {t} عبر " + ("إجابة الوكيل" if text is not None or answer.is_file() else "النموذج"))
             prompt = build_prompt(s, a.date, problems)
-            if answer.is_file():
+            if text is not None:
+                files = write_outputs(s, a.date, text)
+            elif answer.is_file():
                 files = write_outputs(s, a.date, answer.read_text(encoding="utf-8"))
             else:
                 time.sleep(int(os.environ.get("LLM_GAP_SECONDS", "20")))  # تخفيف حد الدقيقة للمزوّد المجاني

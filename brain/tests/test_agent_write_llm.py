@@ -21,3 +21,17 @@ def test_real_prompt_renders():
     s = next(x for x in m["steps"] if x["id"] == "W020")
     p = a.build_prompt(s, "2026-11-22", problems="سبب")
     assert "<<<FILE" in p and "web/meta/2026-11-22.json" in p and "سبب" in p
+
+
+def test_answers_only_without_file_does_not_call_a_model(tmp_path, monkeypatch, capsys):
+    monkeypatch.setenv("FALLBACK_DIR", str(tmp_path))
+    assert a.writer_text("W010", "2026-11-29", True) is a.NO_WRITER
+    assert capsys.readouterr().out.strip() == "لا كاتب"
+
+
+def test_answers_only_reads_the_agent_file(tmp_path, monkeypatch):
+    day = tmp_path / "2026-11-29"
+    day.mkdir()
+    (day / "W010.answer.txt").write_text("متن الوكيل", encoding="utf-8")
+    monkeypatch.setenv("FALLBACK_DIR", str(tmp_path))
+    assert a.writer_text("W010", "2026-11-29", True) == "متن الوكيل"
