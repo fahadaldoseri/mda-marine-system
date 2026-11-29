@@ -20,12 +20,13 @@
         "derived items without real content"
       ],
       "max_items": 12,
-      "note": "قرار المالك 2026-11-29: الحجب المزمن لحسابات X وتحدي Cloudflare وعطل 503 وكونا في الجلب السحابي عطل معروف يُفصح عنه ولا يوقف الخط. ما زاد على 12 مصدرًا متعذرًا يمنع التسليم. لا يُتجاوز الحجب.",
+      "note": "قرار المالك 2026-11-29 لهذا اليوم وحده: الحجب المزمن لحسابات X وتحدي Cloudflare وعطل 503 وكونا في الجلب السحابي عطل معروف يُفصح عنه ولا يوقف الخط. لا يُتجاوز الحجب.",
       "since": "2026-11-29",
-      "expires": "2026-12-31",
+      "expires": "2026-11-29",
+      "only_on": "2026-11-29",
       "fault_ref": "قرار المالك 2026-11-29",
-      "reason_ar_full": "تعذر جلب مصادر محجوبة أو متعذرة مؤقتًا من الشبكة السحابية — إعلان بقرار المالك 2026-11-29 · صالح حتى 2026-12-31",
-      "reason_en_full": "Blocked or temporarily unavailable sources could not be fetched from the cloud network — declared by the owner's decision on 2026-11-29 · valid until 2026-12-31"
+      "reason_ar_full": "تعذر جلب مصادر محجوبة أو متعذرة مؤقتًا من الشبكة السحابية — إعلان بقرار المالك 2026-11-29 · صالح ليوم 2026-11-29 وحده",
+      "reason_en_full": "Blocked or temporarily unavailable sources could not be fetched from the cloud network — declared by the owner's decision on 2026-11-29 · valid for 2026-11-29 only"
     },
     {
       "id": "owner-declared-2026-11-18-feeds",
@@ -129,9 +130,7 @@
         "tls",
         "reset",
         "refused",
-        "dns",
-        "503",
-        "service unavailable"
+        "dns"
       ],
       "max_items": 2,
       "note": "إن زاد العدد عن اثنين يصير نقصًا مؤثرًا ويمنع.",
