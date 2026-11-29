@@ -73,7 +73,7 @@ Today's file does not present a new official figure for the number of transiting
 | Whether the 29/11 mine headlines are true | UKMTO | It determines whether a mine risk exists in the strait. |
 Sources: 62 approved = 60 on the automatic path + 2 manual reference. Check: 49 succeeded. 11 unavailable: Al Arabiya, @bna_en, KUNA, @UK_MTO, @bahdiplomatic, @US5thFleet, @YemenResistanc1, @spokespersonyem, @CJFCSpox, @ERYANIM, @Yemenarmyeng. Manual reference: 2.
 Disclosed degraded run: status degraded. The failures are gCaptain and accounts on X. The UKMTO line that carried 225-26 succeeded.
-## Continuing Watch
+## Continuous Monitoring
 - Any update after 001 to warning 225-26 is watched, especially the ship's name and closure of the inquiry.
 - Any UKMTO line that mentions a mine in the Strait of Hormuz is watched.
 - The 25/11 reports and advisory 224-26 stay under watch until they leave the carry window.
