@@ -1,18 +1,18 @@
 # التشغيل اليومي بلا جلسة Claude (قرار فهد 2026-11-26).
-# الجدولة بأمر المالك 2026-11-28: 06:00 بتوقيت البحرين = 03:00 UTC. لا توقيت صيفي في البحرين.
-# cron: "0 3 * * *". تلغرام يبقى ملغى.
-# 2026-11-28 19:30 البحرين: أمر المالك بفصل الجلب عن الكتابة.
-# الجدولة تجلب المصادر وتحفظها في فرع fetch/D. لا نموذج، ولا كتابة، ولا نشر.
-# إن اكتمل الجلب بلا كاتب: سطر واحد «لا كاتب».
-# النشر اليدوي يبقى cloud_deliver على mda-bh.pages.dev، ومن ملفات الإجابة فقط، وفقط إذا كان الحكم 0 أو 3.
-# W010 تُشغَّل ببرومتها الكاملة. لا تقسيم. التقسيم ليس على هذا الفرع.
-# النشر فقط بحكم 0 أو 3.
+# 2026-11-29: إصلاح جذري. مؤقّت GitHub الواحد لم يشتغل (صفر تشغيل schedule).
+# النافذة: 03:00 UTC = 06:00 البحرين، وتعويض واحد 04:00 UTC إذا فاتت الأولى.
+# لا توقيت صيفي في البحرين. تلغرام يبقى ملغى.
+# الخط واحد للجدولة والتشغيل اليدوي: جلب ثم ملفات إجابة وكيل حقيقي ثم الحكم.
+# بلا ملف إجابة: «لا كاتب» ولا نشر. النموذج المجاني لا يُشغَّل.
+# النشر، من الجدولة أو من التشغيل اليدوي إذا طُلب، فقط إذا كان الحكم 0 أو 3.
+# W010 تُشغَّل ببرومتها الكاملة. لا تقسيم.
+
 
 name: daily
 
 on:
   schedule:
-    - cron: "0 3 * * *"
+    - cron: "0 3,4 * * *"
   workflow_dispatch:
     inputs:
       date:
@@ -48,22 +48,60 @@ jobs:
       BRAIN_DIR: /home/ubuntu/mda-marine-system/brain
       SITE_DIR: /home/ubuntu/mda-marine-system/site
       FALLBACK_DIR: /home/ubuntu/fallback
-      PUBLISH: ${{ github.event_name == 'workflow_dispatch' && inputs.publish == true }}
+      PUBLISH: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publish == true) }}
     steps:
+      - name: نافذة 06:00 البحرين أو تعويض 07:00
+        id: window
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "go=yes" >> "$GITHUB_OUTPUT"
+            echo "تشغيل يدوي"
+            exit 0
+          fi
+          H=$(date -u +%H)
+          if [ "$H" = "03" ]; then
+            echo "go=yes" >> "$GITHUB_OUTPUT"
+            echo "06:00 البحرين"
+            exit 0
+          fi
+          if [ "$H" = "04" ]; then
+            since="$(date -u +%F)T03:00:00Z"
+            n=$(gh run list --workflow daily.yml --limit 30 --json event,createdAt,conclusion,status \
+              --jq "[.[] | select(.event==\"schedule\" and .createdAt>=\"$since\" and (.conclusion==\"success\" or .status==\"in_progress\" or .status==\"queued\"))] | length")
+            if [ "${n:-0}" != "0" ]; then
+              echo "go=no" >> "$GITHUB_OUTPUT"
+              echo "التعويض غير لازم"
+              exit 0
+            fi
+            echo "go=yes" >> "$GITHUB_OUTPUT"
+            echo "فاتت 06:00. تعويض 07:00 البحرين"
+            exit 0
+          fi
+          echo "go=no" >> "$GITHUB_OUTPUT"
+          echo "خارج النافذة"
+
       - uses: actions/checkout@v4
+        if: steps.window.outputs.go == 'yes'
         with:
           fetch-depth: 1
       - uses: actions/setup-python@v5
+        if: steps.window.outputs.go == 'yes'
         with:
           python-version: "3.12"
       - uses: actions/setup-node@v4
+        if: steps.window.outputs.go == 'yes'
         with:
           node-version: "20"
 
       - name: التاريخ
+        if: steps.window.outputs.go == 'yes'
         run: echo "D=${{ inputs.date || '' }}" | sed 's/=$/='"$(date -u +%F)"'/' >> "$GITHUB_ENV"
 
       - name: حزم النظام والمسار القانوني
+        if: steps.window.outputs.go == 'yes'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq poppler-utils bubblewrap iproute2 libreoffice-writer-nogui >/dev/null
@@ -75,9 +113,11 @@ jobs:
           git config --global user.email "seawatch-daily@users.noreply.github.com"
 
       - name: لا نموذج للكتابة
-        run: echo "لا يُشغَّل نموذج الكتابة. الجدولة تجلب فقط، والكتابة من ملف إجابة وكيل حقيقي."
+        if: steps.window.outputs.go == 'yes'
+        run: echo "لا يُشغَّل نموذج الكتابة. الكتابة من ملف إجابة وكيل حقيقي، ثم الحكم."
 
       - name: إجابات Claude الاحتياطية (إن وُجدت)
+        if: steps.window.outputs.go == 'yes'
         working-directory: /home/ubuntu/mda-marine-system
         run: |
           mkdir -p "$FALLBACK_DIR/$D"
@@ -87,7 +127,7 @@ jobs:
           git archive HEAD "fallback-answers/$D" 2>/dev/null | tar -x -C "$FALLBACK_DIR/$D" --strip-components=2 && echo "استُعيدت إجابات من المستودع: $(ls "$FALLBACK_DIR/$D" | tr '\n' ' ')" || true
 
       - name: استئناف المخرجات المحفوظة بلا إعادة الكتابة
-        if: inputs.resume
+        if: steps.window.outputs.go == 'yes' && inputs.resume
         working-directory: /home/ubuntu/mda-marine-system
         run: |
           set -euo pipefail
@@ -126,17 +166,102 @@ jobs:
               print(k, v)
           PY
 
-      - name: جلب 06:00 بلا كتابة ولا نشر
-        if: github.event_name == 'schedule'
+      - name: الخط حتى G069 (ملفات الإجابة فقط، بلا نموذج)
+        if: steps.window.outputs.go == 'yes'
         working-directory: /home/ubuntu/mda-marine-system/brain
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL || 'claude-haiku-5-5' }}
+          LLM_MODEL: ${{ vars.LLM_MODEL || 'auto' }}
         run: |
-          set -euo pipefail
-          python3 tools/runbook.py run --date "$D" --only S000,S010,S015,S020,S030,S060
-          echo "لا كاتب"
-          echo "### لا كاتب" >> "$GITHUB_STEP_SUMMARY"
+          set +e
+          AGENT_STEPS="${{ inputs.agent_steps || '8' }}"
+          echo "خطوات الوكيل: $AGENT_STEPS (ملفات الإجابة فقط)"
+          python3 tools/agent_write_llm.py --date "$D" --max-steps "$AGENT_STEPS" --answers-only 2>&1 | tee /tmp/agent_loop.log; rc=${PIPESTATUS[0]}
+          if [ "$rc" != 0 ]; then
+            echo "### لا كاتب" >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          python3 tools/publish_verdict.py --date "$D"; v=$?
+          echo "VERDICT=$v" >> "$GITHUB_ENV"
+          echo "### حكم النشر $D: $v (خط $rc)" >> "$GITHUB_STEP_SUMMARY"
+          [ "$v" = 0 ] || [ "$v" = 3 ] || exit 1
 
-      - name: حفظ الجلب في فرع fetch/D بلا نشر
-        if: github.event_name == 'schedule' && success()
+      - name: حفظ برومت الخطوة الفاشلة للاحتياط (فرع fallback/D)
+        if: failure() && steps.window.outputs.go == 'yes'
+        working-directory: /home/ubuntu/mda-marine-system
+        run: |
+          ls "$FALLBACK_DIR/$D"/*.prompt.md >/dev/null 2>&1 || exit 0
+          mkdir -p "/tmp/fbsave" && cp "$FALLBACK_DIR/$D"/* /tmp/fbsave/
+          git fetch -q origin main
+          git checkout -q -f -B "fallback/$D" origin/main
+          mkdir -p "brain/fallback/$D" && cp /tmp/fbsave/* "brain/fallback/$D/"
+          git add -f "brain/fallback/$D"
+          git commit -q -m "برومت احتياطي $D" && git push -q -f origin "fallback/$D" && echo "حُفظ: fallback/$D"
+
+      - name: سجل freellmapi (عند الفشل فقط)
+        if: failure() && steps.window.outputs.go == 'yes'
+        run: |
+          for f in $(ls -t /home/ubuntu/mda-marine-system/brain/logs/runbook/$D/*.log 2>/dev/null | head -1); do echo "== آخر سجل خطوة: $f"; tail -n 25 "$f" | cut -c1-300; done
+          grep -hE "✘" /home/ubuntu/mda-marine-system/brain/logs/gate-$D/*.log 2>/dev/null | cut -c1-300 | head -30 || true
+          grep -E "▶|✘|⚠|✔" /tmp/agent_loop.log 2>/dev/null | cut -c1-260 | tail -30 || true
+          tail -n 12 "$HOME/freellmapi/server.log" 2>/dev/null | sed -E 's/(key|token|authorization)[^ ]*[ =:]+[^ ]+/\1=***/Ig' || true
+
+      - name: النشر على mda-bh.pages.dev
+        if: steps.window.outputs.go == 'yes' && env.PUBLISH == 'true'
+        working-directory: /home/ubuntu/mda-marine-system/brain
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          LIVE_TOKEN: ${{ secrets.SEAWATCH_LIVE_TOKEN }}
+        run: |
+          git config --global url."https://x-access-token:${LIVE_TOKEN}@github.com/fahadaldoseri/seawatch-live".insteadOf "https://github.com/fahadaldoseri/seawatch-live"
+          python3 tools/cloud_deliver.py --date "$D"
+          python3 tools/cloud_deliver.py --date "$D" --push
+          echo "نُشر: https://mda-bh.pages.dev/reports/$D" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: تلغرام ملغى بأمر المالك
+        if: steps.window.outputs.go == 'yes' && env.PUBLISH == 'true'
+        run: echo "تلغرام ملغى بأمر المالك 2026-11-28. لا إرسال."
+
+      - name: حفظ مخرجات اليوم في فرع daily/D وطلب دمج مسودة
+        if: always() && steps.window.outputs.go == 'yes' && env.PUBLISH == 'true'
+        working-directory: /home/ubuntu/mda-marine-system
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -f "brain/reports/$D-sectioned.md" ]; then
+            echo "لا تقرير في شجرة العمل. لا يُستبدل فرع daily/$D."
+            exit 0
+          fi
+          git add -A brain site/sources
+          git diff --cached --name-only --diff-filter=AMR -z | tar --null -T - -cf /tmp/daily-out.tar
+          git fetch -q origin main
+          git checkout -q -f -B "daily/$D" origin/main
+          tar -xf /tmp/daily-out.tar
+          git add -A brain site/sources
+          python3 brain/validators/check_repo_secrets.py || { echo "✘ فحص الأسرار منع الإيداع"; exit 1; }
+          git commit -q -m "تقرير $D: حكم ${VERDICT:-?} (تشغيل GitHub Actions)" || exit 0
+          git push -q -f origin "daily/$D"
+          gh pr view "daily/$D" >/dev/null 2>&1 || gh pr create --draft --base main --head "daily/$D" \
+            --title "تقرير $D (تشغيل آلي)" --body "حكم النشر: ${VERDICT:-?}. سجل التشغيل: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            || echo "::warning::تعذّر إنشاء طلب الدمج (إعداد Actions لا يسمح)؛ الفرع daily/$D محفوظ"
+
+      - name: سجلات التشغيل
+        if: always() && steps.window.outputs.go == 'yes'
+        uses: actions/upload-artifact@v4
+        with:
+          name: logs-${{ env.D }}
+          path: |
+            /home/ubuntu/mda-marine-system/brain/logs/runbook/
+            /home/ubuntu/mda-marine-system/brain/logs/gate-*/
+            /home/ubuntu/mda-marine-system/brain/logs/auto-heal/
+            /home/ubuntu/mda-marine-system/brain/logs/pipeline-*.json
+            /home/ubuntu/mda-marine-system/brain/logs/deliver-*.json
+            /home/ubuntu/mda-marine-system/brain/logs/publish-*-telegram.json
+          retention-days: 14
+
+      - name: حفظ الجلب في فرع fetch/D
+        if: always() && steps.window.outputs.go == 'yes' && github.event_name == 'schedule'
         working-directory: /home/ubuntu/mda-marine-system
         run: |
           set -euo pipefail
@@ -169,100 +294,6 @@ jobs:
           tar -xf /tmp/fetch-out.tar
           git add -A brain/feeds brain/archive/originals brain/logs/runbook
           python3 brain/validators/check_repo_secrets.py
-          git commit -q -m "جلب $D بلا كتابة ولا نشر" || exit 0
+          git commit -q -m "جلب $D" || exit 0
           git push -q -f origin "fetch/$D"
           echo "حُفظ الجلب: fetch/$D" >> "$GITHUB_STEP_SUMMARY"
-
-      - name: الخط حتى G069 (ملفات الإجابة فقط، بلا نموذج)
-        if: github.event_name == 'workflow_dispatch'
-        working-directory: /home/ubuntu/mda-marine-system/brain
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL || 'claude-haiku-5-5' }}
-          LLM_MODEL: ${{ vars.LLM_MODEL || 'auto' }}
-        run: |
-          set +e
-          AGENT_STEPS="${{ inputs.agent_steps || '8' }}"
-          echo "خطوات الوكيل: $AGENT_STEPS (ملفات الإجابة فقط)"
-          python3 tools/agent_write_llm.py --date "$D" --max-steps "$AGENT_STEPS" --answers-only 2>&1 | tee /tmp/agent_loop.log; rc=${PIPESTATUS[0]}
-          if [ "$rc" != 0 ]; then
-            echo "### لا كاتب" >> "$GITHUB_STEP_SUMMARY"
-            exit 1
-          fi
-          python3 tools/publish_verdict.py --date "$D"; v=$?
-          echo "VERDICT=$v" >> "$GITHUB_ENV"
-          echo "### حكم النشر $D: $v (خط $rc)" >> "$GITHUB_STEP_SUMMARY"
-          [ "$v" = 0 ] || [ "$v" = 3 ] || exit 1
-
-      - name: حفظ برومت الخطوة الفاشلة للاحتياط (فرع fallback/D)
-        if: failure()
-        working-directory: /home/ubuntu/mda-marine-system
-        run: |
-          ls "$FALLBACK_DIR/$D"/*.prompt.md >/dev/null 2>&1 || exit 0
-          mkdir -p "/tmp/fbsave" && cp "$FALLBACK_DIR/$D"/* /tmp/fbsave/
-          git fetch -q origin main
-          git checkout -q -f -B "fallback/$D" origin/main
-          mkdir -p "brain/fallback/$D" && cp /tmp/fbsave/* "brain/fallback/$D/"
-          git add -f "brain/fallback/$D"
-          git commit -q -m "برومت احتياطي $D" && git push -q -f origin "fallback/$D" && echo "حُفظ: fallback/$D"
-
-      - name: سجل freellmapi (عند الفشل فقط)
-        if: failure()
-        run: |
-          for f in $(ls -t /home/ubuntu/mda-marine-system/brain/logs/runbook/$D/*.log 2>/dev/null | head -1); do echo "== آخر سجل خطوة: $f"; tail -n 25 "$f" | cut -c1-300; done
-          grep -hE "✘" /home/ubuntu/mda-marine-system/brain/logs/gate-$D/*.log 2>/dev/null | cut -c1-300 | head -30 || true
-          grep -E "▶|✘|⚠|✔" /tmp/agent_loop.log 2>/dev/null | cut -c1-260 | tail -30 || true
-          tail -n 12 "$HOME/freellmapi/server.log" 2>/dev/null | sed -E 's/(key|token|authorization)[^ ]*[ =:]+[^ ]+/\1=***/Ig' || true
-
-      - name: النشر على mda-bh.pages.dev
-        if: env.PUBLISH == 'true'
-        working-directory: /home/ubuntu/mda-marine-system/brain
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          LIVE_TOKEN: ${{ secrets.SEAWATCH_LIVE_TOKEN }}
-        run: |
-          git config --global url."https://x-access-token:${LIVE_TOKEN}@github.com/fahadaldoseri/seawatch-live".insteadOf "https://github.com/fahadaldoseri/seawatch-live"
-          python3 tools/cloud_deliver.py --date "$D"
-          python3 tools/cloud_deliver.py --date "$D" --push
-          echo "نُشر: https://mda-bh.pages.dev/reports/$D" >> "$GITHUB_STEP_SUMMARY"
-
-      - name: تلغرام ملغى بأمر المالك
-        if: env.PUBLISH == 'true'
-        run: echo "تلغرام ملغى بأمر المالك 2026-11-28. لا إرسال."
-
-      - name: حفظ مخرجات اليوم في فرع daily/D وطلب دمج مسودة
-        if: always() && env.PUBLISH == 'true'
-        working-directory: /home/ubuntu/mda-marine-system
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          if [ ! -f "brain/reports/$D-sectioned.md" ]; then
-            echo "لا تقرير في شجرة العمل. لا يُستبدل فرع daily/$D."
-            exit 0
-          fi
-          git add -A brain site/sources
-          git diff --cached --name-only --diff-filter=AMR -z | tar --null -T - -cf /tmp/daily-out.tar
-          git fetch -q origin main
-          git checkout -q -f -B "daily/$D" origin/main
-          tar -xf /tmp/daily-out.tar
-          git add -A brain site/sources
-          python3 brain/validators/check_repo_secrets.py || { echo "✘ فحص الأسرار منع الإيداع"; exit 1; }
-          git commit -q -m "تقرير $D: حكم ${VERDICT:-?} (تشغيل GitHub Actions)" || exit 0
-          git push -q -f origin "daily/$D"
-          gh pr view "daily/$D" >/dev/null 2>&1 || gh pr create --draft --base main --head "daily/$D" \
-            --title "تقرير $D (تشغيل آلي)" --body "حكم النشر: ${VERDICT:-?}. سجل التشغيل: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
-            || echo "::warning::تعذّر إنشاء طلب الدمج (إعداد Actions لا يسمح)؛ الفرع daily/$D محفوظ"
-
-      - name: سجلات التشغيل
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: logs-${{ env.D }}
-          path: |
-            /home/ubuntu/mda-marine-system/brain/logs/runbook/
-            /home/ubuntu/mda-marine-system/brain/logs/gate-*/
-            /home/ubuntu/mda-marine-system/brain/logs/auto-heal/
-            /home/ubuntu/mda-marine-system/brain/logs/pipeline-*.json
-            /home/ubuntu/mda-marine-system/brain/logs/deliver-*.json
-            /home/ubuntu/mda-marine-system/brain/logs/publish-*-telegram.json
-          retention-days: 14
