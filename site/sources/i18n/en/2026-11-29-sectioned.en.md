@@ -10,14 +10,14 @@
 | Gulf of Aden — southwest of Balhaf | Hijack warning 225-26 on 28/11/2026 at 0630UTC, 64 nautical miles out, at 12°55N 048°04E, then the armed persons left and the crew were safe in update 001. | The vessel's name, flag, IMO number, and the identity of the boarding party. | [UKMTO](https://www.ukmto.org/recent-incidents) |
 | Strait of Hormuz and the Gulf of Oman | No new official line in today's file about an attack after the two 25/11 reports and advisory 224-26. | That the earlier reports' risk has ended, or that advisory 224-26 names a vessel. | [UKMTO](https://www.ukmto.org/recent-incidents) |
 | Strait of Hormuz | Media headlines on 29/11 about a mine. | Any official navigation report that mentions a mine or names the vessel. | [straits.live](https://straits.live/) |
-The official material checked today does not identify a new incident in Bab al-Mandab and the Red Sea, the Arabian Sea, the Horn of Africa, or the Indian Ocean.
+No new incident today in Bab al-Mandab, the Red Sea, the Arabian Sea, the Horn, or the Indian Ocean.
 ## Situation Indicators
 | Indicator | Current status | Comparison and trend | Significance and limits |
 |---|---|---|---|
 | UKMTO hijack warnings | One warning: 225-26 dated 28/11/2026. | The 28/11 report did not include this warning. | A hijack that ended with the armed persons leaving and the crew safe; source UKMTO. |
 | New attack reports in the Strait of Hormuz | No new attack line in today's file after 25/11. | The 28/11 report recorded the same state. | The absence of a new line does not mean the risk has ended; source UKMTO. |
 | Mine accounts | Media headlines on 29/11 with no matching UKMTO line. | The 28/11 report kept the account as evidence pending. | It remains from one media side in today's file; source straits.live. |
-| Check result | 49 sources succeeded out of 60 sources checked, and 11 failed. | The state is degraded. | The failures are on X accounts and gCaptain, not in the UKMTO line that carried 225-26. |
+| Check result | The automatic check is partial, and the UKMTO line that carried warning 225-26 was read. | The state is degraded. | The gaps are on X accounts and on gCaptain. |
 ## Threat Level
 Overall level: substantial — highest sector: Gulf of Aden.
 | Sector | Level | What justifies it in a few words |
@@ -81,7 +81,7 @@ Disclosed degraded run: status degraded. The failures are gCaptain and accounts 
 - On 25/11 UKMTO issued two reports about projectiles, one east of Khasab and one west of Dubai, as the 28/11 report established.
 - On 26/11 UKMTO issued advisory 224-26 about an incident between a cargo vessel and military forces in the Gulf of Oman.
 - On 27/11 the US Central Command announced that it had disabled a dry bulk carrier in the Gulf of Oman on 26/11. Its name is not in today's file, so it is referred to the 28/11 report and is not restated as a new incident.
-## Source State and Disclosure
+## Source Status and Disclosure
 60 feeds were checked.
 The total of readable items was 1766.
 49 sources succeeded, and 11 sources failed.
