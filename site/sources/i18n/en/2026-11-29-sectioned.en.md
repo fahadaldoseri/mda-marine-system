@@ -42,7 +42,7 @@ What would raise or lower it: confirmation of damage, casualties, or a second co
 | UKMTO | Advisory 224-26 dated 26/11 | An incident between a cargo vessel and military forces in the Gulf of Oman, as in the 28/11 report. | Current inside the carry window; no new line today names the vessel. |
 | UKMTO | The two 25/11 reports in the Strait of Hormuz and west of Dubai | An unknown projectile east of Khasab, and a projectile explosion west of Dubai, as in the 28/11 report. | Both remain inside the carry window. |
 ## IMO Record and Confirmed Incidents
-Today's file does not establish a new row in the International Maritime Organization record after the rows mentioned in the 28/11 report. That report's figure is therefore not republished as a new total.
+Today's file does not establish a new row in the International Maritime Organization (IMO) record after the 146 confirmed incidents through 27/11/2026 that the 28/11 report named. No new total is therefore counted.
 ## Situation Reading and Indicator Analysis
 The method is to compare the UKMTO line saved today with the 28/11 report. Warning 225-26 is a confirmed hijack in the Gulf of Aden, and update 001 ended it with the armed persons leaving and the crew safe. The earlier Strait of Hormuz reports remain inside the carry window, and the mine headlines remain without an official original in the file.
 **Assumptions and the test of what would contradict them:**
