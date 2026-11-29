@@ -354,6 +354,7 @@ def write_meta(date: str, c: dict) -> tuple[bool, str]:
         d["source_reliability"]["checked"] = c["checked"]
         d["source_reliability"]["approved"] = c["approved"]
         d["source_reliability"]["ok"] = c["ok"]
+        d["source_reliability"]["failed"] = c["failed"]
     if isinstance(d.get("source_reliability"), dict):
         _st = json.loads((B / "feeds" / f"feeds-{date}.status.json").read_text(encoding="utf-8")) if (B / "feeds" / f"feeds-{date}.status.json").exists() else {}
         d["source_reliability"]["stale"] = len(_st.get("stale") or [])
