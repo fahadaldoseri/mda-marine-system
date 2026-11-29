@@ -298,8 +298,8 @@ def inject(date: str, c: dict) -> tuple[bool, str]:
     # ك-جديد (2026-11-19): السطر يُحقن بعد فاصل «\n\n»، فإزالته وحده كانت تُبقي الفاصل
     # فيزيد سطرًا فارغًا في كل تشغيل (الكتابة غير متساوية القوى)، فتتغيّر بصمة النص بعد
     # تسجيلها. الإزالة الآن تشمل الفاصل المحقون معه، فالكتابة المتكررة تعطي البايتات نفسها.
-    t = re.sub(r"\n\n^إجمالي الوقائع المرمزة:[^\n]*", "", t, flags=re.M)
-    t = re.sub(r"^إجمالي الوقائع المرمزة:.*\n?", "", t, flags=re.M)
+    t = re.sub(r"\n\n^إجمالي الوقائع المرمزة[^\n]*", "", t, flags=re.M)
+    t = re.sub(r"^إجمالي الوقائع المرمزة[^\n]*\n?", "", t, flags=re.M)
     if c.get("manual_reference_present"):
         manual_n = int(c.get("manual_reference_count") or len(c.get("manual_reference") or []))
         summary = (f"- إجمالي المصادر المعتمدة: {c['approved']} · المرصودة آليًا: {c['checked']} · "
@@ -354,6 +354,7 @@ def write_meta(date: str, c: dict) -> tuple[bool, str]:
         d["source_reliability"]["checked"] = c["checked"]
         d["source_reliability"]["approved"] = c["approved"]
         d["source_reliability"]["ok"] = c["ok"]
+        d["source_reliability"]["failed"] = c["failed"]
     if isinstance(d.get("source_reliability"), dict):
         _st = json.loads((B / "feeds" / f"feeds-{date}.status.json").read_text(encoding="utf-8")) if (B / "feeds" / f"feeds-{date}.status.json").exists() else {}
         d["source_reliability"]["stale"] = len(_st.get("stale") or [])
@@ -449,9 +450,11 @@ def main() -> int:
         ok1, m1 = inject(a.date, c)
         ok2, m2 = write_meta(a.date, c)
         touched = sync_feed_totals(a.date, c)
+        synced = sync_english_dynamic(a.date)
         print(f"  {'✔' if ok1 else '✘'} متن التقرير: {m1}")
         print(f"  {'✔' if ok2 else '✘'} ملف الواجهة: {m2}")
         print(f"  ✔ إجماليات المتن/الأصل الإنجليزي من الحالة: {len(touched)} ملفًا محدّثًا")
+        print(f"  {'✔' if synced else '·'} مزامنة سطر المصادر وقسم الإفصاح في الأصل الإنجليزي")
         print(f"  · {line_ar(c)}")
         return 0 if (ok1 and ok2) else 2
     if a.check:
@@ -618,6 +621,33 @@ def sources_state_section_en(date: str, c: dict) -> str:
     return "## Source Status and Disclosure\n" + "\n\n".join(parts)
 
 
+def ledger_events_line_en(date: str) -> str:
+    """نظير إنجليزي لسطر دفتر الوقائع: الأرقام نفسها بالترتيب نفسه، بلا حروف عربية."""
+    ar = ledger_events_line(date)
+    if not ar:
+        return ""
+    p = B / "cumulative-2026" / "daily" / f"{date}.json"
+    raw = json.loads(p.read_text(encoding="utf-8"))
+    rows = raw if isinstance(raw, list) else (raw.get("incidents") or [])
+    counts_map: dict[str, int] = {}
+    for row in rows:
+        for name in re.split(r"[·,]", str(row.get("source", ""))):
+            name = name.strip()
+            if name:
+                counts_map[name] = counts_map.get(name, 0) + 1
+    if not rows or not counts_map:
+        return ""
+    details = []
+    for name, n in counts_map.items():
+        # count_phrase لا يكتب رقمًا إلا عند 3 فأكثر؛ الاسم يُنقل بأرقامه فقط.
+        bit = _name_en(name)
+        if n >= 3:
+            bit = f"{bit} {n}"
+        details.append(bit)
+    return (f"Total coded incidents: {len(rows)} incidents, with a total of {sum(counts_map.values())} attributions. "
+            f"Sources used and the number of incidents attributed to them: {'; '.join(details)}.")
+
+
 def sync_english_dynamic(date: str) -> bool:
     """يعيد توليد الأسطر المشتقة من حالة التغذيات في الأصل الإنجليزي (سطر المصادر وسطر العطل وقسم الإفصاح)."""
     path = english_master_path(date)
@@ -625,7 +655,7 @@ def sync_english_dynamic(date: str) -> bool:
         return False
     c = counts(date)
     t = path.read_text(encoding="utf-8")
-    t = re.sub(r"^-?\s*(?:Sources:|Degraded run disclosed:).*\n?", "", t, flags=re.M)
+    t = re.sub(r"^-?\s*(?:Sources:|Degraded run disclosed:|Disclosed degraded run:).*\n?", "", t, flags=re.M)
     fl = faults_line_en(date)
     gen = "- " + line_en(c) + ("\n- " + fl if fl else "")
     m = re.search(r"^##\s+What Remains Unresolved[ \t]*$", t, re.M)
@@ -636,9 +666,22 @@ def sync_english_dynamic(date: str) -> bool:
     body = re.sub(r"\n{3,}", "\n\n", t[m.end():end].strip("\n"))
     t = t[:m.end()] + ("\n\n" + body if body else "") + "\n\n" + gen + "\n\n" + t[end:].lstrip("\n")
     block = sources_state_section_en(date, c)
-    pat = re.compile(r"^##\s+Source Status and Disclosure\s*$.*?(?=^##\s+Sources and References\s*$)", re.M | re.S)
+    pat = re.compile(
+        r"^##\s+Source (?:Status|State) and Disclosure\s*$.*?(?=^##\s+Sources and References\s*$)",
+        re.M | re.S)
     if pat.search(t):
         t = pat.sub(lambda _m: block + "\n\n", t, count=1)
+    en_ledger = ledger_events_line_en(date)
+    if en_ledger:
+        replaced, n = re.subn(
+            r"^(?:Total coded incidents:|Coded incidents\b).*$",
+            en_ledger, t, count=1, flags=re.M)
+        if n:
+            t = replaced
+        else:
+            sm = re.search(r"^##\s+Sources and References[ \t]*$", t, re.M)
+            if sm:
+                t = t[:sm.end()] + "\n\n" + en_ledger + t[sm.end():]
     path.write_text(t, encoding="utf-8")
     return True
 
