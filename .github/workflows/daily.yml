@@ -1,10 +1,12 @@
 # التشغيل اليومي بلا جلسة Claude (قرار فهد 2026-11-26).
-# 2026-11-29: إصلاح جذري. مؤقّت GitHub الواحد لم يشتغل (صفر تشغيل schedule).
-# النافذة: 03:00 UTC = 06:00 البحرين، وتعويض واحد 04:00 UTC إذا فاتت الأولى.
+# 2026-11-29: مؤقّت GitHub لم يشتغل لأن الملف وصل إلى main بعد 07:00 البحرين.
+# النافذة: 06:00–10:59 البحرين (03:00–10:59 UTC). أي مؤقّت داخلها يعمل
+# إذا كان تقرير اليوم غير منشور. بعد النشر تتوقف التعويضات.
+# المؤقّتات: 06:00 ثم 07:00 و08:00 و09:00 و10:00. تأخير GitHub عن رأس الساعة لا يُسقط اليوم.
 # لا توقيت صيفي في البحرين. تلغرام يبقى ملغى.
-# الخط واحد للجدولة والتشغيل اليدوي: جلب ثم ملفات إجابة وكيل حقيقي ثم الحكم.
+# الخط واحد: جلب ثم ملفات إجابة وكيل حقيقي ثم الحكم.
 # بلا ملف إجابة: «لا كاتب» ولا نشر. النموذج المجاني لا يُشغَّل.
-# النشر، من الجدولة أو من التشغيل اليدوي إذا طُلب، فقط إذا كان الحكم 0 أو 3.
+# النشر فقط إذا كان الحكم 0 أو 3.
 # W010 تُشغَّل ببرومتها الكاملة. لا تقسيم.
 
 
@@ -12,7 +14,7 @@ name: daily
 
 on:
   schedule:
-    - cron: "0 3,4 * * *"
+    - cron: "0 3,4,5,6,7 * * *"
   workflow_dispatch:
     inputs:
       date:
@@ -50,10 +52,8 @@ jobs:
       FALLBACK_DIR: /home/ubuntu/fallback
       PUBLISH: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publish == true) }}
     steps:
-      - name: نافذة 06:00 البحرين أو تعويض 07:00
+      - name: نافذة الصباح حتى نشر تقرير البحرين
         id: window
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           if [ "${{ github.event_name }}" != "schedule" ]; then
@@ -61,27 +61,21 @@ jobs:
             echo "تشغيل يدوي"
             exit 0
           fi
-          H=$(date -u +%H)
-          if [ "$H" = "03" ]; then
-            echo "go=yes" >> "$GITHUB_OUTPUT"
-            echo "06:00 البحرين"
+          D=$(TZ=Asia/Bahrain date +%F)
+          code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "https://mda-bh.pages.dev/reports/$D" || true)
+          if [ "$code" = "200" ]; then
+            echo "go=no" >> "$GITHUB_OUTPUT"
+            echo "تقرير $D منشور. لا إعادة."
             exit 0
           fi
-          if [ "$H" = "04" ]; then
-            since="$(date -u +%F)T03:00:00Z"
-            n=$(gh run list --workflow daily.yml --limit 30 --json event,createdAt,conclusion,status \
-              --jq "[.[] | select(.event==\"schedule\" and .createdAt>=\"$since\" and (.conclusion==\"success\" or .status==\"in_progress\" or .status==\"queued\"))] | length")
-            if [ "${n:-0}" != "0" ]; then
-              echo "go=no" >> "$GITHUB_OUTPUT"
-              echo "التعويض غير لازم"
-              exit 0
-            fi
+          H=$((10#$(date -u +%H)))
+          if [ "$H" -ge 3 ] && [ "$H" -le 10 ]; then
             echo "go=yes" >> "$GITHUB_OUTPUT"
-            echo "فاتت 06:00. تعويض 07:00 البحرين"
+            echo "نافذة الصباح. تقرير $D غير منشور (HTTP ${code:-فشل الفحص})."
             exit 0
           fi
           echo "go=no" >> "$GITHUB_OUTPUT"
-          echo "خارج النافذة"
+          echo "خارج نافذة الصباح وتقرير $D غير منشور"
 
       - uses: actions/checkout@v4
         if: steps.window.outputs.go == 'yes'
@@ -98,7 +92,7 @@ jobs:
 
       - name: التاريخ
         if: steps.window.outputs.go == 'yes'
-        run: echo "D=${{ inputs.date || '' }}" | sed 's/=$/='"$(date -u +%F)"'/' >> "$GITHUB_ENV"
+        run: echo "D=${{ inputs.date || '' }}" | sed 's/=$/='"$(TZ=Asia/Bahrain date +%F)"'/' >> "$GITHUB_ENV"
 
       - name: حزم النظام والمسار القانوني
         if: steps.window.outputs.go == 'yes'
