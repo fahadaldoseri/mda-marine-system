@@ -178,14 +178,18 @@ jobs:
           AGENT_STEPS="${{ inputs.agent_steps || '8' }}"
           echo "خطوات الوكيل: $AGENT_STEPS (ملفات الإجابة فقط)"
           python3 tools/agent_write_llm.py --date "$D" --max-steps "$AGENT_STEPS" --answers-only 2>&1 | tee /tmp/agent_loop.log; rc=${PIPESTATUS[0]}
-          if [ "$rc" != 0 ]; then
-            echo "### لا كاتب" >> "$GITHUB_STEP_SUMMARY"
-            exit 1
-          fi
           python3 tools/publish_verdict.py --date "$D"; v=$?
           echo "VERDICT=$v" >> "$GITHUB_ENV"
           echo "### حكم النشر $D: $v (خط $rc)" >> "$GITHUB_STEP_SUMMARY"
-          [ "$v" = 0 ] || [ "$v" = 3 ] || exit 1
+          if [ "$v" = 0 ] || [ "$v" = 3 ]; then
+            exit 0
+          fi
+          if [ ! -f "reports/$D-sectioned.md" ]; then
+            echo "### لا كاتب" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "### الحكم $v يمنع النشر" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          exit 1
 
       - name: حفظ برومت الخطوة الفاشلة للاحتياط (فرع fallback/D)
         if: failure() && steps.window.outputs.go == 'yes'
@@ -258,6 +262,8 @@ jobs:
             /home/ubuntu/mda-marine-system/brain/logs/pipeline-*.json
             /home/ubuntu/mda-marine-system/brain/logs/deliver-*.json
             /home/ubuntu/mda-marine-system/brain/logs/publish-*-telegram.json
+            /home/ubuntu/mda-marine-system/brain/feeds/feeds-${{ env.D }}.*
+            /home/ubuntu/mda-marine-system/brain/feeds/feeds-${{ env.D }}.status.json
           retention-days: 14
 
       - name: حفظ الجلب في فرع fetch/D
