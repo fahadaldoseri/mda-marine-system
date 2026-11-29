@@ -17,7 +17,7 @@ The official material checked today does not identify a new incident in Bab al-M
 | UKMTO hijack warnings | One warning: 225-26 dated 28/11/2026. | The 28/11 report did not include this warning. | A hijack that ended with the armed persons leaving and the crew safe; source UKMTO. |
 | New attack reports in the Strait of Hormuz | No new attack line in today's file after 25/11. | The 28/11 report recorded the same state. | The absence of a new line does not mean the risk has ended; source UKMTO. |
 | Mine accounts | Media headlines on 29/11 with no matching UKMTO line. | The 28/11 report kept the account as evidence pending. | It remains from one media side in today's file; source straits.live. |
-| Check result | 50 sources succeeded out of 60 sources checked, and 10 failed. | The state is degraded. | The failures are on X accounts and gCaptain, not in the UKMTO line that carried 225-26. |
+| Check result | 49 sources succeeded out of 60 sources checked, and 11 failed. | The state is degraded. | The failures are on X accounts and gCaptain, not in the UKMTO line that carried 225-26. |
 ## Threat Level
 Overall level: substantial — highest sector: Gulf of Aden.
 | Sector | Level | What justifies it in a few words |
@@ -71,7 +71,7 @@ Today's file does not present a new official figure for the number of transiting
 | The ship's name, flag and IMO number in warning 225-26 | UKMTO | It identifies the ship the armed persons boarded. |
 | Whether the inquiry closed after update 001 | UKMTO | It determines whether the warning is still in force. |
 | Whether the 29/11 mine headlines are true | UKMTO | It determines whether a mine risk exists in the strait. |
-Approved sources: 62. Feeds checked: 60. Succeeded: 50. Failed: 10. Manual reference: 39 and 52.
+Sources: 62 approved = 60 on the automatic path + 2 manual reference. Check: 49 succeeded. 11 unavailable: Al Arabiya, @bna_en, KUNA, @UK_MTO, @bahdiplomatic, @US5thFleet, @YemenResistanc1, @spokespersonyem, @CJFCSpox, @ERYANIM, @Yemenarmyeng. Manual reference: 2.
 Disclosed degraded run: status degraded. The failures are gCaptain and accounts on X. The UKMTO line that carried 225-26 succeeded.
 ## Continuing Watch
 - Any update after 001 to warning 225-26 is watched, especially the ship's name and closure of the inquiry.
@@ -84,7 +84,7 @@ Disclosed degraded run: status degraded. The failures are gCaptain and accounts 
 ## Source State and Disclosure
 60 feeds were checked.
 The total of readable items was 1766.
-50 sources succeeded, and 10 sources failed.
+49 sources succeeded, and 11 sources failed.
 A manual reference was recorded for sources 39 and 52.
 Sources were marked stale at a 14-day limit: 12, 13, 20, 31, 32 and 37. None of them alone was used to establish the new incident.
 No feed was empty. The failure record is not hidden from the reader.
