@@ -152,6 +152,12 @@ FALLBACK_ROUTES = {
     44: [
         {'url': 'https://windward.ai/feed/', 'via': 'official:windward-rss'},
     ],
+    12: [
+        {'url': 'https://ofac.treasury.gov/recent-actions', 'via': 'official:ofac-recent-actions'},
+    ],
+    16: [
+        {'url': 'https://www.bna.bh/GenerateRssFeed.aspx?categoryId=153', 'via': 'official:bna-ar-rss-local'},
+    ],
     48: [
         {'url': 'https://www.understandingwar.org/wp-json/wp/v2/posts?per_page=10',
          'via': 'official-api:isw-wp-json'},
@@ -400,7 +406,13 @@ def _payload_items(payload, source_url):
 
 
 # مسار رسمي يُقدَّم على العنوان الأساسي لأنه أنقى محتوى (عطل ك-82).
-PREFERRED_ROUTE = {25: 'https://t.me/s/wamnews_en'}
+# تدقيق المصادر 2026-11-30: 12 و16 كان مسارهما الأساسي «ينجح» بمادة غير صحيحة، فلا يصل الفحص
+# إلى البديل الرسمي أبدًا. 12: rss.xml برامج عقوبات أحدثها 655 يومًا ← صفحة الإجراءات الرسمية.
+# 16: bahrain.bh يعيد عناصر تنقّل («Text & Colour Settings») ← تغذية بنا العربية الرسمية
+# (bna.bh/GenerateRssFeed.aspx?categoryId=153 · text/xml · عناصر مؤرخة 30/11 من الصندوق).
+PREFERRED_ROUTE = {25: 'https://t.me/s/wamnews_en',
+                   12: 'https://ofac.treasury.gov/recent-actions',
+                   16: 'https://www.bna.bh/GenerateRssFeed.aspx?categoryId=153'}
 
 
 def _try_curl(url: str) -> tuple[bool, bytes, str]:

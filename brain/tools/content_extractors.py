@@ -236,9 +236,32 @@ def host_of(url: str) -> str:
     return (m.group(1) if m else '').lower()
 
 
+# ── OFAC: صفحة الإجراءات الأخيرة الرسمية (تدقيق المصادر 2026-11-30) ──
+# تغذية ofac.treasury.gov/rss.xml تسرد برامج العقوبات لا الإجراءات (أحدثها فبراير 2025)،
+# بينما الصفحة الرسمية /recent-actions تحمل كل إجراء برابط /recent-actions/YYYYMMDD وعنوانه.
+OFAC_ACTION = re.compile(r'href="(/recent-actions/(20\d{6})[^"]*)"[^>]*>\s*([^<]{3,300}?)\s*<', re.S)
+
+
+def extract_ofac_recent_actions(raw: bytes | str) -> list[dict[str, Any]]:
+    text = raw.decode('utf-8', 'ignore') if isinstance(raw, bytes) else str(raw)
+    import html as _html
+    items: list[dict[str, Any]] = []
+    for path, ymd, title in OFAC_ACTION.findall(text):
+        title = re.sub(r'\s+', ' ', _html.unescape(title)).strip()
+        if not title:
+            continue
+        items.append({'title': title[:300], 'link': f'https://ofac.treasury.gov{path}',
+                      'date': f'{ymd[:4]}-{ymd[4:6]}-{ymd[6:]}T00:00:00Z'})
+    return _dedupe(items)
+
+
 def items_for(url: str, raw: bytes | str) -> tuple[str, list[dict[str, Any]]]:
     """(اسم الطريقة, العناصر) بحسب مضيف المسار — بلا تخمين."""
     host = host_of(url)
+    if host.endswith('ofac.treasury.gov') and '/recent-actions' in url:
+        items = extract_ofac_recent_actions(raw)
+        if items:
+            return 'ofac-recent-actions', items
     if host.endswith('x.com') or host.endswith('twitter.com'):
         handle = url.rstrip('/').split('/')[-1]
         items = extract_x_profile(raw, handle)
