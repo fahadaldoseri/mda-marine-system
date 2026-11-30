@@ -3867,6 +3867,16 @@
           "type": "cmd",
           "command": [
             "python3",
+            "tools/source_counts.py",
+            "--date",
+            "{date}",
+            "--write"
+          ]
+        },
+        {
+          "type": "cmd",
+          "command": [
+            "python3",
             "tools/validate_en_master.py",
             "--arabic",
             "reports/{date}-sectioned.md",
@@ -3881,6 +3891,7 @@
         ],
         "files": [
           "runbook/prompts/write-en-master.md",
+          "tools/source_counts.py",
           "tools/validate_en_master.py",
           "reports/{date}-sectioned.md",
           "../site/sources/i18n/en/{date}-sectioned.en.md",
