@@ -614,6 +614,10 @@ def _parse_date(value):
     text = (value or '').strip()
     if not text:
         return None
+    # تدقيق المصادر 2026-11-30: واس (26) تنشر pubDate طابعًا زمنيًا يونكس (مثل 1795956471)،
+    # فكانت كل عناصرها «بلا تاريخ» ولا تُقاس حداثتها. يُقبل طابع من 10 أرقام فقط.
+    if re.fullmatch(r'\d{10}', text):
+        return dt.datetime.fromtimestamp(int(text), dt.timezone.utc)
     try:
         parsed = _eu.parsedate_to_datetime(text)
         if parsed:
@@ -632,6 +636,10 @@ def _newest_age_days(entry):
     newest = None
     for item in entry.get('items', []):
         stamp = _parse_date(item.get('date', ''))
+        # تدقيق المصادر 2026-11-30: عناصر بتاريخ مستقبلي (مواعيد فعاليات في Seatrade: 2027)
+        # كانت تجعل العمر −320 يومًا فتخفي تقادم التغذية. لا يُحتسب تاريخ بعد الآن بأكثر من يومين.
+        if stamp and stamp > dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=2):
+            continue
         if stamp and (newest is None or stamp > newest):
             newest = stamp
     if not newest:
