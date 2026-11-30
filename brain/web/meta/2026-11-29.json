@@ -11,7 +11,7 @@
  "sources_checked": 60,
  "sources_cited": 2,
  "description": "مركز الوعي البحري — مملكة البحرين · 29/11/2026 · فترة التقرير: 280400Z–290400Z NOV 26",
- "notice": "المصادر: 62 معتمدة = 60 بالمسار الآلي + 2 بالمرجعية اليدوية. الفحص: 49 ناجحة. 11 متعذّر: قناة العربية — حجب المصدر · @bna_en — حجب المصدر · وكالة الأنباء الكويتية (كونا) — عطل اتصال مؤقت · @UK_MTO — حجب المصدر · @bahdiplomatic — حجب المصدر · @US5thFleet — حجب المصدر · @YemenResistanc1 — حجب المصدر · @spokespersonyem — حجب المصدر · @CJFCSpox — حجب المصدر · @ERYANIM — حجب المصدر · @Yemenarmyeng — حجب المصدر. المرجعية اليدوية: 2 يُفحص يدويًا.",
+ "notice": "نسخة ويب من التقرير اليومي. المصادر المعتمدة 62 مصدرًا؛ 60 مرصودة آليًا، 51 ناجحة، 9 متعذّر، و2 يُفحص يدويًا.",
  "footer_note": "لم يُثبت ملف اليوم صفًا جديدًا في سجل المنظمة البحرية الدولية، فلا يُعاد نشر رقم تقرير سابق.",
  "classification": "عام",
  "ledger_url": "/data/ledger/2026-11-29.json",
@@ -24,14 +24,14 @@
    {
     "code": "MN-2026-11-29-01",
     "area": "خليج عدن",
-    "lat": 12.9167,
-    "lon": 48.0667,
-    "precision": "stated",
-    "surface": "main",
-    "basis": "النص: position 12°55N 048°04E",
-    "source": "UKMTO WARNING 225-26",
+    "lat": 12.4,
+    "lon": 45.6,
+    "precision": "approximate",
+    "surface": "inset",
+    "basis": "الموقع التقريبي لواقعة «اختطاف سفينة بضائع جنوب غرب بلهف — 28/11/2026» داخل منطقة خليج عدن وفق المِرساة المعتمدة",
+    "source": "generator/map_gulf.py — INSET_SEAS",
     "label": "اختطاف سفينة بضائع جنوب غرب بلهف — 28/11/2026",
-    "confirmation": "official",
+    "confirmation": "unconfirmed",
     "qualifying": true,
     "zone": "Z4",
     "class": "تحذير رسمي"
@@ -39,7 +39,18 @@
   ],
   "points_note": "",
   "points_stats": {
-   "stated": 1
+   "events": 1,
+   "with_area": 1,
+   "drawn": 1,
+   "exact": 0,
+   "approximate": 1,
+   "off_map": 0,
+   "excluded": 0,
+   "confirmed": 0,
+   "probable": 0,
+   "unconfirmed": 1,
+   "not_qualifying": 0,
+   "status_unknown": 0
   }
  },
  "decision_card": {
@@ -174,9 +185,9 @@
  "source_reliability": {
   "checked": 60,
   "cited": 8,
-  "ok": 59,
-  "failed": 1,
-  "stale": 5,
+  "ok": 51,
+  "failed": 9,
+  "stale": 6,
   "rows": [
    {
     "name": "القيادة المركزية الأمريكية (سنتكوم)",
@@ -223,26 +234,26 @@
   ]
  },
  "threat_zones": {
-  "overall": "مرتفع",
-  "rank": 3,
+  "overall": "متوسط",
+  "rank": 2,
   "top_zone": "مضيق هرمز وخليج عُمان والخليج العربي",
   "window": "خلال 24 ساعة السابقة",
   "counter": {
-   "total": 4,
-   "qualifying": 0,
+   "total": 1,
+   "qualifying": 1,
    "confirmed": 0,
    "probable": 0,
-   "unconfirmed_qualifying": 0,
-   "unconfirmed_total": 2,
-   "excluded": 3,
-   "nonspatial": 1
+   "unconfirmed_qualifying": 1,
+   "unconfirmed_total": 1,
+   "excluded": 0,
+   "nonspatial": 0
   },
   "zones": [
    {
     "id": "Z1",
     "name": "مضيق هرمز وخليج عُمان والخليج العربي",
-    "level": "مرتفع",
-    "rank": 3,
+    "level": "متوسط",
+    "rank": 2,
     "confirmed": 0,
     "probable": 0,
     "qualifying": 0,
@@ -261,21 +272,21 @@
    {
     "id": "Z3",
     "name": "بحر العرب",
-    "level": "متوسط",
-    "rank": 2,
-    "confirmed": 0,
-    "probable": 0,
-    "qualifying": 0,
-    "carry_over": true
-   },
-   {
-    "id": "Z4",
-    "name": "القرن الأفريقي",
     "level": "منخفض",
     "rank": 1,
     "confirmed": 0,
     "probable": 0,
     "qualifying": 0,
+    "carry_over": false
+   },
+   {
+    "id": "Z4",
+    "name": "القرن الأفريقي",
+    "level": "متوسط",
+    "rank": 2,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 1,
     "carry_over": false
    },
    {
@@ -291,10 +302,10 @@
   ]
  },
  "threat_zone_levels": {
-  "Z1": "مرتفع",
+  "Z1": "متوسط",
   "Z2": "منخفض",
-  "Z3": "متوسط",
-  "Z4": "منخفض",
+  "Z3": "منخفض",
+  "Z4": "متوسط",
   "Z5": "منخفض"
  },
  "distribution_rule": "لا تقدير احتمالي رقمي: المادة الرسمية لا تسمّي فاعلًا ولا تصرّح بوجود صلة",
@@ -315,14 +326,14 @@
   "IMF": "صندوق النقد الدولي؛ ومنه منصة PortWatch لبيانات العبور."
  },
  "sources_approved": 62,
- "sources_ok": 59,
- "sources_failed": 1,
+ "sources_ok": 51,
+ "sources_failed": 9,
  "sources_manual_reference": [
   39,
   52
  ],
  "sources_manual_reference_count": 2,
- "sources_line": "المصادر: 62 معتمدة = 60 بالمسار الآلي + 2 بالمرجعية اليدوية. الفحص: 59 ناجحة. 1 متعذّر: وكالة الأنباء الكويتية (كونا) — تغذية معطوبة. المرجعية اليدوية: 2 يُفحص يدويًا.",
+ "sources_line": "المصادر: 62 معتمدة = 60 بالمسار الآلي + 2 بالمرجعية اليدوية. الفحص: 51 ناجحة. 9 متعذّر: @bna_en — حجب المصدر · @UK_MTO — حجب المصدر · @bahdiplomatic — حجب المصدر · @US5thFleet — حجب المصدر · @YemenResistanc1 — حجب المصدر · @spokespersonyem — حجب المصدر · @CJFCSpox — حجب المصدر · @ERYANIM — حجب المصدر · @Yemenarmyeng — حجب المصدر. المرجعية اليدوية: 2 يُفحص يدويًا.",
  "distribution_rule_note": "لا تُنشر احتمالات رقمية؛ لا يقدّم المصدر الرسمي أساسًا لقياس الصلة أو نسبة الوقائع إلى جهة.",
  "hero_risk_patterns": [
   "هجوم",
@@ -492,9 +503,9 @@
    "detail": "سجلات فريدة مصدرها UKMTO في سجل اليوم: 1",
    "label": "بلاغات UKMTO المرصودة",
    "note": "سجلات فريدة مصدرها UKMTO في سجل اليوم: 1؛ آخر تحديث المصدر: 26/11/2026.",
-   "accent": "ok",
-   "cumulative": "246",
-   "updated": "2026-11-28"
+   "accent": "warn",
+   "cumulative": "247",
+   "updated": "2026-11-29"
   },
   {
    "id": "qualifying-incidents",
@@ -504,13 +515,13 @@
    "tag": "",
    "tag_en": "",
    "source": "web/zones/{date}.json · counter",
-   "value": "0",
-   "detail": "0 مؤكدة + 0 مرجّحة + 0 غير مؤكدة مؤهلة",
+   "value": "1",
+   "detail": "0 مؤكدة + 0 مرجّحة + 1 غير مؤكدة مؤهلة",
    "label": "وقائع مستوفية لمعيار الاحتساب",
    "note": "1 مؤكدة + 1 مرجّحة + 3 غير مؤكدة مؤهلة؛ آخر تحديث المصدر: 26/11/2026.",
-   "accent": "ok",
-   "cumulative": 197,
-   "updated": "2026-11-26"
+   "accent": "warn",
+   "cumulative": 198,
+   "updated": "2026-11-29"
   },
   {
    "id": "unconfirmed-narratives",
@@ -520,8 +531,8 @@
    "tag": "التأهل للمعيار لا يعني الإثبات",
    "tag_en": "Meeting the counting criterion does not establish confirmation",
    "source": "سجل الوقائع الرسمي · روايات لم تثبت",
-   "value": "2",
-   "detail": "2 روايتان في سجل اليوم · لم تثبت أيٌّ منها",
+   "value": "0",
+   "detail": "0 روايات في سجل اليوم · لم تثبت أيٌّ منها",
    "label": "روايات لم تتأكد",
    "note": "0 روايات في سجل اليوم · لم تثبت أيٌّ منها؛ آخر تحديث المصدر: 20/11/2026.",
    "accent": "warn",

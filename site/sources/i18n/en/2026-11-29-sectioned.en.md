@@ -63,13 +63,16 @@ The method is to compare the UKMTO line saved today with the 28/11 report. Warni
 ## Traffic and Congestion
 Today's file does not present a new official figure for the number of transiting ships. An earlier transit figure is therefore not republished as this period's total.
 ## What Remains Unresolved
+
 | Issue | Who can confirm it | Effect on the assessment |
 |---|---|---|
 | The ship's name, flag and IMO number in warning 225-26 | UKMTO | It identifies the ship the armed persons boarded. |
 | Whether the inquiry closed after update 001 | UKMTO | It determines whether the warning is still in force. |
 | Whether the 29/11 mine headlines are true | UKMTO | It determines whether a mine risk exists in the strait. |
-Sources: 62 approved = 60 on the automatic path + 2 manual reference. Check: 49 succeeded. 11 unavailable: Al Arabiya, @bna_en, KUNA, @UK_MTO, @bahdiplomatic, @US5thFleet, @YemenResistanc1, @spokespersonyem, @CJFCSpox, @ERYANIM, @Yemenarmyeng. Manual reference: 2.
-Disclosed degraded run: status degraded. The failures are gCaptain and accounts on X. The UKMTO line that carried 225-26 succeeded.
+
+- Sources: 62 approved = 60 by the automated path + 2 by manual reference. Check: 51 succeeded. 9 unavailable: @bna_en — source blocked · @UK_MTO — source blocked · @bahdiplomatic — source blocked · @US5thFleet — source blocked · @YemenResistanc1 — source blocked · @spokespersonyem — source blocked · @CJFCSpox — source blocked · @ERYANIM — source blocked · @Yemenarmyeng — source blocked. Manual reference: 2 checked manually.
+- Degraded run disclosed: Feeds: Blocked or temporarily unavailable sources could not be fetched from the cloud network — declared by the owner's decision on 2026-11-29 · valid for 2026-11-29 only.
+
 ## Continuous Monitoring
 - Any update after 001 to warning 225-26 is watched, especially the ship's name and closure of the inquiry.
 - Any UKMTO line that mentions a mine in the Strait of Hormuz is watched.
@@ -79,14 +82,22 @@ Disclosed degraded run: status degraded. The failures are gCaptain and accounts 
 - On 26/11 UKMTO issued advisory 224-26 about an incident between a cargo vessel and military forces in the Gulf of Oman.
 - On 27/11 the US Central Command announced that it had disabled a dry bulk carrier in the Gulf of Oman on 26/11. Its name is not in today's file, so it is referred to the 28/11 report and is not restated as a new incident.
 ## Source Status and Disclosure
-60 feeds were checked.
-The total of readable items was 1766.
-49 sources succeeded, and 11 sources failed.
-A manual reference was recorded for sources 39 and 52.
-Sources were marked stale at a 14-day limit: 12, 13, 20, 31, 32 and 37. None of them alone was used to establish the new incident.
-No feed was empty. The failure record is not hidden from the reader.
+60 feeds out of 60 feeds were checked.
+
+The total of items read reached 1914 items.
+
+9 out of 60 feeds were unavailable.
+
+A manual reference was recorded for sources 39, 52 — count 2.
+
+Stale sources were flagged under the 14-day threshold: 12, 13, 20, 31, 32, 37 — count 6; they were not relied upon alone to establish a new incident.
+
+Path failures were recorded for sources 14, 17, 20, 15, 18, 19, 56, 57, 60, 61, 62, 42 in secondary attempts, while the overall feed status remained successful through the approved alternative paths.
+
+No feed is empty, and no limitation is hidden from the reader.
+
 ## Sources and References
-Coded incidents in this report: 1. Source: UKMTO.
+Total coded incidents: 1 incidents, with a total of 1 attributions. Sources used and the number of incidents attributed to them: Arabic-language source.
 | Source used | What was taken from it | State of the material in the 29/11/2026 sources |
 |---|---|---|
 | [UKMTO](https://www.ukmto.org/recent-incidents) | The text of warning 225-26 and update 001. | The official page was read, and the file line saved the warning number and its date. |
