@@ -76,12 +76,9 @@ FALLBACK_ROUTES = {
         {'url': 'https://www.spa.gov.sa/ar', 'via': 'official:spa-next-data'},
         {'url': 'https://www.spa.gov.sa/', 'via': 'official:spa-home-next-data'},
     ],
-    14: [
-        {'url': 'https://r.jina.ai/http://www.alarabiya.net/feed/rss2/ar.xml',
-         'via': 'fallback:jina.ai/alarabiya-rss'},
-        {'url': 'https://r.jina.ai/http://www.alarabiya.net/',
-         'via': 'fallback:jina.ai/alarabiya-home'},
-    ],
+    # قرار فهد 2026-11-30: أُوقفت مسارات الوسيط r.jina.ai للمصادر 14 و20 و41، لأن مواقعها ترد
+    # بتحدي Cloudflare والوسيط يلتف عليه. تبقى الصفوف الرسمية المباشرة في sections/10-sources.md
+    # ومسار المتصفح المباشر؛ وأي تعذّر بعد ذلك يُفصح عنه كما هو ولا يُرفع حدّ الفشل (0.20).
     # تدقيق التغذيات 2026-11-30: الرابط RSSFeeds.aspx?cms=… صفحة تعريف HTML بالتغذيات لا تغذية
     # (تعطي عناصر تنقّل مثل «BNA Services»). التغذية الحقيقية المعلنة في تلك الصفحة نفسها:
     # GenerateRssFeed.aspx?categoryId=153 (Local News) — قيست من الصندوق: HTTP 200 · text/xml ·
@@ -93,12 +90,6 @@ FALLBACK_ROUTES = {
          'via': 'official:bna-en-rss'},
         {'url': 'https://web.archive.org/web/20260108135704/https://www.bna.bh/en/RSSFeeds.aspx?cms=iQRpheuphYtJ6pyXUGiNqqtA5DItoRVa',
          'via': 'archive:bna-en-rss'},
-    ],
-    20: [
-        {'url': 'https://r.jina.ai/http://www.alayam.com/',
-         'via': 'fallback:jina.ai/alayam-home'},
-        {'url': 'https://r.jina.ai/http://www.alayam.com/pages/rss',
-         'via': 'fallback:jina.ai/alayam-rss'},
     ],
     28: [
         {'url': 'https://omannews.gov.om/rssinfo/',
@@ -206,10 +197,6 @@ FALLBACK_ROUTES = {
     18: [
         {'url': 'https://www.mofa.gov.bh/ar/news',
          'via': 'official:mofa-bh-news-ar'},
-    ],
-    41: [
-        {'url': 'https://r.jina.ai/https://news.usni.org/',
-         'via': 'official-page:jina.ai/usni-news'},
     ],
     51: [
         {'url': 'https://r.jina.ai/https://bairdmaritime.com/',

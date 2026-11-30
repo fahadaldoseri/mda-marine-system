@@ -235,7 +235,6 @@
 | 61 | حساب @ERYANIM على X | https://x.com/ERYANIM |
 | 62 | حساب @Yemenarmyeng على X | https://x.com/Yemenarmyeng |
 | 14 | قناة العربية — الحساب الرسمي على X | https://x.com/AlArabiya |
-| 41 | USNI News — تغذية عبر وسيط قراءة | https://r.jina.ai/https://news.usni.org/feed |
 | 42 | Naval News — الحساب الرسمي على X | https://x.com/navalnewscom |
 
 ---
