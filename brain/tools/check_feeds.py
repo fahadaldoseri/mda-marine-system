@@ -401,6 +401,13 @@ def _payload_items(payload, source_url):
         if len(text) < MIN_CONTENT_CHARS:
             raise ValueError(f'content too short: {len(text)} chars < {MIN_CONTENT_CHARS}')
         raise ValueError(f'no feed items found (minimum {MIN_ITEMS})')
+    # تدقيق المصادر 2026-11-30: صفحات تعيد عنصرًا إلى ثلاثة عناصر بلا تاريخ وكلها تشير إلى الصفحة
+    # نفسها هي عناوين قوائم لا مادة (UKMTO 1: «Recent Incidents»، البحرية الملكية 29: «Royal Navy
+    # News · 60 Second Update»، MSCIO 34: «Recent Incidents (0)»). تُعدّ فشلًا صريحًا لا نجاحًا.
+    _self = source_url.rstrip('/')
+    if len(items) <= 3 and all(not (it.get('date') or '').strip() for it in items) \
+            and all((it.get('link') or '').rstrip('/') in ('', _self) for it in items):
+        raise ValueError(f'placeholder items only ({len(items)} undated, self-linked)')
     content_chars = len(text) if len(text) >= MIN_CONTENT_CHARS else len(raw)
     return items, content_chars
 
