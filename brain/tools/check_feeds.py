@@ -82,7 +82,13 @@ FALLBACK_ROUTES = {
         {'url': 'https://r.jina.ai/http://www.alarabiya.net/',
          'via': 'fallback:jina.ai/alarabiya-home'},
     ],
+    # تدقيق التغذيات 2026-11-30: الرابط RSSFeeds.aspx?cms=… صفحة تعريف HTML بالتغذيات لا تغذية
+    # (تعطي عناصر تنقّل مثل «BNA Services»). التغذية الحقيقية المعلنة في تلك الصفحة نفسها:
+    # GenerateRssFeed.aspx?categoryId=153 (Local News) — قيست من الصندوق: HTTP 200 · text/xml ·
+    # 100 عنصر مؤرخ (أحدثها 30 نوفمبر 2026). تُقدَّم على صفحة التعريف ولا تُحذف المسارات القديمة.
     17: [
+        {'url': 'https://www.bna.bh/en/GenerateRssFeed.aspx?categoryId=153',
+         'via': 'official:bna-en-rss-local'},
         {'url': 'https://www.bna.bh/en/RSSFeeds.aspx?cms=iQRpheuphYtJ6pyXUGiNqqtA5DItoRVa',
          'via': 'official:bna-en-rss'},
         {'url': 'https://web.archive.org/web/20260108135704/https://www.bna.bh/en/RSSFeeds.aspx?cms=iQRpheuphYtJ6pyXUGiNqqtA5DItoRVa',
@@ -185,6 +191,21 @@ FALLBACK_ROUTES = {
         # أعادت HTTP 200 · 31161B · 19 عنصرًا حقيقيًا عبر _payload_items.
         {'url': 'https://web.archive.org/web/20260101000000id_/https://yafm.net/',
          'via': 'archive:yafm-home-20260101'},
+    ],
+    # تدقيق التغذيات 2026-11-30: x.com يرد بتحدي Cloudflare «Just a moment» (HTTP 403) على
+    # عناوين مشغّل GitHub منذ 26 نوفمبر (نجح 28/11 وفشل 26 و27 و29 و30)، ولا يُتجاوز التحدي.
+    # قناتا نشر رسميتان للجهة نفسها (لا وسيط):
+    #   19 ← DVIDS وحدة 164 «U.S. Naval Forces Central Command / U.S. 5th Fleet» · 41 عنصرًا مؤرخًا
+    #        (DVIDS مقروءة من السحابة: المصدر 30 نجح عبرها في 30/11).
+    #   18 ← صفحة أخبار وزارة الخارجية البحرينية الرسمية mofa.gov.bh/ar/news · 9 عناوين حقيقية
+    #        (أولها يطابق أحدث منشور في @bahdiplomatic يوم 30/11). وصولها من المشغّل غير مثبت بعد.
+    19: [
+        {'url': 'https://www.dvidshub.net/rss/unit/164',
+         'via': 'official:dvids-navcent-c5f'},
+    ],
+    18: [
+        {'url': 'https://www.mofa.gov.bh/ar/news',
+         'via': 'official:mofa-bh-news-ar'},
     ],
     41: [
         {'url': 'https://r.jina.ai/https://news.usni.org/',
@@ -352,6 +373,17 @@ def _payload_items(payload, source_url):
         method, special = items_for(source_url, payload)
         if special:
             return special, len(text)
+    # تدقيق التغذيات 2026-11-30: صفحة X بلا منشورات مستخرجة كانت تسقط إلى الاستخراج المشتق
+    # فتُحسب «ناجحة» بعناصر مثل «This account doesn't exist» (المصدر 62 في 21 و28 نوفمبر).
+    # صفحة حساب X لا تُقبل إلا بمنشورات حقيقية من مستخرج x-profile.
+    _host = re.sub(r'^https?://(www\.)?', '', source_url).split('/')[0].lower()
+    if _host in ('x.com', 'twitter.com', 'mobile.twitter.com'):
+        low = raw.lower()
+        if "this account doesn" in low or "account doesn\u2019t exist" in low or "account doesn’t exist" in low:
+            raise ValueError("x profile: account doesn't exist")
+        if 'account suspended' in low:
+            raise ValueError('x profile: account suspended')
+        raise ValueError('x profile without extractable posts')
     items = parse(raw)
     method = 'rss'
     if not items:
@@ -434,6 +466,39 @@ def _error_text(error):
     return str(error).strip()[:180] or repr(error)[:180]
 
 
+X_SNAPSHOT_MAX_AGE_H = 24
+
+
+def _x_snapshot_items(url):
+    """منشورات حساب X من أحدث لقطة X API رسمية مودعة (أو [] مع سبب). بلا شبكة."""
+    m = re.match(r'^https?://(?:www\.)?(?:x|twitter)\.com/([A-Za-z0-9_]{1,15})/?$', url or '')
+    if not m:
+        return [], ''
+    handle = m.group(1).lower()
+    files = sorted(OUT.glob('x-api-snapshot-*.json'))[-2:]
+    if not files:
+        return [], 'x-snapshot: لا لقطة X API مودعة'
+    now = dt.datetime.now(dt.timezone.utc)
+    for path in reversed(files):
+        try:
+            snap = json.loads(path.read_text(encoding='utf-8'))
+            fetched = dt.datetime.fromisoformat(snap['fetched_utc'].replace('Z', '+00:00'))
+        except (OSError, ValueError, KeyError, TypeError) as error:
+            return [], f'x-snapshot: لقطة غير مقروءة {path.name}: {type(error).__name__}'
+        age_h = (now - fetched).total_seconds() / 3600
+        if age_h > X_SNAPSHOT_MAX_AGE_H or age_h < -1:
+            continue
+        posts = {k.lower(): v for k, v in (snap.get('accounts') or {}).items()}.get(handle) or []
+        items = [{'title': re.sub(r'\s+', ' ', p.get('text', '')).strip()[:300],
+                  'link': p.get('url') or f'https://x.com/{m.group(1)}/status/{p.get("id")}',
+                  'date': p.get('created_at', '')}
+                 for p in posts if (p.get('text') or '').strip() and p.get('id')]
+        if items:
+            return items, f'{path.name} · {snap["fetched_utc"]} · عمرها {age_h:.1f} ساعة'
+        return [], f'x-snapshot: لا منشورات للحساب {handle} في {path.name}'
+    return [], f'x-snapshot: أحدث لقطة أقدم من {X_SNAPSHOT_MAX_AGE_H} ساعة'
+
+
 def fetch(f):
     attempts = []
     for route in _routes_for(f):
@@ -505,6 +570,23 @@ def fetch(f):
                 'url': route['url'], 'via': route['via'], 'ok': False,
                 'error': message, 'tls_verification': tls_verification,
             })
+    # تدقيق التغذيات 2026-11-30: x.com يحجب عناوين مشغّل GitHub بتحدي Cloudflare، ولا يُتجاوز.
+    # المسار الرسمي البديل: لقطة X API v2 (قراءة فقط) يكتبها الروتين قبل الإطلاق عبر موصّل X
+    # بتفويض OAuth للمالك، وتُودَع بيانات في feeds/x-api-snapshot-<DATE>.json. تُقبل اللقطة
+    # فقط إن كان عمرها ≤ X_SNAPSHOT_MAX_AGE_H ساعة وفيها منشورات للحساب نفسه؛ وإلا يبقى الفشل.
+    snap_items, snap_note = _x_snapshot_items(f['url'])
+    if snap_items:
+        attempts.append({'url': f['url'], 'via': 'official-api:x-snapshot', 'ok': True,
+                         'items_count': len(snap_items), 'note': snap_note})
+        return {
+            **f, 'ok': True, 'items': snap_items, 'items_count': len(snap_items),
+            'content_chars': sum(len(i['title']) for i in snap_items),
+            'via': 'official-api:x-snapshot', 'fetched_url': f['url'],
+            'attempts': attempts, 'tls_verification': 'verified', 'snapshot_note': snap_note,
+        }
+    if snap_note:
+        attempts.append({'url': f['url'], 'via': 'official-api:x-snapshot', 'ok': False,
+                         'error': snap_note, 'tls_verification': 'verified'})
     # مسار المتصفح الثابت: بديل أخير لمصدر يحجب الطلب الآلي ويستجيب لمتصفح حقيقي.
     browser_route = BROWSER_ROUTES.get(f['num'])
     if browser_route:
