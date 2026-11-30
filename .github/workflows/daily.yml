@@ -37,6 +37,15 @@ permissions:
   contents: write
   pull-requests: write
 
+# مجموعة التزامن daily: تشغيل واحد قيد التنفيذ في الوقت نفسه.
+# cancel-in-progress: false يحمي تشغيلًا بدأ فعلًا فلا يُلغى بطلب لاحق.
+# لكن GitHub يسمح بطلب معلّق واحد فقط في المجموعة: طلب معلّق أحدث يلغي
+# الطلب المعلّق الأقدم (قيس 30/11 على 46354447941: "Canceling since a higher
+# priority waiting request for daily exists"). لذلك لا يُطلَق
+# workflow_dispatch ثانٍ وفي المجموعة تشغيل قائم أو معلّق.
+# قبل الإطلاق: /workspace/mda-runbook/pre-dispatch-check.sh
+# لا يُستعمل gh run cancel لإفساح المجال إلا بأمر صريح من المالك لتشغيل محدد.
+# لا تُغيَّر قيمة cancel-in-progress إلى true.
 concurrency:
   group: daily
   cancel-in-progress: false
