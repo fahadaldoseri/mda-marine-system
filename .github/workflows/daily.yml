@@ -140,6 +140,10 @@ jobs:
           for p in \
             "brain/archive/originals/$D" \
             "brain/cumulative-2026/daily/$D.json" \
+            "brain/cumulative-2026/event-ledger-master.json" \
+            "brain/appendices/event-code-map.json" \
+            "brain/appendices/imo-incidents.json" \
+            "brain/appendices/incident-id-map.json" \
             "brain/feeds/feeds-$D.json" \
             "brain/feeds/feeds-$D.md" \
             "brain/feeds/feeds-$D.status.json" \
@@ -158,6 +162,21 @@ jobs:
                   last[e["step"]] = e["status"]
           for k, v in last.items():
               print(k, v)
+          PY
+          # جذر علة 30/11: استئناف stale-snapshot.json من تشغيل سابق يبصم شجرة
+          # (مثل event-code-map المتحوّل أثناء الخط) لا تطابق الشجرة المستعادة + main.
+          # أي اختلاف بيانات يعيد كل الخطوات النصية المؤهلة بما فيها G000C (ك-321).
+          # نعيد بناء اللقطة بعد الاستعادة حتى لا تُعاد خطوات مكتملة بلا تغيّر لاحق.
+          python3 - "$D" << 'PY'
+          import sys
+          sys.path.insert(0, "brain/tools")
+          import runbook
+          date = sys.argv[1]
+          root = "brain"
+          roots = runbook.watch_roots(root, runbook.site_dir(root))
+          snap = runbook.snapshot(roots)
+          runbook.save_snapshot(root, date, snap)
+          print(f"لقطة الاستئناف أُعيدت لتطابق الشجرة المستعادة ({len(snap)} ملفًا). لا تُعاد الخطوات المنجزة إلا إذا تغيّر مدخل بعدها.")
           PY
 
       - name: الخط حتى G069 (ملفات الإجابة فقط، بلا نموذج)
@@ -221,6 +240,23 @@ jobs:
         if: steps.window.outputs.go == 'yes' && env.PUBLISH == 'true'
         run: echo "تلغرام ملغى بأمر المالك 2026-11-28. لا إرسال."
 
+      # رُفع قبل حفظ daily/D حتى لا يمحو git checkout -f سجلات الخطوة الجديدة
+      # (علة أثر 30/11: G000C.log الجديد غاب وبقي السجل المؤرَّخ السابق).
+      - name: سجلات التشغيل
+        if: always() && steps.window.outputs.go == 'yes'
+        uses: actions/upload-artifact@v4
+        with:
+          name: logs-${{ env.D }}
+          path: |
+            /home/ubuntu/mda-marine-system/brain/logs/runbook/
+            /home/ubuntu/mda-marine-system/brain/logs/gate-*/
+            /home/ubuntu/mda-marine-system/brain/logs/auto-heal/
+            /home/ubuntu/mda-marine-system/brain/logs/pipeline-*.json
+            /home/ubuntu/mda-marine-system/brain/logs/deliver-*.json
+            /home/ubuntu/mda-marine-system/brain/logs/publish-*-telegram.json
+            /home/ubuntu/mda-marine-system/brain/feeds/feeds-${{ env.D }}.*
+            /home/ubuntu/mda-marine-system/brain/feeds/feeds-${{ env.D }}.status.json
+          retention-days: 14
       - name: حفظ مخرجات اليوم في فرع daily/D وطلب دمج مسودة
         if: always() && steps.window.outputs.go == 'yes' && env.PUBLISH == 'true'
         working-directory: /home/ubuntu/mda-marine-system
@@ -244,21 +280,6 @@ jobs:
             --title "تقرير $D (تشغيل آلي)" --body "حكم النشر: ${VERDICT:-?}. سجل التشغيل: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
             || echo "::warning::تعذّر إنشاء طلب الدمج (إعداد Actions لا يسمح)؛ الفرع daily/$D محفوظ"
 
-      - name: سجلات التشغيل
-        if: always() && steps.window.outputs.go == 'yes'
-        uses: actions/upload-artifact@v4
-        with:
-          name: logs-${{ env.D }}
-          path: |
-            /home/ubuntu/mda-marine-system/brain/logs/runbook/
-            /home/ubuntu/mda-marine-system/brain/logs/gate-*/
-            /home/ubuntu/mda-marine-system/brain/logs/auto-heal/
-            /home/ubuntu/mda-marine-system/brain/logs/pipeline-*.json
-            /home/ubuntu/mda-marine-system/brain/logs/deliver-*.json
-            /home/ubuntu/mda-marine-system/brain/logs/publish-*-telegram.json
-            /home/ubuntu/mda-marine-system/brain/feeds/feeds-${{ env.D }}.*
-            /home/ubuntu/mda-marine-system/brain/feeds/feeds-${{ env.D }}.status.json
-          retention-days: 14
 
       - name: حفظ الجلب في فرع fetch/D
         if: always() && steps.window.outputs.go == 'yes' && github.event_name == 'schedule'
