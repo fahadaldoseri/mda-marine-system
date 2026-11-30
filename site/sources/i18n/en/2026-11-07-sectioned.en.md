@@ -26,7 +26,7 @@ The figures above distinguish official reporting from media accounts and do not 
 Overall level: high; highest: the Strait of Hormuz, the Gulf of Oman and the Arabian Gulf.
 | Sector | Level | Basis |
 |---|---|---|
-| Strait of Hormuz and Gulf of Oman | High | UKMTO; unconfirmed tanker accounts |
+| Strait of Hormuz, Gulf of Oman and the Arabian Gulf | High | UKMTO; unconfirmed tanker accounts |
 | Arabian Gulf | High | Same area |
 | Red Sea and Bab al-Mandab | Low | No qualifying incident |
 | Arabian Sea and Gulf of Aden | Moderate | No qualifying incident |

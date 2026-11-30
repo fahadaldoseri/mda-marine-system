@@ -15,7 +15,7 @@ Confidence level: medium.
 ## Geographic Distribution of Incidents
 | Sector | Coded items | Share | Source and grade |
 |---|---:|---:|---|
-| Strait of Hormuz, Gulf of Oman and Arabian Gulf | 8 | 89% | UKMTO B/2, JMIC A/2, straits.live C/3, Al Jazeera Net C/3, Mehr B/3, Bahraini Ministry of Foreign Affairs A/2 |
+| Strait of Hormuz, Gulf of Oman and the Arabian Gulf | 8 | 89% | UKMTO B/2, JMIC A/2, straits.live C/3, Al Jazeera Net C/3, Mehr B/3, Bahraini Ministry of Foreign Affairs A/2 |
 | Bab al-Mandab and the Red Sea | 0 | 0% | No new qualifying maritime item appeared in the material used |
 | Arabian Sea | 1 | 11% | United States Fifth Fleet A/2 |
 | Horn of Africa | 0 | 0% | No new qualifying maritime item appeared in the material used |
@@ -34,8 +34,8 @@ Seven items were not assigned a maritime sector because no maritime location is 
 | Confirmed incidents added in the IMO record | 0 | 0 | No change | No new entry in the displayed list (MN-2026-11-02-13; A/1) |
 The figures in the table represent the number of published or coded items and do not express the number of attacks. The comparison with the previous figure is measured against the latest edition available in the current material.
 ## Threat Level
-Overall level: very high — highest sector: Strait of Hormuz, Gulf of Oman and Arabian Gulf. The assessment rests on three official warnings issued during the period, including an attack report inside the Strait of Hormuz and an update to an earlier warning, which is the highest official frequency in the recent period. Unconfirmed accounts do not raise the threat level before official confirmation or two independent sources (MN-2026-11-02-01 to MN-2026-11-02-05; B/2).
-- Level in the Strait of Hormuz, Gulf of Oman and Arabian Gulf: very high.
+Overall level: very high — highest sector: Strait of Hormuz, Gulf of Oman and the Arabian Gulf. The assessment rests on three official warnings issued during the period, including an attack report inside the Strait of Hormuz and an update to an earlier warning, which is the highest official frequency in the recent period. Unconfirmed accounts do not raise the threat level before official confirmation or two independent sources (MN-2026-11-02-01 to MN-2026-11-02-05; B/2).
+- Level in the Strait of Hormuz, Gulf of Oman and the Arabian Gulf: very high.
 - Level in Bab al-Mandab and the Red Sea: low. No new qualifying maritime incident was recorded in the material used.
 - Level in the Arabian Sea: low. One item was recorded on a non-hostile maritime support mission (MN-2026-11-02-10; A/2).
 - Level in the Horn of Africa: low. No new qualifying maritime item was observed.

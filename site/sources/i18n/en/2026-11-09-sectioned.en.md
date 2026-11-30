@@ -39,9 +39,9 @@ Reported activity is concentrated around Khasab, the Strait of Hormuz, and the G
 The figures above distinguish UKMTO headlines, media reporting, and additions to the official IMO register. The number of headlines must not be converted into the number of ships or attacks. Undated figures or figures that conflict across headlines are excluded, and no new cumulative figure is adopted.
 
 ## Threat Level
-Overall level: Very high — highest sector: Strait of Hormuz, Gulf of Oman, and the Arabian Gulf.
+Overall level: Very high — highest sector: Strait of Hormuz, Gulf of Oman and the Arabian Gulf.
 
-Level in the Strait of Hormuz, Gulf of Oman, and the Arabian Gulf: Very high
+Level in the Strait of Hormuz, Gulf of Oman and the Arabian Gulf: Very high
 Level in Bab el-Mandeb and the Red Sea: Low
 Level in the Arabian Sea: Low
 Level in the Horn of Africa: Medium
@@ -49,7 +49,7 @@ Level in the Indian Ocean: Low
 
 | Sector | Level | Brief basis |
 |---|---|---|
-| Strait of Hormuz, Gulf of Oman, and the Arabian Gulf | Very high | Four qualifying incidents. |
+| Strait of Hormuz, Gulf of Oman and the Arabian Gulf | Very high | Four qualifying incidents. |
 | Bab el-Mandeb and the Red Sea | Low | No new incident in the Red Sea. |
 | Arabian Sea | Low | No new incident in the Arabian Sea. |
 | Horn of Africa | Medium | No confirmed new development. |
