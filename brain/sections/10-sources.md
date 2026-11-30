@@ -158,8 +158,6 @@
 |---:|---|---|
 | 1 | UKMTO — الحوادث الأخيرة | https://www.ukmto.org/recent-incidents |
 | 2 | UKMTO — التحذيرات 2026 | https://r.jina.ai/https://www.ukmto.org/ukmto-products/warnings/2026 |
-| 3 | UKMTO — التنبيهات الإرشادية 2026 | https://r.jina.ai/https://www.ukmto.org/ukmto-products/advisories/2026 |
-| 4 | UKMTO — التقارير الأسبوعية 2026 | https://r.jina.ai/https://www.ukmto.org/ukmto-products/weekly-reports/2026 |
 | 5 | IMO — سجل الحوادث المؤكدة | https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx |
 | 6 | straits.live | https://straits.live/feed.xml |
 | 6 | straits.live | https://straits.live/briefs/feed.xml |
@@ -169,15 +167,11 @@
 | 10 | الجزيرة نت | https://www.ajnet.me/rss |
 | 11 | الجزيرة الإنجليزية | https://www.aljazeera.com/xml/rss/all.xml |
 | 12 | OFAC — الإجراءات الأخيرة | https://ofac.treasury.gov/rss.xml |
-| 13 | ShipNext — التحقق من السفن | https://shipnext.com/vessel/9315159-cameroon-prosperity |
 | 14 | قناة العربية | https://www.alarabiya.net/feed/rss2/ar.xml |
 | 14 | قناة العربية | https://www.alarabiya.net/feed/rss2/ar/arab-and-world.xml |
 | 14 | قناة العربية | https://www.alarabiya.net/feed/rss2/ar/aswaq.xml |
 | 16 | حساب @bna_ar على X | https://www.bahrain.bh/wps/portal/en/BNP/RssFeedReader |
 | 17 | حساب @bna_en على X | https://web.archive.org/web/20260108135704/https://www.bna.bh/en/RSSFeeds.aspx?cms=iQRpheuphYtJ6pyXUGiNqqtA5DItoRVa |
-| 20 | جريدة الأيام | http://feeds.feedburner.com/alayam-news-list-all |
-| 20 | جريدة الأيام | http://feeds.feedburner.com/alayam-online-international-news |
-| 20 | جريدة الأيام | https://www.alayam.com/pages/rss |
 | 21 | جريدة أخبار الخليج | https://akhbar-alkhaleej.com/ |
 | 22 | جريدة البلاد | https://www.albiladpress.com/rss |
 | 23 | Gulf Daily News | https://www.gdnonline.com |
@@ -188,15 +182,9 @@
 | 25 | وكالة أنباء الإمارات (وام) | https://www.wam.ae/en/rss |
 | 26 | وكالة الأنباء السعودية (واس) | https://www.spa.gov.sa/rss.xml |
 | 26 | وكالة الأنباء السعودية (واس) | https://www.spa.gov.sa/feed |
-| 27 | وكالة الأنباء الكويتية (كونا) | https://www.kuna.net.kw |
-| 28 | وكالة الأنباء العُمانية | https://omannews.gov.om/rss.ona |
-| 28 | وكالة الأنباء العُمانية | https://omannews.gov.om/rssinfo/ |
-| 29 | البحرية الملكية البريطانية | https://www.royalnavy.mod.uk/news |
 | 30 | القيادة المركزية الأمريكية (سنتكوم) | https://www.centcom.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=808&isdashboardselected=0&max=20 |
 | 31 | JMIC | https://combinedmaritimeforces.com/feed/ |
 | 32 | IMB/ICC — القرصنة | https://icc-ccs.org/feed/ |
-| 33 | MARAD/MSCI | https://www.maritime.dot.gov/rss.xml |
-| 34 | MSCIO | https://www.mscio.eu/alerts/ |
 | 35 | Splash 247 | https://splash247.com/feed/ |
 | 35 | Splash 247 | https://splash247.com/feed/atom/ |
 | 36 | Lloyd's List | https://www.lloydslist.com/rss/lloyds-list |
@@ -223,7 +211,6 @@
 | 54 | Bloomberg | https://feeds.bloomberg.com/markets/news.rss |
 | 54 | Bloomberg | https://feeds.bloomberg.com/politics/news.rss |
 | 55 | Axios | https://api.axios.com/feed/ |
-| 58 | المركز الإعلامي للقوات المسلحة اليمنية | https://yafm.net/ |
 | 15 | حساب @UK_MTO على X | https://x.com/UK_MTO |
 | 17 | حساب @bna_en على X | https://x.com/bna_en |
 | 18 | حساب @bahdiplomatic على X | https://x.com/bahdiplomatic |
@@ -235,6 +222,30 @@
 | 61 | حساب @ERYANIM على X | https://x.com/ERYANIM |
 | 14 | قناة العربية — الحساب الرسمي على X | https://x.com/AlArabiya |
 | 42 | Naval News — الحساب الرسمي على X | https://x.com/navalnewscom |
+
+---
+
+## مسارات آلية موقوفة بقرار المالك (30 نوفمبر 2026)
+
+صفوف نُقلت من جدول التغذيات الآلية أعلاه بعد تدقيق المصادر في 30 نوفمبر 2026، لأن نجاحها كان كاذبًا (تكرار، أو أداة تحقق لا تغذية، أو عناصر قوائم، أو تغذية متوقفة) أو لأن الجهة لم تعد موجودة. تبقى المصادر في السجل المعتمد بعدده كاملًا، وتُسجَّل في `MANUAL_REFERENCE` بسبب مكتوب في `tools/source_channels.py`، فلا تُجلب آليًا ولا تُحسب فشلًا. هذا الجدول للتوثيق فقط، ولا يقرؤه فحص التغذيات لأنه خارج قسم «تغذيات RSS». القياس في `sources-audit-2026-11-30.md` لدى المشغّل.
+
+| # | المصدر | المسار الموقوف | القرار |
+|---:|---|---|---|
+| 41 | USNI News — تغذية عبر وسيط قراءة | https://r.jina.ai/https://news.usni.org/feed | حُذف صف الوسيط وحده (قرار المالك 30 نوفمبر)؛ المصدر يبقى آليًا بصفه المباشر |
+| 62 | حساب @Yemenarmyeng على X | https://x.com/Yemenarmyeng | مُوقَف: الحساب غير موجود على X |
+| 3 | UKMTO — التنبيهات الإرشادية 2026 | https://r.jina.ai/https://www.ukmto.org/ukmto-products/advisories/2026 | مرجع يدوي |
+| 4 | UKMTO — التقارير الأسبوعية 2026 | https://r.jina.ai/https://www.ukmto.org/ukmto-products/weekly-reports/2026 | مرجع يدوي |
+| 13 | ShipNext — التحقق من السفن | https://shipnext.com/vessel/9315159-cameroon-prosperity | مرجع يدوي |
+| 20 | جريدة الأيام | http://feeds.feedburner.com/alayam-news-list-all | مُوقَف |
+| 20 | جريدة الأيام | http://feeds.feedburner.com/alayam-online-international-news | مُوقَف |
+| 20 | جريدة الأيام | https://www.alayam.com/pages/rss | مُوقَف |
+| 27 | وكالة الأنباء الكويتية (كونا) | https://www.kuna.net.kw | مرجع يدوي |
+| 28 | وكالة الأنباء العُمانية | https://omannews.gov.om/rss.ona | مرجع يدوي |
+| 28 | وكالة الأنباء العُمانية | https://omannews.gov.om/rssinfo/ | مرجع يدوي |
+| 29 | البحرية الملكية البريطانية | https://www.royalnavy.mod.uk/news | مرجع يدوي |
+| 33 | MARAD/MSCI | https://www.maritime.dot.gov/rss.xml | مرجع يدوي |
+| 34 | MSCIO | https://www.mscio.eu/alerts/ | مرجع يدوي |
+| 58 | المركز الإعلامي للقوات المسلحة اليمنية | https://yafm.net/ | مُوقَف |
 
 ---
 
@@ -308,7 +319,7 @@
 | 55 | Axios | https://www.axios.com/ | صحافة عالمية (تغذية) | B · 3 | تغذية فعّالة (100 عنصر · مادة اليوم) |
 | 56 | المجلس الأعلى للمقاومة الشعبية — اليمن | https://x.com/YemenResistanc1 | حساب رسمي — طرف في الصراع | B · 3 | **تصحيح مُعرّف**: الصيغة الصحيحة YemenResistanc1 (السابقة ردّت 404) |
 | 57 | الناطق الرسمي للقوات المسلحة اليمنية | https://x.com/spokespersonyem | حساب رسمي — طرف في الصراع | B · 3 | **تصحيح مُعرّف**: الصيغة الصحيحة spokespersonyem (السابقة ردّت 404) |
-| 58 | المركز الإعلامي للقوات المسلحة اليمنية | https://yafm.net/ | موقع رسمي — طرف في الصراع | B · 3 | موقع رسمي يُفتح آليًا (5873 حرفًا) بلا تغذية |
+| 58 | المركز الإعلامي للقوات المسلحة اليمنية | https://yafm.net/ | موقع رسمي — طرف في الصراع | B · 3 | **مُوقَف 2026-11-30 بقرار المالك: نجاح كاذب؛ 47 رابطًا كلها إلى الصفحة الرئيسية بلا تاريخ ومتطابقة بين 29 و30 نوفمبر. الجهة نفسها مغطاة بقناتها الرسمية على تليغرام t.me/army21ye (المصدر 59).** (سابقًا: موقع رسمي يُفتح آليًا (5873 حرفًا) بلا تغذية) |
 | 59 | المتحدث العسكري للطرف المقابل (تليغرام) | https://t.me/army21ye | قناة رسمية — الطرف المقابل | B · 3 | معاينة تليغرام العامة تُقرأ (8000 حرف) وحساب X لصاحبها موقوف — **لإقرار التوازن** |
 
 **قاعدة توازن معتمدة (22 أكتوبر 2026):** يُمثَّل طرفا الصراع اليمني بمصادر رسمية متكافئة الدرجة (B · 3)، ويُوسم كل مصدر بجهته صراحةً عند الاستشهاد. ومصادر الطرف المقابل تُقرأ من قنواتها المفتوحة (تليغرام) لا من منصّات موقوفة أو محجوبة.
