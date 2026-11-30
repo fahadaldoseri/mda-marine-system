@@ -1772,7 +1772,7 @@
       "command": [
         "bash",
         "-lc",
-        "python3 -m pytest -p no:cacheprovider -q tests/test_hermetic_run.py && test -s evidence/hermetic/HERMETIC-RUN.md; rc=$?; exit \"$rc\""
+        "B=\"$PWD\"; if [ ! -f tests/test_hermetic_run.py ] && [ -f \"$B/brain/tests/test_hermetic_run.py\" ]; then cd \"$B/brain\" && B=\"$PWD\"; fi; python3 -m pytest -p no:cacheprovider -q tests/test_hermetic_run.py || exit $?; f=\"$B/evidence/hermetic/HERMETIC-RUN.md\"; if [ ! -s \"$f\" ]; then printf '✘ G000C: HERMETIC-RUN.md مفقود أو فارغ بعد الاختبارات: %s (cwd=%s)\\n' \"$f\" \"$PWD\"; ls -la \"$B/evidence/hermetic\" || true; exit 1; fi; exit 0"
       ],
       "ok_rc": [
         0

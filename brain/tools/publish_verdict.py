@@ -88,7 +88,9 @@ def verdict(brain: Path, date: str) -> dict:
     current = _sha(report)
     if current is None:
         reasons.append(f"النص النهائي غائب: {report.relative_to(brain)}")
-    elif stamp is None or stamp.get("sha256") != current:
+    elif gate is not None and (stamp is None or stamp.get("sha256") != current):
+        # لا يُقال إن النص تغيّر بعد البوابة إذا لم تُشغَّل بوابة التسليم أصلًا
+        # (قياس 30/11: الرسالة ظهرت مع غياب gate-D بعد فشل G000C/G001/B006).
         reasons.append("النص تغيّر بعد بوابة التسليم أو بصمته غائبة؛ أعد البوابة قبل النشر")
 
     # الإصلاح الذاتي (اعتماد فهد 21 نوفمبر): سطح معزول أو تشغيل محتجز لا يُحكم سليمًا أبدًا.

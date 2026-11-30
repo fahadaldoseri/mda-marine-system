@@ -109,7 +109,7 @@ def run_batch(texts, system, model, workers, tmpdir):
         p = subprocess.run(cmd, capture_output=True, text=True)
     except FileNotFoundError:
         print(f'  ⚠ عميل النموذج غير مثبّت في هذه البيئة ({CLIENT_CMD[0]}) — لم يُجرَ التحرير الآلي؛ اضبط LLM_CLIENT_CMD')
-        return None
+        return 'NO_CLIENT'
     if p.returncode != 0:
         print('  ✘ فشل النداء:', (p.stderr or p.stdout).strip()[:300])
         return None
@@ -155,6 +155,11 @@ def main():
     import tempfile
     tmp = Path(tempfile.mkdtemp(prefix='edit-pass-'))
     rows = run_batch([sections[i][1] for i in idxs], build_system(), a.model, a.workers, tmp)
+    if rows == 'NO_CLIENT':
+        # مسار الإجابات فقط / GitHub Actions بلا manus-node: لا تحرير، النص يبقى كما كُتب.
+        # قياس 30/11 G007: رمز 1 كان تحذيرًا في الكتيب (warn_rc) لا مانعًا.
+        print('  ⏭ تُخطّي التحرير الآلي: لا عميل نموذج، والتقرير الموجود لم يُعدَّل')
+        return 0
     if rows is None:
         return 1
 

@@ -346,8 +346,11 @@ def _listening(port):
 _old_ports = [p for p in (8080, 8090) if _listening(p)]
 check(not _old_ports, "لا خوادم معاينة قديمة معلّقة (8080/8090)",
       f"خوادم قديمة لا يزالت تعمل على: {_old_ports} — أوقفها لتجنّب مهام خدمية عالقة في لوحة المهام")
-check(_listening(3000), "خادم المعاينة يعمل على المنفذ المعتمد (3000)",
-      "خادم المعاينة غير مستمع على 3000 — شغّل tools/ensure_devserver.sh 3000")
+# تعليق القسم: «تحذير لا فشل: مسار التسليم المعتمد هو الموقع الدائم».
+# قياس 30/11: check() جعل المنفذ 3000 فشلاً في GitHub Actions (لا خادم معاينة)،
+# فظهر «ممنوع التسليم» بينما الكتيب يمرّر الرمز 1 كتحذير (warn_rc).
+warn(_listening(3000), "خادم المعاينة يعمل على المنفذ المعتمد (3000)",
+     "خادم المعاينة غير مستمع على 3000 — شغّل tools/ensure_devserver.sh 3000")
 _chr = int((_sp.run(['bash', '-lc', "pgrep -c chromium 2>/dev/null || echo 0"], capture_output=True, text=True).stdout.strip().splitlines() or ['0'])[0].strip() or 0)
 if _chr > 25:
     warns.append(f"عدد عمليات المتصفح مرتفع ({_chr}) — أغلق جلسات المتصفح غير المستخدمة")

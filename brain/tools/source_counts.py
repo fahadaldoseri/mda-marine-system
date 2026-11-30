@@ -674,7 +674,7 @@ def sync_english_dynamic(date: str) -> bool:
     en_ledger = ledger_events_line_en(date)
     if en_ledger:
         replaced, n = re.subn(
-            r"^(?:Total coded incidents:|Coded incidents\b).*$",
+            r"^(?:Total coded incidents(?: in this report)?:|Coded incidents\b).*$",
             en_ledger, t, count=1, flags=re.M)
         if n:
             t = replaced
