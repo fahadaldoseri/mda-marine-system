@@ -15,6 +15,8 @@ from check_source_daily_coverage import validate  # noqa: E402
 def valid_result() -> dict:
     return {
         "approved_source_count": 62,
+        "manifest_declared_source_count": 62,
+        "approved_source_floor": 62,
         "checked_union_manual_count": 62,
         "checked_missing_sources": [],
         "checked_unknown_sources": [],

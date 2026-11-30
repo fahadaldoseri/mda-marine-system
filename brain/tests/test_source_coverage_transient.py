@@ -66,6 +66,8 @@ def result_with(nums: list[int]) -> dict:
     return {
         "sources": sources,
         "approved_source_count": 62,
+        "manifest_declared_source_count": 62,
+        "approved_source_floor": 62,
         "checked_union_manual_count": 62,
         "checked_unique_count": 60,
         "status_declared_checked": 60,

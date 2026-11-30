@@ -184,6 +184,9 @@ def test_source_route_coverage() -> None:
         (root / "feeds" / "feeds-2026-11-06.status.json").write_text(
             json.dumps({"checked_feeds": [{"num": 1, "ok": True}], "manual_reference": []}), encoding="utf-8")
         (root / "tools" / "content_extractors.py").write_text("def extract():\n    return []\n", encoding="utf-8")
+        (root / "appendices").mkdir()
+        (root / "appendices" / "sources-manifest.json").write_text(
+            json.dumps({"approved_source_count": 1, "approved_source_floor": 1}), encoding="utf-8")
         m.approved = lambda: [1]
         m.routed = lambda: {1}
         m.manual = lambda: set()

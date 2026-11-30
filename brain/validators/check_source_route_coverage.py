@@ -74,6 +74,23 @@ def main() -> int:
     missing = sorted(ap - covered)
     if missing:
         problems.append(f'مصادر معتمدة بلا مسار معلن: {missing}')
+    # قرار المالك 2026-11-30 (السجل ينمو): مسار أو قيد يدوي لرقم خارج السجل = مصدر غير معلن ⇒ مانع،
+    # والسجل لا يقل عن أرضية المانيفست ويطابق العدد المعلن فيه.
+    stray = sorted((rt | manual_nums) - ap)
+    if stray:
+        problems.append(f'مسار آلي أو قيد يدوي لمصدر غير مسجّل في السجل المعتمد: {stray}')
+    try:
+        man = json.loads((B / 'appendices' / 'sources-manifest.json').read_text(encoding='utf-8'))
+    except (OSError, ValueError) as e:
+        man = {}
+        problems.append(f'تعذّر قراءة sources-manifest.json: {type(e).__name__}')
+    floor, declared = man.get('approved_source_floor'), man.get('approved_source_count')
+    if not isinstance(floor, int) or len(ap) < floor:
+        problems.append(f'السجل المعتمد {len(ap)} أقل من الأرضية المعلنة أو الأرضية غائبة: {floor!r}')
+    if declared != len(ap):
+        problems.append(f'المانيفست يعلن {declared} والسجل المعتمد {len(ap)}')
+    if ap != set(range(1, len(ap) + 1)):
+        problems.append(f'أرقام السجل المعتمد ليست متصلة 1..{len(ap)}')
     both = sorted(rt & manual_nums)
     if both:
         problems.append(f'مصادر مُعلنة مسارًا آليًا وفي «مرجعية يدوية» معًا: {both}')

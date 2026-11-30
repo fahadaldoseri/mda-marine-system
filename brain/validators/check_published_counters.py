@@ -174,7 +174,8 @@ def check_sources_count(brain: pathlib.Path, date: str, out: list, blockers: lis
     claims = []
     for rel in scan:
         for i, line in enumerate(text(brain / rel).splitlines(), 1):
-            if re.search(r'(37|40|62)[^\n]{0,25}مصدر|مصدر[^\n]{0,25}(37|40|62)', line) \
+            # السجل ينمو (قرار 2026-11-30): يُفحص كل عدد قديم معروف والعدد الحالي معًا.
+            if re.search(r'(37|40|62|%d)[^\n]{0,25}مصدر|مصدر[^\n]{0,25}(37|40|62|%d)' % (n, n), line) \
                     and '**' in line and str(n) not in line:
                 claims.append(f'{rel}:{i}')
     if claims:

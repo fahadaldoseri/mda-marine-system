@@ -323,6 +323,13 @@ def reason_for_zero(number: int, manual: set[int], feed_routes: list[dict[str, A
     return "ب", f"المسار أنتج {item_count} عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة"
 
 
+def _manifest_value(brain: Path, key: str) -> int | None:
+    """قيمة عددية من sources-manifest.json، أو None إن غابت (البوابة تمنع الغياب)."""
+    manifest = json.loads((brain / "appendices" / "sources-manifest.json").read_text(encoding="utf-8"))
+    value = manifest.get(key)
+    return int(value) if isinstance(value, int) and not isinstance(value, bool) else None
+
+
 def measure(brain: Path, date: str, days: int) -> dict[str, Any]:
     end = valid_date(date)
     if days < 1:
@@ -403,7 +410,10 @@ def measure(brain: Path, date: str, days: int) -> dict[str, Any]:
         "period_end": end.isoformat(), "days": days,
         "manifest_path": str(brain / "appendices" / "sources-manifest.json"),
         "registry_path": str(brain / "appendices" / "source-reliability-40.json"),
-        "approved_source_count": len(registry), "manifest_declared_source_count": 62,
+        "approved_source_count": len(registry),
+        # قرار المالك 2026-11-30: لا رقم ثابت؛ المعلن والأرضية يُقرآن من المانيفست نفسه.
+        "manifest_declared_source_count": _manifest_value(brain, "approved_source_count"),
+        "approved_source_floor": _manifest_value(brain, "approved_source_floor"),
         "route_declared_unique_count": len(route_nums), "route_declared_row_count": len(feeds),
         "manual_reference_count": len(manual), "manual_reference": sorted(manual),
         "manual_reference_reasons": {str(k): v for k, v in sorted(manual_reasons.items())},

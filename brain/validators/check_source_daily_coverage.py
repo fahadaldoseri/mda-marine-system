@@ -94,8 +94,16 @@ def validate(result: dict[str, Any], brain: Path | None = None, date: str = "") 
     manual_reasons = {int(x) for x in result.get("manual_reference_reasons", {})}
     sources = result.get("sources", [])
     source_numbers = {int(x.get("num")) for x in sources if isinstance(x, dict) and "num" in x}
-    if approved != 62:
-        problems.append(f"السجل الحاكم لا يساوي 62: {approved}")
+    # قرار المالك 2026-11-30: السجل ينمو ولا يُقفل على 62. الشرط: عدد السجل = المعلن في المانيفست،
+    # ولا يقل عن الأرضية المعلنة فيه (62). غياب الأرضية أو المعلن فشل مغلق، والنقص تحت الأرضية مانع.
+    floor = result.get("approved_source_floor")
+    declared = result.get("manifest_declared_source_count")
+    if not isinstance(floor, int) or isinstance(floor, bool) or floor < 1:
+        problems.append(f"أرضية السجل الحاكم غير معلنة في المانيفست: {floor!r}")
+    elif approved < floor:
+        problems.append(f"السجل الحاكم أقل من الأرضية {floor}: {approved} (الحذف ممنوع؛ الإيقاف بسبب في MANUAL_REFERENCE)")
+    if declared != approved:
+        problems.append(f"المانيفست يعلن {declared} والسجل الحاكم {approved}")
     if source_numbers != set(range(1, approved + 1)):
         problems.append(f"أرقام السجل الحاكم ليست 1..{approved}: {sorted(source_numbers)}")
     if checked != approved:
