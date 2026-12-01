@@ -127,7 +127,7 @@ jobs:
           if git fetch -q origin "fallback/$D" 2>/dev/null && git archive FETCH_HEAD "brain/fallback/$D" 2>/dev/null | tar -x -C "$FALLBACK_DIR/$D" --strip-components=3; then
             echo "استُعيدت إجابات احتياطية: $(ls "$FALLBACK_DIR/$D" | tr '\n' ' ')"
           else echo "لا إجابات احتياطية"; fi
-          git archive HEAD "fallback-answers/$D" 2>/dev/null | tar -x -C "$FALLBACK_DIR/$D" --strip-components=2 && echo "استُعيدت إجابات من المستودع: $(ls "$FALLBACK_DIR/$D" | tr '\n' ' ')" || true
+          git archive HEAD "brain/fallback-answers/$D" 2>/dev/null | tar -x -C "$FALLBACK_DIR/$D" --strip-components=3 && echo "استُعيدت إجابات من المستودع: $(ls "$FALLBACK_DIR/$D" | tr '\n' ' ')" || true
 
       - name: استئناف المخرجات المحفوظة بلا إعادة الكتابة
         if: steps.window.outputs.go == 'yes' && inputs.resume
