@@ -1,0 +1,138 @@
+{
+ "title": "التقرير اليومي لأمن الملاحة",
+ "date_label": "01/12/2026",
+ "threat_level": "متوسط",
+ "threat_zones": {
+  "overall": "متوسط",
+  "rank": 2,
+  "top_zone": "مضيق هرمز وخليج عُمان والخليج العربي",
+  "window": "خلال 24 ساعة السابقة",
+  "counter": {
+   "total": 2,
+   "qualifying": 1,
+   "confirmed": 0,
+   "probable": 0,
+   "unconfirmed_qualifying": 1,
+   "unconfirmed_total": 2,
+   "excluded": 1,
+   "nonspatial": 0
+  },
+  "zones": [
+   {
+    "id": "Z1",
+    "name": "مضيق هرمز وخليج عُمان والخليج العربي",
+    "level": "متوسط",
+    "rank": 2,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 1,
+    "carry_over": false
+   },
+   {
+    "id": "Z2",
+    "name": "باب المندب والبحر الأحمر",
+    "level": "منخفض",
+    "rank": 1,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": false
+   },
+   {
+    "id": "Z3",
+    "name": "بحر العرب",
+    "level": "منخفض",
+    "rank": 1,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": false
+   },
+   {
+    "id": "Z4",
+    "name": "القرن الأفريقي",
+    "level": "متوسط",
+    "rank": 2,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": true
+   },
+   {
+    "id": "Z5",
+    "name": "المحيط الهندي",
+    "level": "منخفض",
+    "rank": 1,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": false
+   }
+  ]
+ },
+ "imo_incidents": 146,
+ "summary": "أعلنت القيادة المركزية الأمريكية تدمير زورق مسيّر إيراني حاول زرع ألغام في مضيق هرمز في 29/11/2026 قبل وضع أي لغم. مسارات العبور الرئيسية خالية من الألغام. لا واقعة رسمية جديدة في 01/12/2026.",
+ "directives": [
+  "رفع التأهب عند عبور مضيق هرمز",
+  "الالتزام بمسارات العبور الرئيسية",
+  "الإبلاغ الفوري عن أي جسم عائم إلى UKMTO"
+ ],
+ "monitoring": [
+  "متابعة أي بلاغ UKMTO عن لغم أو جسم عائم في مضيق هرمز",
+  "مراقبة مسارات العبور الرئيسية يوميًا"
+ ],
+ "sources_status": "الحجب المعروف لحسابات X وgCaptain مفصح عنه ولا يوقف الخط. المصادر الرسمية المتاحة تُستخدم كما هي.",
+ "additional_context": "تتكرر محاولات استخدام الزوارق المسيّرة في المنطقة. القوات الأمريكية تؤكد باستمرار أن الممرات الرئيسية تبقى آمنة للعبور التجاري. الوضع مستقر نسبيًا والتهديد متوسط.",
+ "threat_zone_levels": {
+  "Z1": "متوسط",
+  "Z2": "منخفض",
+  "Z3": "منخفض",
+  "Z4": "متوسط",
+  "Z5": "منخفض"
+ },
+ "lede": "المستوى العام متوسط. ويظل مضيق هرمز وخليج عُمان والخليج العربي أعلى القطاعات عند مستوى متوسط.",
+ "decision_card": {
+  "risk": "متوسط",
+  "risk_kind": "med",
+  "risk_ref": "بطاقة الترويسة: مستوى التهديد"
+ },
+ "map": {
+  "points": [],
+  "points_note": "",
+  "points_stats": {
+   "events": 0,
+   "with_area": 0,
+   "drawn": 0,
+   "exact": 0,
+   "approximate": 0,
+   "off_map": 0,
+   "excluded": 0,
+   "confirmed": 0,
+   "probable": 0,
+   "unconfirmed": 0,
+   "not_qualifying": 0,
+   "status_unknown": 0
+  }
+ },
+ "sources_approved": 62,
+ "sources_checked": 49,
+ "sources_ok": 40,
+ "sources_failed": 9,
+ "sources_manual_reference": [
+  3,
+  4,
+  13,
+  20,
+  27,
+  28,
+  29,
+  33,
+  34,
+  39,
+  52,
+  58,
+  62
+ ],
+ "sources_manual_reference_count": 13,
+ "sources_line": "المصادر: 62 معتمدة = 49 بالمسار الآلي + 13 بالمرجعية اليدوية. الفحص: 40 ناجحة. 9 متعذّر: UKMTO — الحوادث الأخيرة — تغذية معطوبة · قناة العربية — حجب المصدر · @bna_en — حجب المصدر · @UK_MTO — حجب المصدر · @bahdiplomatic — حجب المصدر · @YemenResistanc1 — حجب المصدر · @spokespersonyem — حجب المصدر · @CJFCSpox — حجب المصدر · @ERYANIM — حجب المصدر. المرجعية اليدوية: 13 يُفحص يدويًا."
+}

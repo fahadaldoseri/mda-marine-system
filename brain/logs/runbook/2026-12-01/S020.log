@@ -1,0 +1,21 @@
+  تغذيات مرصودة: 66
+  نجح: 40 مصدرًا (51 مسارًا) · فشل: 9 مصدرًا · يُفحص بالمتصفح: 0 · عناصر مقروءة: 1526
+  ◻ مرجعية تُراجع يدويًا: 13 مصدرًا · الأرقام: [3, 4, 13, 20, 27, 28, 29, 33, 34, 39, 52, 58, 62]
+   ✘ 1 UKMTO — الحوادث الأخيرة: all routes failed: primary: placeholder items only (1 undated, self-linked) · curl: placeholder items only (1 undated, self-linked) · curl أعاد محتوى غير مقروء | official-page:jina.ai/ukmto-incidents: derived items without real content (0) · curl: derived items without real content (0) · curl أعاد محتوى غير مقروء | browser: placeholder items only (1 undated, self-linked)
+   ✘ 14 قناة العربية: all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)
+   ✘ 17 حساب @bna_en على X: all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403) | official:bna-en-rss-local: حجب مصدر — human verification page (HTTP 405) | official:bna-en-rss: حجب مصدر — human verification page (HTTP 405)
+   ✘ 15 حساب @UK_MTO على X: all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: لا لقطة X API مودعة | browser: مسار المتصفح: مرئي: HTTP 403 · 44695B — تحدي قائم | مرئي: HTTP 403 · 44695B — تحدي قائم | مرئي: HTTP 403 · 44695B — تحدي قائم | مجرَّد: HTTP 403 · 44738B — تحدي قائم
+   ✘ 18 حساب @bahdiplomatic على X: all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official:mofa-bh-news-ar: حجب مصدر — human verification page (HTTP 405) | official-api:x-snapshot: x-snapshot: لا لقطة X API مودعة | browser: مسار المتصفح: مرئي: HTTP 403 · 44716B — تحدي قائم | مرئي: HTTP 403 · 44737B — تحدي قائم | مرئي: HTTP 403 · 44716B — تحدي قائم | مجرَّد: HTTP 403 · 44737B — تحدي قائم
+   ✘ 56 حساب @YemenResistanc1 على X: all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: لا لقطة X API مودعة | browser: مسار المتصفح: مرئي: HTTP 403 · 44722B — تحدي قائم | مرئي: HTTP 403 · 44743B — تحدي قائم | مرئي: HTTP 403 · 44722B — تحدي قائم | مجرَّد: HTTP 403 · 44765B — تحدي قائم
+   ✘ 57 حساب @spokespersonyem على X: all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: لا لقطة X API مودعة | browser: مسار المتصفح: مرئي: HTTP 403 · 44722B — تحدي قائم | مرئي: HTTP 403 · 44722B — تحدي قائم | مرئي: HTTP 403 · 44722B — تحدي قائم | مجرَّد: HTTP 403 · 44743B — تحدي قائم
+   ✘ 60 حساب @CJFCSpox على X: all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: لا لقطة X API مودعة | browser: مسار المتصفح: مرئي: HTTP 403 · 44701B — تحدي قائم | مرئي: HTTP 403 · 44701B — تحدي قائم | مرئي: HTTP 403 · 44701B — تحدي قائم | مجرَّد: HTTP 403 · 44722B — تحدي قائم
+   ✘ 61 حساب @ERYANIM على X: all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: لا لقطة X API مودعة | browser: مسار المتصفح: مرئي: HTTP 403 · 44698B — تحدي قائم | مرئي: HTTP 403 · 44719B — تحدي قائم | مرئي: HTTP 403 · 44698B — تحدي قائم | مجرَّد: HTTP 403 · 44719B — تحدي قائم
+   ◐ 31 JMIC: محتوى متقادم — عمر أحدث مادة 18 يومًا
+   ◐ 32 IMB/ICC — القرصنة: محتوى متقادم — عمر أحدث مادة 47 يومًا
+  ✔ حُفظ: feeds-2026-12-01.json / .md / .status.json — الحالة: degraded
+  · لا علامة تشغيل: /home/ubuntu/mda-marine-system/brain/logs/pipeline-2026-12-01.json — إنشاء علامة pipeline عبر write_mark
+  ✔ العلامة (pipeline): /home/ubuntu/mda-marine-system/brain/logs/pipeline-2026-12-01.json · المخطط v1 · نص التقرير موجود: False · المصادر: 62/49/40 · البوابة: not_run
+  · أضيف أثر الإنشاء: created_by=mark_components
+  ✔ حُدّثت المكوّنات ['feeds'] من المخرجات · الحالة العامة: degraded
+     feeds: {"status": "degraded", "checked": 49, "ok": 40, "failed": 9, "failed_feeds": [{"num": 1, "name": "UKMTO — الحوادث الأخيرة", "error
+elapsed_seconds=345.990104
