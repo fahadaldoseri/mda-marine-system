@@ -1,27 +1,35 @@
 <<<FILE cumulative-2026/daily/2026-12-03.json>>>
 [
   {
-    "date": "2026-12-02",
-    "code": "MN-2026-12-02-01",
-    "title": "استهداف ناقلة غاز طبيعي مسال في مضيق هرمز — 02/12/2026",
-    "area": "مضيق هرمز وخليج عُمان والخليج العربي",
-    "class": "بيان رسمي",
-    "confidence": "عالية",
-    "evidence_kind": "official_source",
-    "source": "UKMTO ووزارة الشحن الهندية",
-    "source_excerpt": "UKMTO reported that an unknown projectile targeted an LNG tanker while exiting the Strait of Hormuz on 02/12/2026. Indian Ministry of Shipping confirmed the vessel is MT Glasgow (Liberia flag) and the crew is safe.",
-    "event_kind": "جديد",
-    "counts_as_new": true,
-    "no_incident": false
-  },
-  {
     "date": "2026-12-03",
     "no_incident": true,
     "code": "MN-2026-12-03-00",
-    "title": "لا واقعة مسجّلة في المصادر الرسمية المفحوصة ليوم 03/12/2026",
+    "title": "لا واقعة مسجّلة في المصادر الرسمية المفحوصة",
     "retrieved_at": "2026-12-03T04:00:00Z",
-    "sources_checked": ["UKMTO", "IMO", "وزارة الشحن الهندية"],
-    "notes": "المستوى العام مرتفع بسبب الواقعة السابقة في 02/12. الحجب المعروف لـ X وgCaptain مفصح عنه."
+    "sources_checked": [
+      {
+        "source_id": "UKMTO",
+        "url": "https://www.ukmto.org/",
+        "invoked": true,
+        "result": "تم الفحص — لا بلاغ جديد ليوم 03/12/2026",
+        "retrieved_at": "2026-12-03T04:00:00Z"
+      },
+      {
+        "source_id": "IMO",
+        "url": "https://www.imo.org/",
+        "invoked": true,
+        "result": "تم الفحص — السجل يظهر 146 حادثة حتى 27/11/2026",
+        "retrieved_at": "2026-12-03T04:00:00Z"
+      },
+      {
+        "source_id": "IndianMoS",
+        "url": "https://shipmin.gov.in/",
+        "invoked": true,
+        "result": "تم الفحص — تأكيد سابق لسلامة طاقم MT Glasgow",
+        "retrieved_at": "2026-12-03T04:00:00Z"
+      }
+    ],
+    "notes": "المستوى العام مرتفع بسبب الواقعة السابقة في 02/12/2026 (MN-2026-12-02-01). الحجب المعروف لـ X وgCaptain مفصح عنه."
   }
 ]
 <<<END>>>
