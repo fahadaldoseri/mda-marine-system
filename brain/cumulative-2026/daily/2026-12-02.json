@@ -1,25 +1,33 @@
 [
- {
-  "date": "2026-12-02",
-  "no_incident": true,
-  "code": "MN-2026-12-02-00",
-  "title": "لا واقعة مسجّلة في المصادر الرسمية المفحوصة",
-  "retrieved_at": "2026-12-02T04:00:00Z",
-  "sources_checked": [
-   {
-    "source_id": "UKMTO",
-    "url": "https://www.ukmto.org/",
-    "invoked": true,
-    "result": "تم الفحص — بلاغ عن استهداف ناقلة LNG",
-    "retrieved_at": "2026-12-02T04:00:00Z"
-   },
-   {
-    "source_id": "IMO",
-    "url": "https://www.imo.org/",
-    "invoked": true,
-    "result": "تم الفحص",
-    "retrieved_at": "2026-12-02T04:00:00Z"
-   }
-  ]
- }
+  {
+    "date": "2026-12-02",
+    "no_incident": true,
+    "code": "MN-2026-12-02-00",
+    "title": "لا واقعة مسجّلة في المصادر الرسمية المفحوصة",
+    "retrieved_at": "2026-12-02T04:00:00Z",
+    "sources_checked": [
+      {
+        "source_id": "UKMTO",
+        "url": "https://www.ukmto.org/",
+        "invoked": true,
+        "result": "تم الفحص — بلاغ عن استهداف ناقلة LNG",
+        "retrieved_at": "2026-12-02T04:00:00Z"
+      },
+      {
+        "source_id": "IMO",
+        "url": "https://www.imo.org/",
+        "invoked": true,
+        "result": "تم الفحص",
+        "retrieved_at": "2026-12-02T04:00:00Z"
+      }
+    ],
+    "update_of": null,
+    "parent_id": null,
+    "duplicate_of": null,
+    "event_kind": "جديد",
+    "link_basis": "لا دليل رابط",
+    "link_evidence": "",
+    "link_status": "غير مرتبط",
+    "counts_as_new": true
+  }
 ]
