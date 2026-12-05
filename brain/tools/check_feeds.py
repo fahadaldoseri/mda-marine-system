@@ -475,6 +475,22 @@ def _error_text(error):
 X_SNAPSHOT_MAX_AGE_H = 24
 
 
+
+def _forbids_browser_after_official_block(attempts: list) -> bool:
+    """يمنع مسار المتصفح إن فشل المسار الرسمي بـ 401 أو 403 أو تحدي Cloudflare (قاعدة فهد)."""
+    marks = ('just a moment', 'checking your browser', 'cf-chl', 'blocked page', 'cloudflare')
+    for attempt in attempts:
+        via = str(attempt.get('via') or '')
+        if 'jina' in via.lower():
+            continue
+        err = str(attempt.get('error') or '').lower()
+        if 'http 401' in err or 'http 403' in err:
+            return True
+        if any(mark in err for mark in marks):
+            return True
+    return False
+
+
 def _x_snapshot_items(url):
     """منشورات حساب X من أحدث لقطة X API رسمية مودعة (أو [] مع سبب). بلا شبكة."""
     m = re.match(r'^https?://(?:www\.)?(?:x|twitter)\.com/([A-Za-z0-9_]{1,15})/?$', url or '')
@@ -594,8 +610,9 @@ def fetch(f):
         attempts.append({'url': f['url'], 'via': 'official-api:x-snapshot', 'ok': False,
                          'error': snap_note, 'tls_verification': 'verified'})
     # مسار المتصفح الثابت: بديل أخير لمصدر يحجب الطلب الآلي ويستجيب لمتصفح حقيقي.
+    # قاعدة فهد: لا يُستعمل هذا المسار لتجاوز 401 أو 403 أو تحدي Cloudflare على المسار الرسمي.
     browser_route = BROWSER_ROUTES.get(f['num'])
-    if browser_route:
+    if browser_route and not _forbids_browser_after_official_block(attempts):
         try:
             from browser_fetch import fetch_via_browser
             payload, note = fetch_via_browser(browser_route['url'])

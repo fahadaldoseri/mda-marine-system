@@ -17,6 +17,7 @@ from __future__ import annotations
 import os
 import subprocess
 import sys
+import tempfile
 import threading
 import time
 from pathlib import Path
@@ -70,10 +71,51 @@ except ImportError:  # بلا playwright: المسار يُبلّغ بالتعذ
         pass
 
 
+def _profile_dir(headful: bool) -> Path:
+    """دليل ملف التعريف: أول مسار قابل للكتابة.
+
+    العلّة المقيسة (تشغيل 47528505519): المسار الثابت /home/ubuntu/.cache/browser-fetch-headful
+    ليس تحت HOME للمشغّل (في GitHub Actions: /home/runner)، وdaily.yml يُنشئ /home/ubuntu
+    بـsudo ثم `chown` غير تكراري قبل `playwright install --with-deps` (يستدعي sudo)،
+    فيبقى .cache غير قابل للكتابة إن أُنشئ بصلاحية الجذر: PermissionError [Errno 13].
+    الترتيب: BROWSER_FETCH_PROFILE، ثم XDG_CACHE_HOME، ثم RUNNER_TEMP، ثم المسار
+    القانوني إن كان قابلاً للكتابة، ثم ~/.cache، ثم المجلد المؤقت.
+    """
+    name = f'browser-fetch-{"headful" if headful else "headless"}'
+    candidates: list[Path] = []
+    if os.environ.get('BROWSER_FETCH_PROFILE'):
+        candidates.append(Path(os.environ['BROWSER_FETCH_PROFILE']))
+    if os.environ.get('XDG_CACHE_HOME'):
+        candidates.append(Path(os.environ['XDG_CACHE_HOME']) / name)
+    if os.environ.get('RUNNER_TEMP'):
+        candidates.append(Path(os.environ['RUNNER_TEMP']) / name)
+    candidates.append(Path('/home/ubuntu/.cache') / name)
+    home = os.environ.get('HOME') or str(Path.home())
+    candidates.append(Path(home) / '.cache' / name)
+    candidates.append(Path(tempfile.gettempdir()) / name)
+    last_exc: OSError | None = None
+    seen: set[str] = set()
+    for path in candidates:
+        key = str(path)
+        if key in seen:
+            continue
+        seen.add(key)
+        try:
+            path.mkdir(parents=True, exist_ok=True)
+            probe = path / '.write-probe'
+            probe.write_bytes(b'ok')
+            probe.unlink()
+            return path
+        except OSError as exc:
+            last_exc = exc
+            continue
+    raise PermissionError(
+        f'تعذّر إنشاء دليل ملف تعريف المتصفح القابل للكتابة ({name}): {last_exc}'
+    )
+
+
 def _attempt(playwright, url: str, timeout: int, warmup: bool, headful: bool):
-    profile = Path(os.environ.get('BROWSER_FETCH_PROFILE',
-                                  f'/home/ubuntu/.cache/browser-fetch-{"headful" if headful else "headless"}'))
-    profile.mkdir(parents=True, exist_ok=True)
+    profile = _profile_dir(headful)
     env = {**os.environ}
     if headful:
         display = _ensure_display()

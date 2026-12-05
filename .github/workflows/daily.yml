@@ -109,6 +109,11 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq poppler-utils bubblewrap iproute2 libreoffice-writer-nogui >/dev/null
           sudo mkdir -p /home/ubuntu && sudo chown "$USER" /home/ubuntu
+          # دليل ملف تعريف المتصفح تحت RUNNER_TEMP (ملك المشغّل). لا يُستخدم
+          # /home/ubuntu/.cache: chown أعلاه غير تكراري، وplaywright --with-deps يستدعي sudo.
+          BROWSER_FETCH_PROFILE="${RUNNER_TEMP:-/tmp}/browser-fetch-profile"
+          mkdir -p "$BROWSER_FETCH_PROFILE"
+          echo "BROWSER_FETCH_PROFILE=$BROWSER_FETCH_PROFILE" >> "$GITHUB_ENV"
           pip install -q -r brain/requirements.txt pytest
           python3 -m playwright install --with-deps chromium >/dev/null
           bash brain/tools/cloud_env_prep.sh
