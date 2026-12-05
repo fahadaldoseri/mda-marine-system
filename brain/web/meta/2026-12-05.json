@@ -1,0 +1,698 @@
+{
+ "title": "التقرير اليومي لأمن الملاحة",
+ "subtitle": "مركز الوعي بالمجال البحري — مملكة البحرين",
+ "date_label": "05/12/2026",
+ "headline": "أعاد UKMTO تصنيف حريق ناقلة شرق الفجيرة في 04/12/2026 هجومًا بمقذوف من جهة غير معلومة، مع إصابة بعض أفراد الطاقم.",
+ "lede": "المستوى العام مرتفع جدًا. ويظل مضيق هرمز وخليج عُمان والخليج العربي أعلى القطاعات عند مستوى مرتفع جدًا.",
+ "window": "خلال 24 ساعة السابقة (UTC)",
+ "version": "و ب 05/12/26",
+ "generated_label": "2026-12-05T04:00:00Z",
+ "threat_level": "مرتفع جدًا",
+ "sources_checked": 49,
+ "sources_cited": 4,
+ "description": "مركز الوعي البحري — مملكة البحرين · 05/12/2026 · فترة التقرير: 040400Z–050400Z DEC 26",
+ "notice": "نسخة ويب من التقرير اليومي. المصادر المعتمدة 62 مصدرًا؛ 49 مرصودة آليًا، 44 ناجحة، 5 متعذّر، و13 يُفحص يدويًا.",
+ "footer_note": "يعرض سجل المنظمة البحرية الدولية 151 حادثة مؤكدة حتى 03/12/2026.",
+ "classification": "عام",
+ "ledger_url": "/data/ledger/2026-12-05.json",
+ "report_schema_version": "2.1",
+ "event_count": 3,
+ "report_path": "/reports/2026-12-05-sectioned.md",
+ "map": {
+  "caption": "",
+  "points": [
+   {
+    "code": "MN-2026-12-05-01",
+    "area": "خليج عُمان",
+    "lat": 23.95,
+    "lon": 59.6,
+    "precision": "approximate",
+    "surface": "main",
+    "basis": "الموقع التقريبي لواقعة «هجوم بمقذوف على ناقلة شرق الفجيرة — 04/12/2026» داخل منطقة خليج عُمان وفق المِرساة المعتمدة",
+    "source": "generator/map_gulf.py — SEAS",
+    "label": "هجوم بمقذوف على ناقلة شرق الفجيرة — 04/12/2026",
+    "confirmation": "confirmed",
+    "qualifying": true,
+    "zone": "Z1",
+    "class": "بلاغ رسمي"
+   },
+   {
+    "code": "MN-2026-12-05-02",
+    "area": "مضيق هرمز",
+    "lat": 26.56,
+    "lon": 56.4,
+    "precision": "approximate",
+    "surface": "main",
+    "basis": "الموقع التقريبي لواقعة «تدمير زورق مسيّر ثانٍ حاول زرع ألغام في مضيق هرمز — 03/12/2026» داخل منطقة مضيق هرمز وفق المِرساة المعتمدة",
+    "source": "IMO — Strait of Hormuz TSS chart (Ships' Routeing) · audit-2026-10-30/imo-tss/imo-tss-derived.json",
+    "label": "تدمير زورق مسيّر ثانٍ حاول زرع ألغام في مضيق هرمز — 03/12/2026",
+    "confirmation": "unconfirmed",
+    "qualifying": true,
+    "zone": "Z1",
+    "class": "بيان رسمي"
+   },
+   {
+    "code": "MN-2026-12-05-03",
+    "area": "مضيق هرمز",
+    "lat": 26.56,
+    "lon": 56.4,
+    "precision": "approximate",
+    "surface": "main",
+    "basis": "الموقع التقريبي لواقعة «رواية اصطدام ثلاث ناقلات بألغام في مضيق هرمز — 05/12/2026» داخل منطقة مضيق هرمز وفق المِرساة المعتمدة",
+    "source": "IMO — Strait of Hormuz TSS chart (Ships' Routeing) · audit-2026-10-30/imo-tss/imo-tss-derived.json",
+    "label": "رواية اصطدام ثلاث ناقلات بألغام في مضيق هرمز — 05/12/2026",
+    "confirmation": "unconfirmed",
+    "qualifying": true,
+    "zone": "Z1",
+    "class": "نقل إعلامي"
+   }
+  ],
+  "points_note": "",
+  "points_stats": {
+   "events": 3,
+   "with_area": 3,
+   "drawn": 3,
+   "exact": 0,
+   "approximate": 3,
+   "off_map": 0,
+   "excluded": 0,
+   "confirmed": 1,
+   "probable": 0,
+   "unconfirmed": 2,
+   "not_qualifying": 0,
+   "status_unknown": 0
+  }
+ },
+ "decision_card": {
+  "changed": [
+   "أعاد UKMTO تصنيف حريق ناقلة شرق الفجيرة في 04/12/2026 هجومًا بمقذوف من جهة غير معلومة.",
+   "أعلنت القيادة المركزية الأمريكية تدمير زورق مسيّر ثانٍ حاول زرع ألغام في مضيق هرمز في 03/12/2026.",
+   "رواية للحرس الثوري عن ثلاث ناقلات اصطدمت بألغام، ولم يصدر بلاغ رسمي مطابق."
+  ],
+  "risk": "مرتفع جدًا",
+  "risk_kind": "severe",
+  "risk_ref": "بطاقة الترويسة: مستوى التهديد",
+  "action": [
+   "رفع التأهب في خليج عُمان شرق الفجيرة.",
+   "العبور بحذر في مضيق هرمز والالتزام بممرات العبور الدولية.",
+   "إبلاغ UKMTO فورًا عن أي جسم عائم أو زورق مسيّر أو انفجار."
+  ],
+  "watch": [
+   "تحديث UKMTO للتحذير 230-26 عن نوع المقذوف وحالة الطاقم.",
+   "إعلان رسمي ثالث عن محاولة زرع ألغام في مضيق هرمز.",
+   "بلاغ رسمي يؤكد رواية الناقلات الثلاث أو ينفيها."
+  ],
+  "basis": "المستوى العام مرتفع جدًا وأعلى القطاعات مضيق هرمز وخليج عُمان والخليج العربي وفق بطاقة القطاعات المحسوبة. هجوم الفجيرة مثبت بتحذير رسمي مع إصابات في الطاقم، ومحاولة زرع الألغام الثانية معلنة رسميًا."
+ },
+ "changes": [
+  {
+   "kind": "new",
+   "code": "MN-2026-12-05-01",
+   "ref": "UKMTO — التحذيرات 2026",
+   "text": "هجوم بمقذوف على ناقلة شرق الفجيرة — 04/12/2026"
+  },
+  {
+   "kind": "new",
+   "code": "MN-2026-12-05-02",
+   "ref": "القيادة المركزية الأمريكية (سنتكوم)",
+   "text": "تدمير زورق مسيّر ثانٍ حاول زرع ألغام في مضيق هرمز — 03/12/2026"
+  },
+  {
+   "kind": "new",
+   "code": "MN-2026-12-05-03",
+   "ref": "straits.live",
+   "text": "رواية اصطدام ثلاث ناقلات بألغام في مضيق هرمز — 05/12/2026"
+  }
+ ],
+ "indicators": [
+  {
+   "name": "إصابة السفن بمقذوفات في خليج عُمان ومضيق هرمز",
+   "current": "تحذير هجوم واحد في 04/12/2026",
+   "previous": "التحذير 229-26 في 02/12/2026",
+   "trend": "استمرار",
+   "delta": null,
+   "meaning": "لا يسمّي التحذيران جهة الإطلاق؛ المصدر UKMTO.",
+   "baseline": null
+  },
+  {
+   "name": "محاولات زرع الألغام في مضيق هرمز",
+   "current": "محاولة ثانية في 03/12/2026",
+   "previous": "محاولة أولى في 29/11/2026",
+   "trend": "ارتفاع",
+   "delta": null,
+   "meaning": "دُمّر الزورقان قبل الإعلان عن وضع أي لغم؛ المصدر القيادة المركزية الأمريكية.",
+   "baseline": null
+  },
+  {
+   "name": "روايات الألغام على الناقلات",
+   "current": "رواية عن ثلاث ناقلات في 05/12",
+   "previous": "رواية الناقلة الثالثة في تقرير 30/11",
+   "trend": "استمرار",
+   "delta": null,
+   "meaning": "لا تأكيد رسمي في ملف اليوم؛ المصدر straits.live.",
+   "baseline": null
+  }
+ ],
+ "hypotheses": [
+  {
+   "statement": "هجوم بمقذوف على ناقلة شرق الفجيرة.",
+   "support": "نص التحذير 230-26 وتحديثه 001.",
+   "against": "لا يذكر التحذير نوع المقذوف ولا جهة إطلاقه.",
+   "likelihood": "لا تقدير رقمي: التحذير يثبت الهجوم ولا يصرّح بنسبة.",
+   "likelihood_kind": "unmeasurable"
+  },
+  {
+   "statement": "رواية إصابة ثلاث ناقلات بألغام صحيحة.",
+   "support": "رواية الحرس الثوري المنقولة في 05/12.",
+   "against": "لم يصدر بلاغ رسمي في ملف اليوم، ولا أسماء للناقلات.",
+   "likelihood": "لا تقدير رقمي: المادة الرسمية لا تثبت الرواية.",
+   "likelihood_kind": "unmeasurable"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "نوع المقذوف في واقعة الفجيرة وجهة إطلاقه",
+   "owner": "UKMTO",
+   "impact": "يحدد طبيعة التهديد شرق الفجيرة."
+  },
+  {
+   "gap": "حقيقة رواية الناقلات الثلاث وأسماؤها",
+   "owner": "UKMTO",
+   "impact": "يحدد وجود إصابات بألغام في المضيق."
+  },
+  {
+   "gap": "مضمون تحديث المذكرة الإرشادية 119",
+   "owner": "JMIC",
+   "impact": "يحدد إن تغيّر تقييم التهديد في المنطقة."
+  }
+ ],
+ "blocks": {
+  "مؤشرات الموقف": "indicators",
+  "قراءة الموقف وتحليل المؤشرات": "intel_analysis",
+  "الاحتمالات ونسبة الحوادث إلى جهات": "hypotheses",
+  "الحركة الملاحية والتكدس": "timeline",
+  "ما لم يُحسم": "gaps",
+  "المصادر والمراجع": "source_reliability"
+ },
+ "event_keys": [
+  {
+   "code": "MN-2026-12-05-01",
+   "title": "هجوم بمقذوف على ناقلة شرق الفجيرة — 04/12/2026",
+   "area": "خليج عُمان",
+   "status": "حقيقة",
+   "ref": "UKMTO — التحذيرات 2026",
+   "note": "أُصيب بعض أفراد الطاقم.",
+   "area_basis": "9NM east of Fujairah"
+  },
+  {
+   "code": "MN-2026-12-05-02",
+   "title": "تدمير زورق مسيّر ثانٍ حاول زرع ألغام في مضيق هرمز — 03/12/2026",
+   "area": "مضيق هرمز",
+   "status": "حقيقة",
+   "ref": "القيادة المركزية الأمريكية (سنتكوم)",
+   "note": "ممرات العبور الدولية خالية من الألغام بحسب البيان.",
+   "area_basis": "attempting to lay mines in the Strait of Hormuz"
+  },
+  {
+   "code": "MN-2026-12-05-03",
+   "title": "رواية اصطدام ثلاث ناقلات بألغام في مضيق هرمز — 05/12/2026",
+   "area": "مضيق هرمز",
+   "status": "قيد الدليل",
+   "ref": "straits.live",
+   "note": "لم يصدر بلاغ رسمي مطابق في ملف اليوم.",
+   "area_basis": "three oil tankers struck naval mines in the strait"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "03/12/2026",
+   "count": 1,
+   "kind": "incident",
+   "label": "تدمير زورق مسيّر ثانٍ للحرس الثوري حاول زرع ألغام في مضيق هرمز.",
+   "source": "القيادة المركزية الأمريكية (سنتكوم)"
+  },
+  {
+   "date": "04/12/2026",
+   "count": 1,
+   "kind": "incident",
+   "label": "هجوم بمقذوف على ناقلة شرق الفجيرة مع إصابة بعض أفراد الطاقم.",
+   "source": "UKMTO — التحذيرات 2026"
+  },
+  {
+   "date": "05/12/2026",
+   "count": 1,
+   "kind": "incident",
+   "label": "رواية الحرس الثوري عن ثلاث ناقلات اصطدمت بألغام في مضيق هرمز.",
+   "source": "straits.live"
+  }
+ ],
+ "source_reliability": {
+  "checked": 49,
+  "cited": 4,
+  "ok": 44,
+  "failed": 5,
+  "stale": 2,
+  "rows": [
+   {
+    "name": "UKMTO — التحذيرات 2026",
+    "source_reliability": "A",
+    "information_credibility": 2
+   },
+   {
+    "name": "القيادة المركزية الأمريكية (سنتكوم)",
+    "source_reliability": "A",
+    "information_credibility": 2
+   },
+   {
+    "name": "حساب @UK_MTO على X",
+    "source_reliability": "A",
+    "information_credibility": 2
+   },
+   {
+    "name": "straits.live",
+    "source_reliability": "D",
+    "information_credibility": 4
+   }
+  ],
+  "approved": 62,
+  "stale_days_limit": 14
+ },
+ "source_coverage": {
+  "line": "فحص المصادر: 60 ناجحًا من 66 · 6 محجوبة",
+  "display_line": "فحص المصادر: 60 ناجحًا من 66 · 6 محجوبة · المحجوبة: UKMTO — الحوادث الأخيرة — all routes failed: primary: placeholder items only (1 undated, self-linked) · curl: placeholder items only (1 undated, self-linked) · curl أعاد محتوى غير مقروء | official-page:jina.ai/ukmto-incidents: derived items without real content (0) · curl: derived items without real content (0) · curl أعاد محتوى غير مقروء | browser: placeholder items only (1 undated, self-linked)؛ قناة العربية — all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)؛ قناة العربية — all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)؛ قناة العربية — all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)؛ حساب @bna_en على X — all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403) | official:bna-en-rss-local: حجب مصدر — human verification page (HTTP 405) | official:bna-en-rss: حجب مصدر — human verification page (HTTP 405)؛ Jerusalem Post — all routes failed: primary: placeholder items only (3 undated, self-linked) · curl: placeholder items only (3 undated, self-linked) · curl أعاد محتوى غير مقروء",
+  "attempted": 66,
+  "successful": 60,
+  "blocked_count": 6,
+  "blocked": [
+   {
+    "num": 1,
+    "name": "UKMTO — الحوادث الأخيرة",
+    "reason": "all routes failed: primary: placeholder items only (1 undated, self-linked) · curl: placeholder items only (1 undated, self-linked) · curl أعاد محتوى غير مقروء | official-page:jina.ai/ukmto-incidents: derived items without real content (0) · curl: derived items without real content (0) · curl أعاد محتوى غير مقروء | browser: placeholder items only (1 undated, self-linked)"
+   },
+   {
+    "num": 14,
+    "name": "قناة العربية",
+    "reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)"
+   },
+   {
+    "num": 14,
+    "name": "قناة العربية",
+    "reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)"
+   },
+   {
+    "num": 14,
+    "name": "قناة العربية",
+    "reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)"
+   },
+   {
+    "num": 17,
+    "name": "حساب @bna_en على X",
+    "reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403) | official:bna-en-rss-local: حجب مصدر — human verification page (HTTP 405) | official:bna-en-rss: حجب مصدر — human verification page (HTTP 405)"
+   },
+   {
+    "num": 38,
+    "name": "Jerusalem Post",
+    "reason": "all routes failed: primary: placeholder items only (3 undated, self-linked) · curl: placeholder items only (3 undated, self-linked) · curl أعاد محتوى غير مقروء"
+   }
+  ],
+  "basis": {
+   "feeds": "feeds/feeds-2026-12-05.json",
+   "status": "feeds/feeds-2026-12-05.status.json",
+   "unique_checked": 49,
+   "unique_successful": 48,
+   "unique_failed": 1
+  }
+ },
+ "intel_analysis": {
+  "method": "مقارنة تحذيرات UKMTO وبيان القيادة المركزية الأمريكية بتقرير 30/11، مع فصل البيان الرسمي عن الرواية الإعلامية. أثبت التحذير هجومًا شرق الفجيرة، ولم يثبت ملف اليوم إصابة ناقلة بلغم.",
+  "indicators": [
+   "بلاغ UKMTO جديد عن هجوم أو لغم في خليج عُمان أو مضيق هرمز؛ يؤكد تكرار الاستهداف؛ المصدر UKMTO؛ الحالة: التحذير 230-26 في 04/12.",
+   "إعلان رسمي ثالث عن محاولة زرع ألغام؛ يؤكد تكرار المحاولات؛ المصدر القيادة المركزية الأمريكية؛ الحالة: محاولتان في 29/11 و03/12.",
+   "تسمية جهة الإطلاق في واقعة الفجيرة؛ يحدد طبيعة التهديد؛ المصدر بلاغ رسمي؛ الحالة: غير مذكورة."
+  ]
+ },
+ "threat_zones": {
+  "overall": "مرتفع جدًا",
+  "rank": 4,
+  "top_zone": "مضيق هرمز وخليج عُمان والخليج العربي",
+  "window": "خلال 24 ساعة السابقة",
+  "counter": {
+   "total": 3,
+   "qualifying": 3,
+   "confirmed": 1,
+   "probable": 0,
+   "unconfirmed_qualifying": 2,
+   "unconfirmed_total": 2,
+   "excluded": 0,
+   "nonspatial": 0
+  },
+  "zones": [
+   {
+    "id": "Z1",
+    "name": "مضيق هرمز وخليج عُمان والخليج العربي",
+    "level": "مرتفع جدًا",
+    "rank": 4,
+    "confirmed": 1,
+    "probable": 0,
+    "qualifying": 3,
+    "carry_over": false
+   },
+   {
+    "id": "Z2",
+    "name": "باب المندب والبحر الأحمر",
+    "level": "منخفض",
+    "rank": 1,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": false
+   },
+   {
+    "id": "Z3",
+    "name": "بحر العرب",
+    "level": "منخفض",
+    "rank": 1,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": false
+   },
+   {
+    "id": "Z4",
+    "name": "القرن الأفريقي",
+    "level": "متوسط",
+    "rank": 2,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": true
+   },
+   {
+    "id": "Z5",
+    "name": "المحيط الهندي",
+    "level": "منخفض",
+    "rank": 1,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": false
+   }
+  ]
+ },
+ "threat_zone_levels": {
+  "Z1": "مرتفع جدًا",
+  "Z2": "منخفض",
+  "Z3": "منخفض",
+  "Z4": "متوسط",
+  "Z5": "منخفض"
+ },
+ "distribution_rule": "لا تقدير احتمالي رقمي: المادة الرسمية لا تسمّي فاعلًا ولا تصرّح بوجود صلة",
+ "glossary": {
+  "UKMTO": "مركز التجارة البحرية البريطاني: بلاغات الحوادث في المنطقة.",
+  "JMIC": "مركز المعلومات البحرية المشترك بالقوات البحرية المشتركة.",
+  "MN-": "رمز الواقعة الداخلي: MN-YYYY-MM-DD-NN.",
+  "EST-": "رمز التقدير التحليلي: EST-YYYY-MM-DD-NN.",
+  "A–F / 1–6": "موثوقية المصدر بحرف A–F، ومصداقية المعلومة برقم 1–6.",
+  "نسبة الحادث إلى جهة": "نسبة الواقعة إلى جهة أو مصدر بدليل معلن.",
+  "الهجوم": "فعل مؤكد بإصابة أو ضرر موثّق من مصدر رسمي.",
+  "الواقعة": "بلاغ أمني لم يثبت كونه هجومًا بعد.",
+  "درجة الثقة": "قوة نسبة الحادث إلى جهة: عالية أو متوسطة أو منخفضة.",
+  "IMO": "المنظمة البحرية الدولية: المرجع الرسمي لسجل الحوادث.",
+  "LNG": "الغاز الطبيعي المسال.",
+  "قُطر": "سفينة سحب؛ ويُكتب «دولة قطر» للبلد."
+ },
+ "sources_approved": 62,
+ "sources_ok": 44,
+ "sources_failed": 5,
+ "sources_manual_reference": [
+  3,
+  4,
+  13,
+  20,
+  27,
+  28,
+  29,
+  33,
+  34,
+  39,
+  52,
+  58,
+  62
+ ],
+ "sources_manual_reference_count": 13,
+ "sources_line": "المصادر: 62 معتمدة = 49 بالمسار الآلي + 13 بالمرجعية اليدوية. الفحص: 44 ناجحة. 5 متعذّر: UKMTO — الحوادث الأخيرة — حجب المصدر · UKMTO — التحذيرات 2026 — حجب المصدر · IMO — سجل الحوادث المؤكدة — حجب المصدر · Institute for the Study of War — حجب المصدر · Baird Maritime — حجب المصدر. المرجعية اليدوية: 13 يُفحص يدويًا.",
+ "distribution_rule_note": "لا تُنشر احتمالات رقمية؛ لا يقدّم المصدر الرسمي أساسًا لقياس الصلة أو نسبة الوقائع إلى جهة.",
+ "hero_risk_patterns": [
+  "هجوم",
+  "حريق",
+  "ألغام"
+ ],
+ "report_classes": {
+  "rows": [
+   {
+    "class": "بلاغ رسمي",
+    "count": 2,
+    "delta": "+1"
+   },
+   {
+    "class": "بلاغ تحالف",
+    "count": 0,
+    "delta": "0"
+   },
+   {
+    "class": "رواية",
+    "count": 1,
+    "delta": "0"
+   },
+   {
+    "class": "تقرير من جهة غير رسمية",
+    "count": 1,
+    "delta": "0"
+   }
+  ]
+ },
+ "official_cards": [
+  {
+   "id": "imo-seafarer-deaths",
+   "title": "أعداد الوفيات من IMO",
+   "title_en": "IMO seafarer fatalities",
+   "basis": "رسمي — قائمة IMO للوقائع المؤكدة",
+   "basis_en": "Official — IMO confirmed incidents list",
+   "source_label": "appendices/imo-incidents.json + https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+   "source_label_en": "IMO — confirmed incidents list",
+   "layers": {
+    "daily": {
+     "label": "عدد اليوم",
+     "label_en": "Today",
+     "state": "shown",
+     "value": "0",
+     "value_en": "0",
+     "source": "قائمة IMO الرسمية؛ الفرق بين القراءة الحالية والسابقة = 0",
+     "source_en": "Official IMO list; difference from the previous reading = 0"
+    },
+    "cumulative": {
+     "label": "المجموع منذ 28 فبراير 2026",
+     "label_en": "Total since 28 February 2026",
+     "value": "26",
+     "value_en": "26",
+     "source": "IMO — 26 وفاة بحّار مؤكدة حتى 03/12/2026",
+     "source_en": "IMO — 26 confirmed seafarer deaths as at 03/12/2026"
+    },
+    "updated": {
+     "label": "آخر تحديث للمصدر",
+     "label_en": "Source last updated",
+     "value": "03/12/2026",
+     "value_en": "03/12/2026",
+     "source": "القائمة الرسمية بتاريخ بيانات 03/12/2026",
+     "source_en": "Official list as at 03/12/2026"
+    }
+   },
+   "source_url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+  },
+  {
+   "id": "imo-transit-september-2026",
+   "title": "العبور اليومي عبر مضيق هرمز",
+   "title_en": "Daily transits through the Strait of Hormuz",
+   "basis": "رسمي — بيانات IMO الشهرية للعبور",
+   "basis_en": "Official — IMO monthly transit data",
+   "source_label": "IMO — بيانات العبور الرسمية",
+   "source_label_en": "IMO — official transit data",
+   "badges": [
+    "آخر تحديث سبتمبر 2026"
+   ],
+   "badges_en": [
+    "Last updated September 2026"
+   ],
+   "constraint": "أوقفت المنظمة تجميع بيانات العبور اليومية",
+   "constraint_en": "IMO no longer compiles data on daily ship transits",
+   "layers": {
+    "daily": {
+     "label": "عدد اليوم",
+     "label_en": "Today",
+     "state": "no_coverage",
+     "value": "لا تغطية",
+     "value_en": "No coverage",
+     "source": "لا قراءة رسمية ليوم 31 أكتوبر 2026",
+     "source_en": "No official reading for 31 October 2026"
+    },
+    "cumulative": {
+     "label": "المجموع منذ 28 فبراير 2026",
+     "label_en": "Total since 28 February 2026",
+     "state": "no_coverage",
+     "value": "لا تغطية",
+     "value_en": "No coverage",
+     "source": "المنظمة أوقفت تجميع البيانات اليومية؛ لا يُحسب مجموع تراكمي",
+     "source_en": "IMO stopped compiling daily data; no cumulative total is calculated"
+    },
+    "updated": {
+     "label": "آخر تحديث للمصدر",
+     "label_en": "Source last updated",
+     "value": "سبتمبر 2026",
+     "value_en": "September 2026",
+     "source": "الرسم الرسمي المتاح لشهر سبتمبر 2026",
+     "source_en": "Official chart available for September 2026"
+    }
+   },
+   "period": "سبتمبر 2026",
+   "period_en": "September 2026",
+   "average": "15.6",
+   "average_en": "15.6",
+   "high": "25.8 (23 سبتمبر)",
+   "high_en": "25.8 (23 September)",
+   "low": "8.0 (3 سبتمبر)",
+   "low_en": "8.0 (3 September)"
+  },
+  {
+   "id": "imo-confirmed-incidents",
+   "title": "سجل الحوادث المؤكدة من IMO",
+   "title_en": "IMO confirmed incidents log",
+   "basis": "رسمي — قائمة IMO للحوادث المؤكدة على سفن تجارية",
+   "basis_en": "Official — IMO confirmed incidents on commercial ships",
+   "source_label": "appendices/imo-incidents.json + https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+   "source_label_en": "IMO — confirmed incidents log",
+   "layers": {
+    "daily": {
+     "label": "عدد اليوم",
+     "value": "0",
+     "source": "قائمة IMO الرسمية؛ الفرق بين القراءة الحالية والسابقة = 0",
+     "state": "shown",
+     "value_en": "0",
+     "source_en": "Official IMO list; difference from the previous reading = 0"
+    },
+    "cumulative": {
+     "label": "المجموع منذ 28 فبراير 2026",
+     "value": "151",
+     "source": "IMO — 151 حادثة مؤكدة حتى 03/12/2026",
+     "value_en": "151",
+     "source_en": "IMO — 151 confirmed incidents as at 03/12/2026"
+    },
+    "updated": {
+     "label": "آخر تحديث للمصدر",
+     "value": "03/12/2026",
+     "source": "القائمة الرسمية بتاريخ بيانات 03/12/2026",
+     "value_en": "03/12/2026",
+     "source_en": "Official list as at 03/12/2026"
+    }
+   },
+   "source_url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+  }
+ ],
+ "hero_kpis": [
+  {
+   "id": "ukmto-reports",
+   "row": 1,
+   "title": "بلاغات UKMTO المرصودة",
+   "title_en": "Monitored UKMTO reports",
+   "tag": "Z1",
+   "tag_en": "Z1",
+   "source": "سجل الوقائع الرسمي UKMTO",
+   "value": "",
+   "detail": "سجلات فريدة مصدرها UKMTO في سجل اليوم: 0",
+   "label": "بلاغات UKMTO المرصودة",
+   "note": "سجلات فريدة مصدرها UKMTO في سجل اليوم: 0",
+   "accent": "warn",
+   "cumulative": "None",
+   "updated": "None"
+  },
+  {
+   "id": "qualifying-incidents",
+   "row": 1,
+   "title": "وقائع مستوفية لمعيار الاحتساب",
+   "title_en": "Incidents meeting the counting criterion",
+   "tag": "",
+   "tag_en": "",
+   "source": "web/zones/{date}.json · counter",
+   "value": "3",
+   "detail": "1 مؤكدة + 0 مرجّحة + 2 غير مؤكدة مؤهلة",
+   "label": "وقائع مستوفية لمعيار الاحتساب",
+   "note": "1 مؤكدة + 0 مرجّحة + 2 غير مؤكدة مؤهلة؛ آخر تحديث المصدر: 05/12/2026.",
+   "accent": "warn",
+   "cumulative": 197,
+   "updated": "2026-11-26"
+  },
+  {
+   "id": "unconfirmed-narratives",
+   "row": 1,
+   "title": "روايات لم تتأكد",
+   "title_en": "Unconfirmed accounts",
+   "tag": "التأهل للمعيار لا يعني الإثبات",
+   "tag_en": "Meeting the counting criterion does not establish confirmation",
+   "source": "سجل الوقائع الرسمي · روايات لم تثبت",
+   "value": "",
+   "detail": "0 روايات في سجل اليوم · لم تثبت أيٌّ منها",
+   "label": "روايات لم تتأكد",
+   "note": "0 روايات في سجل اليوم · لم تثبت أيٌّ منها",
+   "accent": "warn",
+   "cumulative": "None",
+   "updated": "None"
+  },
+  {
+   "id": "proven-zones",
+   "row": 1,
+   "title": "وقائع مثبتة",
+   "title_en": "Confirmed incidents",
+   "tag": "Z2 · Z3 · Z4",
+   "tag_en": "Z2 · Z3 · Z4",
+   "source": "web/zones/{date}.json · Z2–Z4",
+   "value": "0",
+   "detail": "لا توجد وقائع مثبتة في هذه القطاعات خلال فترة التقرير",
+   "label": "وقائع مثبتة",
+   "note": "0 وقائع مثبتة في Z2 · Z3 · Z4 خلال فترة التقرير؛ آخر تحديث المصدر: 05/12/2026.",
+   "accent": "info"
+  },
+  {
+   "id": "imo-confirmed-incidents",
+   "row": 2,
+   "title": "سجل الحوادث المؤكدة من IMO",
+   "title_en": "IMO confirmed incidents log",
+   "tag": "بطاقة دائمة",
+   "tag_en": "Permanent card",
+   "source": "appendices/imo-incidents.json + https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+   "value": "",
+   "detail": "",
+   "label": "سجل الحوادث المؤكدة من IMO",
+   "note": "زيادة 5 بين التحديثين؛ الإجمالي 151 حادثة مؤكدة حتى 03/12/2026؛ آخر تحديث المصدر: 03/12/2026.",
+   "accent": "info",
+   "cumulative": "None",
+   "updated": "None",
+   "source_url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+  },
+  {
+   "id": "imo-seafarer-deaths",
+   "row": 2,
+   "title": "أعداد الوفيات من IMO",
+   "title_en": "Seafarer deaths recorded by IMO",
+   "tag": "بطاقة دائمة",
+   "tag_en": "Permanent card",
+   "source": "appendices/imo-incidents.json + https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+   "value": "",
+   "detail": "",
+   "label": "أعداد الوفيات من IMO",
+   "note": "زيادة 1 بين التحديثين؛ الإجمالي 26 وفاة بحّار مؤكدة حتى 03/12/2026؛ آخر تحديث المصدر: 03/12/2026.",
+   "accent": "info",
+   "cumulative": "None",
+   "updated": "None",
+   "source_url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+  }
+ ]
+}
