@@ -1,24 +1,27 @@
 [
  {
+  "code": "NI-2026-12-02",
   "date": "2026-12-02",
+  "sector": "خارج القطاعات",
+  "class": "no_incident",
   "no_incident": true,
-  "code": "MN-2026-12-02-00",
   "title": "لا واقعة مسجّلة في المصادر الرسمية المفحوصة",
-  "retrieved_at": "2026-12-02T04:00:00Z",
+  "description": "لا تحذير أمني جديد من UKMTO في فترة التقرير بحسب حساب UKMTO الرسمي المقروء عبر واجهة X الرسمية بأثر لاحق في 05/12/2026. لم يُنشر تقرير هذا اليوم، وفُحص حساب UKMTO وحده، فلا يُعدّ هذا السجل نفيًا لما لم يُفحص.",
+  "source": "حساب UKMTO الرسمي على X",
+  "confidence": "متوسطة",
+  "evidence_kind": "official_source",
+  "evidence_ref": "https://x.com/UK_MTO",
+  "source_url": "https://x.com/UK_MTO",
+  "retrieved_at": "2026-12-05T03:23:54Z",
+  "counted": false,
   "sources_checked": [
    {
-    "source_id": "UKMTO",
-    "url": "https://www.ukmto.org/",
+    "source_id": "ukmto_x",
+    "source": "حساب UKMTO الرسمي على X",
+    "url": "https://x.com/UK_MTO",
     "invoked": true,
-    "result": "تم الفحص — بلاغ عن استهداف ناقلة LNG",
-    "retrieved_at": "2026-12-02T04:00:00Z"
-   },
-   {
-    "source_id": "IMO",
-    "url": "https://www.imo.org/",
-    "invoked": true,
-    "result": "تم الفحص",
-    "retrieved_at": "2026-12-02T04:00:00Z"
+    "result": "قراءة X API الرسمية لمنشورات @UK_MTO بين 2026-11-29T04:00Z و2026-12-05T03:23Z: لا منشور بين 2026-11-30T14:28:06Z (WARNING 228-26) و2026-12-02T13:13:57Z (WARNING 229-26)، فلا تحذير جديد في فترة التقرير 010400Z–020400Z DEC 26.",
+    "retrieved_at": "2026-12-05T03:23:54Z"
    }
   ]
  }

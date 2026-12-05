@@ -7,16 +7,48 @@
     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
     "retrieved": "2026-10-31",
     "list_updated": "2026-10-30",
-    "as_at": "27 November 2026",
-    "html_sha256": "a4bf1edd523e7e205f56373f9c8c629e394817b290954be3ff9fed3c2dab9bcb"
+    "as_at": "3 December 2026",
+    "html_sha256": "d10a12360d7bc869f30914a45aaccebc27841abaa8ec50853f2a87554c47155b"
   },
   "totals": {
-    "confirmed_incidents": 146,
-    "confirmed_seafarer_deaths": 25
+    "confirmed_incidents": 151,
+    "confirmed_seafarer_deaths": 26
   },
   "definition": "واقعة مؤكدة على سفينة تجارية مدرجة في قائمة IMO الرسمية؛ القائمة مرجع الحوادث المؤكدة ولا تُرفع فيها الروايات.",
   "comparison_warning": "رقم قائمة IMO الرسمية معياره القائمة نفسها؛ لا يُقارن بعدد سجلات المشروع الداخلية لأن المعيارين مختلفان.",
   "incidents": [
+    {
+      "date": "2 December",
+      "date_iso": "2026-12-02",
+      "vessel": "GLASGOW",
+      "imo_number": "9687021",
+      "location": "Strait of Hormuz",
+      "description": "Damaged."
+    },
+    {
+      "date": "28 November",
+      "date_iso": "2026-11-28",
+      "vessel": "BRITOIL 80",
+      "imo_number": "9538672",
+      "location": "10NM northeast of Dibba, UAE",
+      "description": "Damaged."
+    },
+    {
+      "date": "27 November",
+      "date_iso": "2026-11-27",
+      "vessel": "LEADER",
+      "imo_number": "9403542",
+      "location": "6NM north of Khasab, UAE",
+      "description": "Damaged."
+    },
+    {
+      "date": "26 November",
+      "date_iso": "2026-11-26",
+      "vessel": "PACIFIC ARCHER",
+      "imo_number": "9222510",
+      "location": "Strait of Hormuz",
+      "description": "Damaged."
+    },
     {
       "date": "23 November",
       "date_iso": "2026-11-23",
@@ -40,6 +72,14 @@
       "imo_number": "9315159",
       "location": "Strait of Hormuz",
       "description": "Damaged. No pollution."
+    },
+    {
+      "date": "22 November",
+      "date_iso": "2026-11-22",
+      "vessel": "GM2",
+      "imo_number": "9194660",
+      "location": "Gulf of Oman",
+      "description": "Damaged."
     },
     {
       "date": "20 November",
@@ -79,7 +119,7 @@
       "vessel": "TARA GAS",
       "imo_number": "9290270",
       "location": "7NM north of Khasab, Oman",
-      "description": "Damaged. No pollution. One seafarer missing."
+      "description": "Damaged. No pollution. One seafarer fatality."
     },
     {
       "date": "15 November",
@@ -1186,14 +1226,14 @@
       "description": "Four seafarers injured. Two seafarer fatalities."
     }
   ],
-  "retrieved": "2026-11-28",
-  "retrieved_at": "2026-11-28T06:56:35+00:00",
+  "retrieved": "2026-12-05",
+  "retrieved_at": "2026-12-05T03:25:39+00:00",
   "previous": {
     "totals": {
-      "confirmed_incidents": 138,
+      "confirmed_incidents": 146,
       "confirmed_seafarer_deaths": 25
     },
-    "retrieved": "2026-11-21",
-    "incidents_count": 138
+    "retrieved": "2026-11-28",
+    "incidents_count": 146
   }
 }

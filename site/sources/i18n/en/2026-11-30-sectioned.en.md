@@ -72,7 +72,7 @@ Today's file shows no new official figure for the number of ships transiting dur
 | The content of advisory note update 118 | JMIC | Determines whether the threat assessment for the region changed. |
 
 - Sources: 62 approved = 60 by the automated path + 2 by manual reference. Check: 51 succeeded. 9 unavailable: @bna_en — source blocked · @UK_MTO — source blocked · @bahdiplomatic — source blocked · @US5thFleet — source blocked · @YemenResistanc1 — source blocked · @spokespersonyem — source blocked · @CJFCSpox — source blocked · @ERYANIM — source blocked · @Yemenarmyeng — source blocked. Manual reference: 2 checked manually.
-- Degraded run disclosed: Feeds: Known fault disclosed (details in the Arabic original) 63 2026 12 31.
+- Degraded run disclosed: Feeds: An official source block prevents automatic fetching — fault reference K-63 · valid until 2026-12-31.
 
 ## Continuous Monitoring
 - Any UKMTO report of a mine or floating object in the Strait of Hormuz is followed.
