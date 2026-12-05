@@ -52,7 +52,7 @@ concurrency:
 
 jobs:
   run:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     timeout-minutes: 140
     env:
       CANON: /home/ubuntu/mda-marine-system
