@@ -92,7 +92,7 @@ def _iso_date(value: str) -> str:
     try:
         sys.path.insert(0, str(B / 'tools'))
         from check_feeds import _parse_date  # مصدر واحد لقراءة تواريخ التغذيات
-    except Exception:  # noqa: BLE001 — بلا محلل لا يُخمَّن تاريخ
+    except ImportError:  # بلا محلل لا يُخمَّن تاريخ
         return ''
     stamp = _parse_date(value or '')
     return stamp.date().isoformat() if stamp else ''
