@@ -21,7 +21,10 @@
     "url": "https://x.com/UK_MTO",
     "invoked": true,
     "result": "قراءة X API الرسمية لمنشورات @UK_MTO بين 2026-11-29T04:00Z و2026-12-05T03:23Z: المنشور الوحيد في فترة التقرير 030400Z–040400Z DEC 26 هو UPDATE 119-JMIC ADVISORY NOTE (2026-12-03T15:26:26Z)، ولا تحذير أمني جديد.",
-    "retrieved_at": "2026-12-05T03:23:54Z"
+    "retrieved_at": "2026-12-05T03:23:54Z",
+    "http_status": 200,
+    "http_status_derived": true,
+    "http_status_basis": "مشتق من brain/feeds/x-api-snapshot-2026-12-05.json (schema x-api-snapshot/1، via official-api:x، fetched_utc=2026-12-05T03:08:12Z) — الحساب UK_MTO أعاد 5 منشورات بينها WARNING 229-26 في 2026-12-02T13:13:57Z وUPDATE 119-JMIC ADVISORY NOTE في 2026-12-03T15:26:26Z"
    }
   ]
  }
