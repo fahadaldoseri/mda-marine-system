@@ -29,7 +29,11 @@ import sys
 from pathlib import Path
 
 B = Path(__file__).resolve().parent.parent
-_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹', '01234567890123456789')
+_DIGITS = str.maketrans(
+    ''.join(chr(0x0660 + i) for i in range(10))
+    + ''.join(chr(0x06F0 + i) for i in range(10)),
+    '01234567890123456789',
+)
 UKMTO_RE = re.compile(r'\b(\d{3})-(2[5-9])\b')
 UKMTO_CTX = re.compile(r'UKMTO|WARNING|ADVISORY|تحذير|تنبيه', re.I)
 JMIC_RE = re.compile(r'JMIC\s+ADVISORY\s+NOTE(?:\s+UPDATE)?\s*(?:No\.?\s*)?(\d{1,4})', re.I)

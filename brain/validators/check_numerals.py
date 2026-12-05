@@ -8,6 +8,7 @@
 from __future__ import annotations
 import os
 import sys
+from fnmatch import fnmatch
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -23,6 +24,9 @@ MANDATORY = ["sections", "appendices", "validators", "tools", "reports", "web", 
 MANDATORY_SITE = ["generator", "sources", "dist", "server"]
 # سجلّات وتواريخ وأصول حرفية: تنبيه لا منع
 ADVISORY = ["docs", "notes", "audit", "research", "archive", "logs"]
+# قرار فهد 2026-12-05: لقطات واجهة X الرسمية دليل خام، وليست متنًا منشورًا،
+# فتُستثنى من النطاق الملزم بهذا النمط وحده.
+EXEMPT_REL = ("feeds/x-api-snapshot-*.json",)
 
 
 def nums(p: Path) -> int:
@@ -54,6 +58,9 @@ def main() -> int:
     print("=== بوابة الأرقام — المعتمد: 0-9 لاتينية (وقرار 20 أكتوبر 2026) ===")
     blockers, warnings = [], []
     for p in walk(BRAIN, MANDATORY):
+        rel = p.relative_to(BRAIN).as_posix()
+        if any(fnmatch(rel, pat) for pat in EXEMPT_REL):
+            continue
         n = nums(p)
         if n:
             blockers.append(f"{p.relative_to(BRAIN.parent)} ← {n} محرفًا عربيًا")
