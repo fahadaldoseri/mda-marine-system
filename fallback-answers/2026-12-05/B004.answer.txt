@@ -73,7 +73,7 @@ Today's file shows no new official figure for the number of ships transiting dur
 | The content of advisory note update 119 | JMIC | Determines whether the threat assessment for the region changed. |
 
 - Sources: 62 approved = 49 by the automated path + 13 by manual reference. Check: 48 succeeded. 1 unavailable: Arabic-language source — malformed feed. Manual reference: 13 checked manually.
-- Degraded run disclosed: Feeds: The KUNA feed could not be fetched (unreadable content) — declared by the owner's decision on 2026-11-28 · valid until 2026-12-05.
+- Degraded run disclosed: Feeds: Two feeds could not be fetched from the cloud network (unreadable content and Cloudflare block) — declared for 2026-12-05 · valid for that day only.
 
 ## Continuous Monitoring
 - Any UKMTO update to warning 230-26 on the type of projectile and the state of the crew is followed.
@@ -86,7 +86,7 @@ Today's file shows no new official figure for the number of ships transiting dur
 ## Sources Status and Disclosure
 49 out of 49 feeds were checked.
 
-The total number of items read reached 1611 items.
+The total number of items read reached 1643 items.
 
 1 out of 49 feeds was unavailable.
 
@@ -94,7 +94,7 @@ Manual reference was recorded for sources 3, 4, 13, 20, 27, 28, 29, 33, 34, 39, 
 
 Stale sources were flagged under the 14-day limit: 32, 49 — count 2; they were not relied on alone to establish a new incident.
 
-Path failures for sources 1, 14, 17, 38 were recorded in sub-attempts, while the overall feed status remained successful through the approved alternative paths.
+Path failures for sources 1, 14, 17, 38, 42 were recorded in sub-attempts, while the overall feed status remained successful through the approved alternative paths.
 
 No feed is empty, and no limitation is hidden from the reader.
 
