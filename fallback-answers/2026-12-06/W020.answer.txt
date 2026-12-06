@@ -12,7 +12,7 @@
  "sources_checked": 49,
  "sources_cited": 4,
  "description": "مركز الوعي البحري — مملكة البحرين · 06/12/2026 · فترة التقرير: 050400Z–060400Z DEC 26",
- "notice": "نسخة ويب من التقرير اليومي. المصادر المعتمدة 62 مصدرًا؛ 49 مرصودة آليًا، 44 ناجحة، 5 متعذّرة، و13 يُفحص يدويًا.",
+ "notice": "نسخة ويب من التقرير اليومي. المصادر المعتمدة 62 مصدرًا؛ 49 مرصودة آليًا، 47 ناجحة، 2 متعذّر، و13 يُفحص يدويًا.",
  "footer_note": "يعرض سجل المنظمة البحرية الدولية 151 حادثة مؤكدة حتى 03/12/2026.",
  "classification": "عام",
  "ledger_url": "/data/ledger/2026-12-06.json",
@@ -165,7 +165,7 @@
   {
    "statement": "رواية انفجار خمس ناقلات شرق مضيق هرمز صحيحة.",
    "support": "رواية وكالة مهر في 05/12.",
-   "against": "لا بلاغ رسمي مطابق، ولا أسماء للناقلات.",
+   "against": "لم يصدر بلاغ رسمي مطابق، ولا أسماء للناقلات.",
    "likelihood": "لا تقدير رقمي: المادة الرسمية لا تثبت الرواية.",
    "likelihood_kind": "unmeasurable"
   }
@@ -250,8 +250,8 @@
  "source_reliability": {
   "checked": 49,
   "cited": 4,
-  "ok": 44,
-  "failed": 5,
+  "ok": 47,
+  "failed": 2,
   "stale": 2,
   "rows": [
    {
@@ -279,26 +279,16 @@
   "stale_days_limit": 14
  },
  "source_coverage": {
-  "line": "فحص المصادر: 56 ناجحًا من 66 · 10 محجوبة",
-  "display_line": "فحص المصادر: 56 ناجحًا من 66 · 10 محجوبة · المحجوبة: UKMTO — الحوادث الأخيرة — all routes failed: primary: placeholder items only (1 undated, self-linked) · curl: placeholder items only (1 undated, self-linked) · curl أعاد محتوى غير مقروء | official-page:jina.ai/ukmto-incidents: حجب مصدر — رفض الخادم الطلب (HTTP 401) | browser: placeholder items only (1 undated, self-linked)؛ UKMTO — التحذيرات 2026 — all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 401)؛ IMO — سجل الحوادث المؤكدة — all routes failed: primary: derived items without real content (2) · curl: derived items without real content (2) · curl أعاد محتوى غير مقروء | official-page:jina.ai/imo-middle-east-incidents: حجب مصدر — رفض الخادم الطلب (HTTP 401) | browser: derived items without real content (2)؛ قناة العربية — all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)؛ قناة العربية — all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)؛ قناة العربية — all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)؛ حساب @bna_en على X — all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403) | official:bna-en-rss-local: حجب مصدر — human verification page (HTTP 405) | official:bna-en-rss: حجب مصدر — human verification page (HTTP 405)؛ Jerusalem Post — all routes failed: primary: placeholder items only (3 undated, self-linked) · curl: placeholder items only (3 undated, self-linked) · curl أعاد محتوى غير مقروء؛ Institute for the Study of War — all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403)؛ Baird Maritime — all routes failed: primary: derived items without real content (1) · curl: derived items without real content (1) · curl أعاد محتوى غير مقروء | official-page:jina.ai/baird-maritime: حجب مصدر — رفض الخادم الطلب (HTTP 401)",
+  "line": "فحص المصادر: 58 ناجحًا من 66 · 8 محجوبة",
+  "display_line": "فحص المصادر: 58 ناجحًا من 66 · 8 محجوبة · المحجوبة: UKMTO — الحوادث الأخيرة — all routes failed: primary: placeholder items only (1 undated, self-linked) · curl: placeholder items only (1 undated, self-linked) · curl أعاد محتوى غير مقروء | official-page:jina.ai/ukmto-incidents: derived items without real content (0) · curl: derived items without real content (0) · curl أعاد محتوى غير مقروء | browser: placeholder items only (1 undated, self-linked)؛ قناة العربية — all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)؛ قناة العربية — all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)؛ قناة العربية — all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)؛ حساب @bna_en على X — all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403) | official:bna-en-rss-local: حجب مصدر — human verification page (HTTP 405) | official:bna-en-rss: حجب مصدر — human verification page (HTTP 405)؛ Jerusalem Post — all routes failed: primary: placeholder items only (3 undated, self-linked) · curl: placeholder items only (3 undated, self-linked) · curl أعاد محتوى غير مقروء؛ Institute for the Study of War — all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403)؛ Naval News — الحساب الرسمي على X — all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: لا منشورات للحساب navalnewscom في x-api-snapshot-2026-12-06.json",
   "attempted": 66,
-  "successful": 56,
-  "blocked_count": 10,
+  "successful": 58,
+  "blocked_count": 8,
   "blocked": [
    {
     "num": 1,
     "name": "UKMTO — الحوادث الأخيرة",
-    "reason": "all routes failed: primary: placeholder items only (1 undated, self-linked) · curl: placeholder items only (1 undated, self-linked) · curl أعاد محتوى غير مقروء | official-page:jina.ai/ukmto-incidents: حجب مصدر — رفض الخادم الطلب (HTTP 401) | browser: placeholder items only (1 undated, self-linked)"
-   },
-   {
-    "num": 2,
-    "name": "UKMTO — التحذيرات 2026",
-    "reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 401)"
-   },
-   {
-    "num": 5,
-    "name": "IMO — سجل الحوادث المؤكدة",
-    "reason": "all routes failed: primary: derived items without real content (2) · curl: derived items without real content (2) · curl أعاد محتوى غير مقروء | official-page:jina.ai/imo-middle-east-incidents: حجب مصدر — رفض الخادم الطلب (HTTP 401) | browser: derived items without real content (2)"
+    "reason": "all routes failed: primary: placeholder items only (1 undated, self-linked) · curl: placeholder items only (1 undated, self-linked) · curl أعاد محتوى غير مقروء | official-page:jina.ai/ukmto-incidents: derived items without real content (0) · curl: derived items without real content (0) · curl أعاد محتوى غير مقروء | browser: placeholder items only (1 undated, self-linked)"
    },
    {
     "num": 14,
@@ -331,17 +321,17 @@
     "reason": "all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403)"
    },
    {
-    "num": 51,
-    "name": "Baird Maritime",
-    "reason": "all routes failed: primary: derived items without real content (1) · curl: derived items without real content (1) · curl أعاد محتوى غير مقروء | official-page:jina.ai/baird-maritime: حجب مصدر — رفض الخادم الطلب (HTTP 401)"
+    "num": 42,
+    "name": "Naval News — الحساب الرسمي على X",
+    "reason": "all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: لا منشورات للحساب navalnewscom في x-api-snapshot-2026-12-06.json"
    }
   ],
   "basis": {
    "feeds": "feeds/feeds-2026-12-06.json",
    "status": "feeds/feeds-2026-12-06.status.json",
    "unique_checked": 49,
-   "unique_successful": 44,
-   "unique_failed": 5
+   "unique_successful": 47,
+   "unique_failed": 2
   }
  },
  "intel_analysis": {
@@ -442,8 +432,8 @@
   "LNG": "الغاز الطبيعي المسال."
  },
  "sources_approved": 62,
- "sources_ok": 44,
- "sources_failed": 5,
+ "sources_ok": 47,
+ "sources_failed": 2,
  "sources_manual_reference": [
   3,
   4,
@@ -460,7 +450,7 @@
   62
  ],
  "sources_manual_reference_count": 13,
- "sources_line": "المصادر: 62 معتمدة = 49 بالمسار الآلي + 13 بالمرجعية اليدوية. الفحص: 44 ناجحة. 5 متعذّر: UKMTO — الحوادث الأخيرة — حجب المصدر · UKMTO — التحذيرات 2026 — حجب المصدر · IMO — سجل الحوادث المؤكدة — حجب المصدر · Institute for the Study of War — حجب المصدر · Baird Maritime — حجب المصدر. المرجعية اليدوية: 13 يُفحص يدويًا.",
+ "sources_line": "المصادر: 62 معتمدة = 49 بالمسار الآلي + 13 بالمرجعية اليدوية. الفحص: 47 ناجحة. 2 متعذّر: UKMTO — الحوادث الأخيرة — تغذية معطوبة · Institute for the Study of War — حجب المصدر. المرجعية اليدوية: 13 يُفحص يدويًا.",
  "distribution_rule_note": "لا تُنشر احتمالات رقمية؛ لا يقدّم المصدر الرسمي أساسًا لقياس الصلة أو نسبة الوقائع إلى جهة.",
  "hero_risk_patterns": [
   "هجوم",
