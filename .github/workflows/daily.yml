@@ -32,6 +32,14 @@ on:
         description: "استئناف من مخرجات daily/D المحفوظة. لا يعيد الخطوات المنجزة."
         type: boolean
         default: false
+      frozen_fetch:
+        description: "نشر من الجلب المجمّد في fetch/D (نفس الجلب الذي كُتبت منه الإجابات) بدل جلب جديد في S020. يتطلب frozen_fetch_sha256."
+        type: boolean
+        default: false
+      frozen_fetch_sha256:
+        description: "بصمة sha256 لملف feeds-D.json الذي كُتبت منه الإجابات. إن اختلفت بصمة fetch/D فالتشغيل يفشل مغلقًا."
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -193,6 +201,28 @@ jobs:
           print(f"لقطة الاستئناف أُعيدت لتطابق الشجرة المستعادة ({len(snap)} ملفًا). لا تُعاد الخطوات المنجزة إلا إذا تغيّر مدخل بعدها.")
           PY
 
+      - name: استعادة الجلب المجمّد من fetch/D (فشل مغلق)
+        if: steps.window.outputs.go == 'yes' && inputs.frozen_fetch == true
+        working-directory: /home/ubuntu/mda-marine-system
+        env:
+          PIN: ${{ inputs.frozen_fetch_sha256 }}
+        run: |
+          set -euo pipefail
+          [ -n "$PIN" ] || { echo "✘ الجلب المجمّد يتطلب frozen_fetch_sha256"; exit 1; }
+          git fetch -q origin "fetch/$D" || { echo "✘ لا فرع fetch/$D: يلزم تشغيل جلب أولًا"; exit 1; }
+          dst="/tmp/frozen-fetch/$D"; mkdir -p "$dst"
+          for n in "feeds-$D.json" "feeds-$D.md" "feeds-$D.status.json" "fetch-manifest-$D.json"; do
+            git show "origin/fetch/$D:brain/feeds/$n" > "$dst/$n" || { echo "✘ ملف مفقود في fetch/$D: $n"; exit 1; }
+          done
+          python3 brain/tools/frozen_fetch.py verify --dir "$dst" --date "$D"
+          got=$(sha256sum "$dst/feeds-$D.json" | cut -d' ' -f1)
+          if [ "$got" != "$PIN" ]; then
+            echo "✘ بصمة الجلب المحفوظ ($got) لا تطابق المثبّتة ($PIN): الجلب استُبدل بعد كتابة الإجابات؛ تُعاد كتابة الإجابات من الجلب الحالي"
+            exit 1
+          fi
+          echo "FEEDS_FROZEN_DIR=$dst" >> "$GITHUB_ENV"
+          echo "### جلب مجمّد: fetch/$D بصمة $got" >> "$GITHUB_STEP_SUMMARY"
+
       - name: الخط حتى G069 (ملفات الإجابة فقط، بلا نموذج)
         if: steps.window.outputs.go == 'yes'
         working-directory: /home/ubuntu/mda-marine-system/brain
@@ -296,10 +326,13 @@ jobs:
 
 
       - name: حفظ الجلب في فرع fetch/D
-        if: always() && steps.window.outputs.go == 'yes' && github.event_name == 'schedule'
+        if: always() && steps.window.outputs.go == 'yes' && (github.event_name == 'schedule' || inputs.frozen_fetch != true)
         working-directory: /home/ubuntu/mda-marine-system
         run: |
           set -euo pipefail
+          if [ -f "brain/feeds/feeds-$D.status.json" ]; then
+            python3 brain/tools/frozen_fetch.py write-manifest --dir brain/feeds --date "$D"
+          fi
           python3 - "$D" << 'PY'
           import os, sys, tarfile
           date = sys.argv[1]
@@ -307,6 +340,7 @@ jobs:
               f"brain/feeds/feeds-{date}.json",
               f"brain/feeds/feeds-{date}.md",
               f"brain/feeds/feeds-{date}.status.json",
+              f"brain/feeds/fetch-manifest-{date}.json",
               f"brain/archive/originals/{date}",
               f"brain/logs/runbook/{date}.jsonl",
               f"brain/logs/runbook/{date}",

@@ -701,7 +701,9 @@ def count_sources(res, browser_only_nums=(), manual_reference_nums=()):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--date', default='', help='تاريخ ISO للتسمية (افتراضيًا تاريخ UTC اليوم)')
+    ap.add_argument('--frozen', default='', help='مجلد جلب مجمّد (أو FEEDS_FROZEN_DIR): يُعاد استعماله بدل الشبكة')
     a = ap.parse_args()
+    frozen_dir = a.frozen or _os.environ.get('FEEDS_FROZEN_DIR', '')
     stamp = a.date or dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d')
 
     F = [f for f in feeds() if f['num'] not in MANUAL_REFERENCE]
@@ -709,16 +711,27 @@ def main():
     if not F:
         print("  ✘ لا تغذيات في sections/10-sources.md — خطأ إعداد")
         return 2
-    with ThreadPoolExecutor(max_workers=10) as ex:
-        res = list(ex.map(fetch, F))
-    # عطل ك-68: انقطاع اتصال عابر لمصدر واحد كان يُسجَّل فشلًا نهائيًا. إعادة محاولة واحدة.
-    retry = [r for r in res if not r['ok'] and r['num'] not in BROWSER_ONLY
-             and any(k in str(r.get('error', '')).lower()
-                     for k in ('timed out', 'incompleteread', 'connection reset', 'remote end closed'))]
-    if retry:
-        time.sleep(5)
-        again = {r['num']: r for r in [fetch(x) for x in retry]}
-        res = [again.get(r['num'], r) if (not r['ok'] and r['num'] in again) else r for r in res]
+    frozen_meta = None
+    if frozen_dir:
+        # الجلب المجمّد: يُقرأ سجل المسارات الذي كُتبت منه الإجابات ولا شبكة. بعده المنطق نفسه حرفًا.
+        import frozen_fetch
+        try:
+            res, frozen_meta = frozen_fetch.load_frozen(_Path(frozen_dir), stamp, [f['num'] for f in F])
+        except frozen_fetch.FrozenFetchError as error:
+            print(f"  ✘ الجلب المجمّد مرفوض (فشل مغلق، لا رجوع صامت إلى الشبكة): {error}")
+            return 2
+        print(f"  ◐ جلب مجمّد من {frozen_dir} · كُتب {frozen_meta['written_utc']} · عمره {frozen_meta['age_h']} ساعة · بلا شبكة")
+    else:
+        with ThreadPoolExecutor(max_workers=10) as ex:
+            res = list(ex.map(fetch, F))
+        # عطل ك-68: انقطاع اتصال عابر لمصدر واحد كان يُسجَّل فشلًا نهائيًا. إعادة محاولة واحدة.
+        retry = [r for r in res if not r['ok'] and r['num'] not in BROWSER_ONLY
+                 and any(k in str(r.get('error', '')).lower()
+                         for k in ('timed out', 'incompleteread', 'connection reset', 'remote end closed'))]
+        if retry:
+            time.sleep(5)
+            again = {r['num']: r for r in [fetch(x) for x in retry]}
+            res = [again.get(r['num'], r) if (not r['ok'] and r['num'] in again) else r for r in res]
     ok = [r for r in res if r['ok']]
     browser_only = [r for r in res if not r['ok'] and r['num'] in BROWSER_ONLY]
     failed = [r for r in res if not r['ok'] and r['num'] not in BROWSER_ONLY]
@@ -811,7 +824,8 @@ def main():
             'num': r['num'], 'name': r['name'], 'via': None,
             'error': r['error'], 'block_reason': r['block_reason'],
         } for r in failed_attempts],
-        'written_utc': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
+        'written_utc': (frozen_meta['written_utc'] if frozen_meta else dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')),
+        **({'frozen_from': {'sha256_json': frozen_meta['sha256_json'], 'age_h': frozen_meta['age_h']}} if frozen_meta else {}),
     }, ensure_ascii=False, indent=1)), encoding='utf-8')
     print(f"  ✔ حُفظ: feeds-{stamp}.json / .md / .status.json — الحالة: {status}")
     return {'ok': 0, 'degraded': 1, 'failed': 2}[status]

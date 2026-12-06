@@ -734,6 +734,7 @@
         ],
         "files": [
           "tools/check_feeds.py",
+          "tools/frozen_fetch.py",
           "sections/90-automation.md",
           "evidence/resume-20261031/check_feeds-2026-10-31.exit",
           "evidence/resume-20261031/check_feeds-2026-10-31.stdout",
@@ -745,7 +746,8 @@
         "gates": [],
         "tests": [
           "tests/test_mark_components_bootstrap.py",
-          "tests/test_browser_fetch_profile.py"
+          "tests/test_browser_fetch_profile.py",
+          "tests/test_frozen_fetch.py"
         ]
       },
       "on_fail": "stop",
