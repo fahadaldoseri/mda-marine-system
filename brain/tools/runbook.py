@@ -642,6 +642,88 @@ def report_timings(root, date) -> None:
     print(f"⏱ جدول الأزمنة: {os.path.relpath(path, root)} {total}")
 
 
+# ───────────────────────── جمع كل الإخفاقات (collect-all، مسودة 2026-12-06) ─────────────────────────
+# العلة: كل تشغيل كان يتوقف عند أول بوابة فاشلة، فيكشف عطلًا واحدًا لكل تشغيل (06/12: سبعة تشغيلات).
+# الوضع: RUNBOOK_COLLECT_ALL=1 (أو run --collect-all). في أطوار البوابات وحدها (COLLECT_PHASES) يُسجَّل الفشل
+# ويستمر المحرّك. الخطوة التي تقرأ مخرجًا لخطوة فاشلة أو محجوبة تُسجَّل BLOCKED(by X) ولا تُنفَّذ.
+# خطوات طور deliver لا تُنفَّذ أبدًا بعد أي فشل. الحكم (gate_json/publish_verdict) لم يتغير: أي حالة غير
+# done/done_warn/skipped-معلن تبقى «block»، فالنشر ممتنع كما هو. رمز الخروج 2 إن وُجد فشل أو حجب.
+COLLECT_PHASES = {"gates", "build", "outputs", "finalize"}
+COLLECT_SUMMARY = "collect-all.json"
+
+
+def collect_all_enabled() -> bool:
+    return os.environ.get("RUNBOOK_COLLECT_ALL", "").strip().lower() in ("1", "true", "yes")
+
+
+def _norm_rel(p: str) -> str:
+    p = str(p).strip()
+    while p.startswith("./"):
+        p = p[2:]
+    return p
+
+
+def step_writes(s: dict, date: str, root) -> set[str]:
+    return {_norm_rel(sub(w, date, root)) for w in (s.get("writes") or []) + (s.get("runtime_outputs") or [])
+            if isinstance(w, str) and w.strip()}
+
+
+def step_input_text(s: dict, date: str, root) -> str:
+    """نص مدخلات الخطوة: أمرها وشروطها وما تقرؤه وملفات روابطها (بعد تعويض التاريخ)."""
+    links = s.get("links") or {}
+    blob = {"command": s.get("command"), "assert": s.get("assert"), "reads": s.get("reads"),
+            "files": links.get("files") if isinstance(links, dict) else None}
+    return sub(json.dumps(blob, ensure_ascii=False), date, root)
+
+
+def blocked_by(s: dict, date: str, root, poisoned: dict) -> str | None:
+    """أول خطوة فاشلة/محجوبة تكتب ملفًا تذكره مدخلات s، وإلا None."""
+    text = step_input_text(s, date, root)
+    for path, owner in poisoned.items():
+        if path and path in text:
+            return owner
+    return None
+
+
+def prior_ok_collect(m, ledger, idx, recorded: set[str]):
+    for s in m["steps"][:idx]:
+        if s.get("optional") or s["id"] in recorded:
+            continue
+        if not entry_allows_progress(s, ledger.get(s["id"])):
+            return s["id"]
+    return None
+
+
+def write_collect_summary(root, date, rows: list[dict]) -> dict:
+    fails = [r for r in rows if r["status"] == "FAIL"]
+    blocked = [r for r in rows if r["status"] == "BLOCKED"]
+    out = {"date": date, "mode": "collect-all", "failed": len(fails), "blocked": len(blocked),
+           "passed": sum(1 for r in rows if r["status"] == "PASS"), "rows": rows,
+           "exit_code": 2 if (fails or blocked) else 0,
+           "written_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+    d = os.path.join(root, "logs/runbook", date)
+    os.makedirs(d, exist_ok=True)
+    with open(os.path.join(d, COLLECT_SUMMARY), "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=1)
+    print("═" * 60)
+    print(f"خلاصة جمع الإخفاقات {date}: نجح {out['passed']} · فشل {len(fails)} · محجوب {len(blocked)}")
+    for r in fails + blocked:
+        extra = f"by {r['by']}" if r.get("by") else "; ".join(r.get("problems") or [])[:200]
+        print(f"  {r['status']:7} {r['step']:7} {extra}")
+    gs = os.environ.get("GITHUB_STEP_SUMMARY")
+    if gs:
+        try:
+            with open(gs, "a", encoding="utf-8") as f:
+                f.write(f"\n### خلاصة جمع الإخفاقات {date}: نجح {out['passed']} · فشل {len(fails)} · محجوب {len(blocked)}\n\n")
+                f.write("| الخطوة | الحالة | التفصيل |\n|---|---|---|\n")
+                for r in fails + blocked:
+                    extra = f"by {r['by']}" if r.get("by") else "; ".join(r.get("problems") or [])[:160]
+                    f.write(f"| {r['step']} | {r['status']} | {extra.replace('|', '/')} |\n")
+        except OSError:
+            pass
+    return out
+
+
 def run(root, date, only_phase=None, redo=None, only_steps=None, auto=None):
     """redo: معرّفات خطوات تُعاد للتحقق لأن مدخلاتها تغيّرت (ك-321) — لا تُقبل خطوة مكتملة قديمة.
     auto: حالة الإعادة الآلية من run_auto (None = بلا تسلسل آلي)."""
@@ -651,6 +733,11 @@ def run(root, date, only_phase=None, redo=None, only_steps=None, auto=None):
     only_steps = set(only_steps or ())
     m = load(root)
     ledger = read_ledger(root, m, date)
+    collect = collect_all_enabled()
+    rows: list[dict] = []
+    failed: dict[str, list] = {}
+    blocked: dict[str, str] = {}
+    poisoned: dict[str, str] = {}
     allowed_phases = None
     if only_phase:
         allowed_phases = set(m.get("gate_phases", ["gates"])) if only_phase == "gates" else {only_phase}
@@ -662,9 +749,27 @@ def run(root, date, only_phase=None, redo=None, only_steps=None, auto=None):
         e = ledger.get(s["id"])
         if e and entry_allows_progress(s, e) and s["id"] not in redo:
             continue
-        blocker = prior_ok(m, ledger, i)
+        if collect and (failed or blocked):
+            first = next(iter(failed), None) or next(iter(blocked))
+            by = blocked_by(s, date, root, poisoned)
+            if by is None and s.get("phase") == "deliver":
+                by = first  # لا تسليم ولا نشر بعد أي فشل
+            if by is None and s.get("phase") not in COLLECT_PHASES:
+                by = first  # خارج أطوار البوابات: لا تنفيذ بعد فشل (السلوك القديم = توقف)
+            if by is not None:
+                blocked[s["id"]] = by
+                for w in step_writes(s, date, root):
+                    poisoned.setdefault(w, s["id"])
+                append(root, m, date, {"step": s["id"], "status": "blocked", "by": by, "rc": None})
+                rows.append({"step": s["id"], "status": "BLOCKED", "by": by, "phase": s.get("phase")})
+                print(f"  ⛔ BLOCKED({s['id']} by {by})")
+                ledger = read_ledger(root, m, date)
+                continue
+        blocker = prior_ok_collect(m, ledger, i, set(failed) | set(blocked)) if collect else prior_ok(m, ledger, i)
         if blocker:
             print(f"✘ لا يجوز تنفيذ {s['id']} قبل اكتمال {blocker}")
+            if collect:
+                write_collect_summary(root, date, rows)
             return 2
         print(f"▶ {s['id']} — {s['title']}  [{s['kind']}]")
         iso = (_heal("isolated_steps", root, date, default={}) or {}).get(s["id"]) if date else None
@@ -756,6 +861,8 @@ def run(root, date, only_phase=None, redo=None, only_steps=None, auto=None):
                 append(root, m, date, entry)
                 _heal("resolve_holds", root, date, s["id"])  # نجاح بعد تصحيح المتن يرفع احتجاز هذه الخطوة
                 print(f"  ✔ {st} (رمز {r.returncode})")
+                if collect:
+                    rows.append({"step": s["id"], "status": "PASS", "rc": r.returncode, "phase": s.get("phase")})
                 break
             print(f"  ✘ محاولة {n}: {'; '.join(probs)}")
             if n == attempts:
@@ -780,6 +887,19 @@ def run(root, date, only_phase=None, redo=None, only_steps=None, auto=None):
             if s.get("on_fail") == "continue":
                 print("  ⚠ فشل مع المتابعة (مسموح في المانيفست)")
                 continue
+            if collect and s.get("phase") in COLLECT_PHASES:
+                failed[s["id"]] = probs
+                for w in step_writes(s, date, root):
+                    poisoned.setdefault(w, s["id"])
+                rows.append({"step": s["id"], "status": "FAIL", "rc": r.returncode, "problems": probs,
+                             "phase": s.get("phase"), "log": os.path.relpath(logf, root)})
+                print(f"  ✘ FAIL {s['id']} — يُسجَّل ويستمر الجمع (collect-all)")
+                ledger = read_ledger(root, m, date)
+                continue
+            if collect:
+                rows.append({"step": s["id"], "status": "FAIL", "rc": r.returncode, "problems": probs,
+                             "phase": s.get("phase"), "log": os.path.relpath(logf, root)})
+                write_collect_summary(root, date, rows)
             print(f"✘ توقف عند {s['id']}: {'; '.join(probs)}")
             return 2
         ledger = read_ledger(root, m, date)
@@ -798,6 +918,14 @@ def run(root, date, only_phase=None, redo=None, only_steps=None, auto=None):
             if more:
                 print(f"  ↻ {s['id']} غيّرت مدخلات {len(more)} خطوة مكتملة بعدها فتُعاد — {why}")
                 redo |= more
+    if collect:
+        summary = write_collect_summary(root, date, rows)
+        if failed or blocked:
+            first = next(iter(failed), None) or next(iter(blocked))
+            why = "; ".join(failed.get(first) or [f"BLOCKED by {blocked.get(first)}"])
+            # السطر نفسه الذي كان يطبعه التوقف الأول، فتبقى حلقة agent_write_llm كما هي
+            print(f"✘ توقف عند {first}: {why} (collect-all: فشل {summary['failed']} · محجوب {summary['blocked']})")
+            return 2
     print("✔ اكتملت كل الخطوات")
     return 0
 
@@ -1349,11 +1477,14 @@ def main():
     ap.add_argument("--after", default="START")
     ap.add_argument("--through", help="gate-json: آخر خطوة تُحسب (ما بعدها لم يحن وقته)")
     ap.add_argument("--final", action="store_true", help="gate-json: الحكم النهائي من سجل المحرّك (يلزمه --through)")
+    ap.add_argument("--collect-all", action="store_true", help="run: يجمع كل إخفاقات أطوار البوابات ويحجب ما يعتمد عليها (RUNBOOK_COLLECT_ALL=1)")
     ap.add_argument("--only", default="", help="معرّفات خطوات تُنفَّذ وحدها ثم يتوقف المحرّك (ك-568)، مفصولة بفاصلة")
     ap.add_argument("--redo", default="", help="معرّفات خطوات تُعاد للتحقق بعد تغيّر مدخلاتها، مفصولة بفاصلة (ك-321)")
     ap.add_argument("--no-auto-redo", action="store_true",
                     help="إيقاف الإعادة الآلية للخطوات المتأثرة (الافتراضي: مفعّلة، tools/runbook_stale.py)")
     a = ap.parse_args()
+    if getattr(a, "collect_all", False):
+        os.environ["RUNBOOK_COLLECT_ALL"] = "1"
     c = a.cmd
     try:
         root = discover_root(a.root or __file__, explicit=a.root is not None)

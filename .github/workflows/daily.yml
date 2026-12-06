@@ -40,6 +40,10 @@ on:
         description: "بصمة sha256 لملف feeds-D.json الذي كُتبت منه الإجابات. إن اختلفت بصمة fetch/D فالتشغيل يفشل مغلقًا."
         required: false
         default: ""
+      collect_all:
+        description: "جمع كل إخفاقات البوابات في تشغيل واحد (RUNBOOK_COLLECT_ALL). النشر يبقى ممتنعًا مع أي فشل أو حجب."
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -230,8 +234,11 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL || 'claude-haiku-5-5' }}
           LLM_MODEL: ${{ vars.LLM_MODEL || 'auto' }}
+          # الافتراضي 1 (ومنه التشغيل المجدول بلا مدخلات)؛ 0 فقط إن اختير collect_all=false صراحة.
+          RUNBOOK_COLLECT_ALL: ${{ format('{0}', inputs.collect_all) == 'false' && '0' || '1' }}
         run: |
           set +e
+          echo "جمع كل الإخفاقات: $RUNBOOK_COLLECT_ALL"
           AGENT_STEPS="${{ inputs.agent_steps || '8' }}"
           echo "خطوات الوكيل: $AGENT_STEPS (ملفات الإجابة فقط)"
           python3 tools/agent_write_llm.py --date "$D" --max-steps "$AGENT_STEPS" --answers-only 2>&1 | tee /tmp/agent_loop.log; rc=${PIPESTATUS[0]}
@@ -300,6 +307,8 @@ jobs:
             /home/ubuntu/mda-marine-system/brain/logs/publish-*-telegram.json
             /home/ubuntu/mda-marine-system/brain/feeds/feeds-${{ env.D }}.*
             /home/ubuntu/mda-marine-system/brain/feeds/feeds-${{ env.D }}.status.json
+            /home/ubuntu/mda-marine-system/brain/logs/runbook/${{ env.D }}/collect-all.json
+            /home/ubuntu/mda-marine-system/brain/evidence/hermetic/**
           retention-days: 14
       - name: حفظ مخرجات اليوم في فرع daily/D وطلب دمج مسودة
         if: always() && steps.window.outputs.go == 'yes' && env.PUBLISH == 'true'

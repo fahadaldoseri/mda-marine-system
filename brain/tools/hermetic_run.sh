@@ -102,7 +102,9 @@ done
 [[ "$CPU_QUOTA" =~ ^[1-9][0-9]*%$ ]] || fail_usage '--cpu-quota must be an integer percentage such as 50%'
 
 CMD=("$@")
+NAME_EXPLICIT=1
 if [[ -z "$TOOL_NAME" ]]; then
+  NAME_EXPLICIT=0
   TOOL_NAME="$(basename -- "${CMD[0]}")"
 fi
 SAFE_NAME="$(printf '%s' "$TOOL_NAME" | tr -c 'A-Za-z0-9._-' '_')"
@@ -136,12 +138,24 @@ mkdir -p -- "$EVIDENCE_DIR/traces" "$EVIDENCE_DIR/raw" "$EVIDENCE_DIR/fingerprin
 }
 
 TS="$(date -u +%Y%m%dT%H%M%SZ)"
+# 2026-12-06: بلا --name يأخذ كل تشغيل اسم دليل فريدًا (<cmd>-<UTC>-<pid>[-n]) بدل الكتابة فوق <cmd>.json؛
+# كانت اختبارات G000C كلها تكتب python3.json فيمحو آخرها دليل الاختبار الفاشل. العزل نفسه لم يتغير.
+# يبقى <cmd>.json ونظائره نسخة «آخر تشغيل» لمن يقرأ الاسم القديم (المانيفست: writes لـG000C).
+# مع --name الصريح يبقى المسار الثابت كما هو (عقد declaration-proof في test_hermetic_run.py).
 RUN_ID="${SAFE_NAME}"
+if [[ "$NAME_EXPLICIT" == 0 ]]; then
+  RUN_ID="${SAFE_NAME}-${TS}-$$"
+  _n=0
+  while [[ -e "$EVIDENCE_DIR/${RUN_ID}.json" || -e "$EVIDENCE_DIR/raw/$RUN_ID" ]]; do
+    _n=$((_n + 1)); RUN_ID="${SAFE_NAME}-${TS}-$$-${_n}"
+  done
+fi
 RAW_DIR="$EVIDENCE_DIR/raw/$RUN_ID"
 FP_DIR="$EVIDENCE_DIR/fingerprints/$RUN_ID"
 mkdir -p -- "$RAW_DIR" "$FP_DIR" || { printf 'cannot create run evidence directory\n' >&2; exit 70; }
-EVIDENCE_PATH="$EVIDENCE_DIR/${SAFE_NAME}.json"
-TRACE_PATH="$EVIDENCE_DIR/traces/${SAFE_NAME}.strace"
+EVIDENCE_PATH="$EVIDENCE_DIR/${RUN_ID}.json"
+TRACE_PATH="$EVIDENCE_DIR/traces/${RUN_ID}.strace"
+LATEST_EVIDENCE_PATH="$EVIDENCE_DIR/${SAFE_NAME}.json"
 SUMMARY_PATH="$RAW_DIR/impact-summary.json"
 PROJECT_COMPARE_PATH="$RAW_DIR/project-compare.json"
 SEAWATCH_COMPARE_PATH="$RAW_DIR/seawatch-compare.json"
@@ -547,5 +561,15 @@ with open(evidence_path, "w", encoding="utf-8") as handle:
     handle.write("\n")
 print(f"hermetic evidence: {evidence_path}", file=sys.stderr)
 PY
+
+# نسخة «آخر تشغيل» بالأسماء القديمة (داخل evidence/hermetic المستثنى من المقارنة، وبعد لقطة «بعد»).
+if [[ "$RUN_ID" != "$SAFE_NAME" && -f "$EVIDENCE_PATH" ]]; then
+  cp -f -- "$EVIDENCE_PATH" "$LATEST_EVIDENCE_PATH" 2>/dev/null || true
+  [[ -f "$TRACE_PATH" ]] && cp -f -- "$TRACE_PATH" "$EVIDENCE_DIR/traces/${SAFE_NAME}.strace" 2>/dev/null || true
+  for _kind in raw fingerprints; do
+    rm -rf -- "${EVIDENCE_DIR:?}/$_kind/${SAFE_NAME:?}" 2>/dev/null || true
+    cp -a -- "$EVIDENCE_DIR/$_kind/$RUN_ID" "$EVIDENCE_DIR/$_kind/$SAFE_NAME" 2>/dev/null || true
+  done
+fi
 
 exit "$RUN_RC"
