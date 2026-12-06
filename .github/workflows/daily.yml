@@ -239,6 +239,17 @@ jobs:
         run: |
           set +e
           echo "جمع كل الإخفاقات: $RUNBOOK_COLLECT_ALL"
+          # 2026-12-06 (تشغيل 47700733519): بناء site/dist الخلفي من cloud_env_prep.sh كان ما يزال يكتب
+          # dist/reports/en/{2026-11-30.html,additions.html,index.json} أثناء G000C فسقطت (تغيّر خارج العزل).
+          # حاجز ترتيب فقط: لا تبدأ أي بوابة قبل انتهاء ذلك البناء؛ يفشل مغلقًا إن لم ينتهِ.
+          SITE_PREP_LOG=/home/ubuntu/mda-marine-system/brain/logs/env-prep-site-check.log
+          if [ -f "$SITE_PREP_LOG" ]; then
+            for _i in $(seq 1 600); do grep -q '^rc=' "$SITE_PREP_LOG" && break; sleep 1; done
+            if ! grep -q '^rc=' "$SITE_PREP_LOG"; then
+              echo "✘ بناء site/dist الخلفي لم ينتهِ خلال 600 ث؛ لا تبدأ البوابات وهو يكتب في الموقع"; exit 1
+            fi
+            echo "بناء site/dist الخلفي انتهى: $(grep '^rc=' "$SITE_PREP_LOG" | tail -1) بعد ${_i} ث انتظار"
+          fi
           AGENT_STEPS="${{ inputs.agent_steps || '8' }}"
           echo "خطوات الوكيل: $AGENT_STEPS (ملفات الإجابة فقط)"
           python3 tools/agent_write_llm.py --date "$D" --max-steps "$AGENT_STEPS" --answers-only 2>&1 | tee /tmp/agent_loop.log; rc=${PIPESTATUS[0]}
