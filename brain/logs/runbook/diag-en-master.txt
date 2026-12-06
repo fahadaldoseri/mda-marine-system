@@ -1,0 +1,39 @@
+rc=2
+✘ STRUCTURE_MISMATCH: nonempty_lines Arabic=96 English=97
+✘ NUMBER_MISMATCH: aligned_line=71 Arabic=['62', '49', '13', '47', '2', '13'] English=['2026', '12', '06']
+✘ NUMBER_MISMATCH: aligned_line=72 Arabic=['2026', '12', '06'] English=['62', '49', '13', '47', '2', '13']
+✘ STRUCTURE_MISMATCH: aligned_line=73 Arabic=h2 English=list
+✘ NUMBER_MISMATCH: aligned_line=73 Arabic=[] English=['2026', '12', '06']
+✘ STRUCTURE_MISMATCH: aligned_line=74 Arabic=list English=h2
+✘ NUMBER_MISMATCH: aligned_line=74 Arabic=['231', '26', '233', '26', '233', '26', '001'] English=[]
+✘ NUMBER_MISMATCH: aligned_line=75 Arabic=[] English=['231', '26', '233', '26', '233', '26', '001']
+✘ STRUCTURE_MISMATCH: aligned_line=77 Arabic=h2 English=list
+✘ STRUCTURE_MISMATCH: aligned_line=78 Arabic=list English=h2
+✘ NUMBER_MISMATCH: aligned_line=78 Arabic=['04', '12', '2026', '230', '26', '9', '001'] English=[]
+✘ NUMBER_MISMATCH: aligned_line=79 Arabic=['04', '12', '2026', '03', '12'] English=['04', '12', '2026', '230', '26', '9', '001']
+✘ NUMBER_MISMATCH: aligned_line=80 Arabic=['02', '12', '2026', '229', '26'] English=['04', '12', '2026', '03', '12']
+✘ STRUCTURE_MISMATCH: aligned_line=81 Arabic=h2 English=list
+✘ NUMBER_MISMATCH: aligned_line=81 Arabic=[] English=['02', '12', '2026', '229', '26']
+✘ STRUCTURE_MISMATCH: aligned_line=82 Arabic=text English=h2
+✘ NUMBER_MISMATCH: aligned_line=82 Arabic=['49', '49'] English=[]
+✘ NUMBER_MISMATCH: aligned_line=83 Arabic=['1623'] English=['49', '49']
+✘ NUMBER_MISMATCH: aligned_line=84 Arabic=['2', '49'] English=['1622']
+✘ NUMBER_MISMATCH: aligned_line=85 Arabic=['3', '4', '13', '20', '27', '28', '29', '33', '34', '39', '52', '58', '62', '13'] English=['2', '49']
+✘ NUMBER_MISMATCH: aligned_line=86 Arabic=['14', '32', '49', '2'] English=['3', '4', '13', '20', '27', '28', '29', '33', '34', '39', '52', '58', '62', '13']
+✘ NUMBER_MISMATCH: aligned_line=87 Arabic=['1', '14', '17', '38', '48', '42'] English=['14', '32', '49', '2']
+✘ NUMBER_MISMATCH: aligned_line=88 Arabic=[] English=['1', '14', '17', '38', '48', '42']
+✘ STRUCTURE_MISMATCH: aligned_line=89 Arabic=h2 English=text
+✘ STRUCTURE_MISMATCH: aligned_line=90 Arabic=text English=h2
+✘ NUMBER_MISMATCH: aligned_line=90 Arabic=['3', '3'] English=[]
+✘ STRUCTURE_MISMATCH: aligned_line=91 Arabic=table/3 English=text
+✘ NUMBER_MISMATCH: aligned_line=91 Arabic=['06', '12', '2026'] English=['3', '3']
+✘ NUMBER_MISMATCH: aligned_line=92 Arabic=[] English=['06', '12', '2026']
+✘ NUMBER_MISMATCH: aligned_line=93 Arabic=['2129187292078358665', '20', '20233', '26', '231', '26', '232', '26', '233', '26', '233', '26', '001'] English=[]
+✘ NUMBER_MISMATCH: aligned_line=94 Arabic=['2129304221690277932', '8', '8', '9', '8', '1', '8', '6', '20', '8', '7', '9', '84', '8', '1', '8', '5', '9', '8', '9', '81', '20', '8', '7', '9', '84', '8', '8', '8', '8', '1', '9', '8', '20', '8', '8', '9', '85', '9', '8', '9', '86', '8', '7', '8', '1', '20', '9', '81', '8', '1', '8', '3', '8', '7', '9', '86', '05', '12'] English=['2129187292078358665', '20', '20233', '26', '231', '26', '232', '26', '233', '26', '233', '26', '001']
+✘ NUMBER_MISMATCH: aligned_line=95 Arabic=['249918', '5', '5', '20', '20', '20', '20', '20', '20', '20', '05', '12'] English=['2129304221690277932', '8', '8', '9', '8', '1', '8', '6', '20', '8', '7', '9', '84', '8', '1', '8', '5', '9', '8', '9', '81', '20', '8', '7', '9', '84', '8', '8', '8', '8', '1', '9', '8', '20', '8', '8', '9', '85', '9', '8', '9', '86', '8', '7', '8', '1', '20', '9', '81', '8', '1', '8', '3', '8', '7', '9', '86', '05', '12']
+✘ NUMBER_MISMATCH: aligned_line=96 Arabic=['2', '1', '2084642', '20', '20', '20', '20', '20', '20', '20', '20', '20', '20', '20', '05', '12'] English=['249918', '5', '5', '20', '20', '20', '20', '20', '20', '20', '05', '12']
+EN_MASTER_MEASURE: bytes=14908 nonempty_lines=97 headings=17 table_rows=30 number_tokens=839 arabic_chars=0 sha256=cea233825e6ce88d5b68242d35087eb425d859501e4206af6a4af6d5db7abe4b
+
+
+AR[71]=- المصادر: 62 معتمدة = 49 بالمسار الآلي + 13 بالمرجعية اليدوية. الفحص: 47 ناجحة. 2 متعذّر: UKMTO — الحوادث الأخيرة — تغذية معطوبة · Institute for the Study of War — حجب المصدر. المرجعية اليدوية: 13 يُفحص يدويًا.
+EN[71]=- Disclosed partial run: feeds: Two feeds could not be fetched from the cloud network (UKMTO latest incidents malformed feed and ISW block) — declared for 2026-12-06 · valid for that day only.
