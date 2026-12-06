@@ -1,0 +1,31 @@
+[
+ {
+  "code": "NI-2026-12-05",
+  "date": "2026-12-05",
+  "sector": "خارج القطاعات",
+  "class": "no_incident",
+  "no_incident": true,
+  "title": "لا واقعة مسجّلة في المصادر الرسمية المفحوصة",
+  "description": "لم يُنشر تقرير هذا اليوم، ولا يوجد ملف دفتر مسبق. يُسجّل هذا الصف عدم وجود واقعة مسجّلة في المصادر الرسمية المفحوصة ليوم 05/12/2026 لتمكين دمج الذاكرة التراكمية في 06/12.",
+  "source": "حساب UKMTO الرسمي على X",
+  "confidence": "متوسطة",
+  "evidence_kind": "official_source",
+  "evidence_ref": "https://x.com/UK_MTO",
+  "source_url": "https://x.com/UK_MTO",
+  "retrieved_at": "2026-12-06T04:00:00Z",
+  "counted": false,
+  "sources_checked": [
+   {
+    "source_id": "ukmto_x",
+    "source": "حساب UKMTO الرسمي على X",
+    "url": "https://x.com/UK_MTO",
+    "invoked": true,
+    "result": "لا تقرير منشور ليوم 05/12؛ التقرير السابق المنشور هو 30/11.",
+    "retrieved_at": "2026-12-06T04:00:00Z",
+    "http_status": 200,
+    "http_status_derived": true,
+    "http_status_basis": "الصفحة العامة تُظهر آخر تقرير منشور 30/11/2026"
+   }
+  ]
+ }
+]
