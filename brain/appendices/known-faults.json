@@ -3,6 +3,30 @@
   "decision": "قرار صاحب القرار 2026-10-23 (البند ح-4): التشغيل المنقوص قاعدة آلية لا حكمًا. كل عطل معروف في هذه القائمة يُفصح عنه آليًا في متن التقرير ويمضي التسليم؛ وكل ما ليس فيها يمنع.",
   "allowed": [
     {
+      "id": "owner-declared-2026-12-06-feeds",
+      "reason_ar": "تعذر جلب مصدرين (UKMTO الحوادث الأخيرة تغذية معطوبة وISW حجب مصدر) في الشبكة السحابية",
+      "applies_to": [
+        "feeds"
+      ],
+      "reason_patterns": [
+        "derived items without real content",
+        "placeholder items only",
+        "تغذية معطوبة",
+        "حجب",
+        "403",
+        "Just a moment",
+        "blocked page"
+      ],
+      "max_items": 2,
+      "note": "إعلان عطل ليوم 2026-12-06: المصدر 1 (UKMTO الحوادث الأخيرة) تغذية معطوبة، والمصدر 48 (ISW) حجب. التعذر مُفصح عنه ولا يُتجاوز الحجب، ولا يوقف الخط ما دام داخل الحد. المصادر الأخرى ناجحة.",
+      "since": "2026-12-06",
+      "expires": "2026-12-06",
+      "only_on": "2026-12-06",
+      "fault_ref": "قرار المالك لنشر تقرير 2026-12-06",
+      "reason_ar_full": "تعذر جلب مصدرين (UKMTO حوادث أخيرة تغذية معطوبة وISW حجب) من الشبكة السحابية — إعلان ليوم 2026-12-06 · صالح لليوم وحده",
+      "reason_en_full": "Two feeds could not be fetched from the cloud network (UKMTO latest incidents malformed feed and ISW block) — declared for 2026-12-06 · valid for that day only"
+    },
+    {
       "id": "owner-declared-2026-12-05-feeds",
       "reason_ar": "تعذر جلب مصدرين (محتوى غير مقروء وحجب Cloudflare) في الشبكة السحابية",
       "applies_to": [
