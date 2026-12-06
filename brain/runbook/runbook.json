@@ -744,7 +744,8 @@
         ],
         "gates": [],
         "tests": [
-          "tests/test_mark_components_bootstrap.py"
+          "tests/test_mark_components_bootstrap.py",
+          "tests/test_browser_fetch_profile.py"
         ]
       },
       "on_fail": "stop",
