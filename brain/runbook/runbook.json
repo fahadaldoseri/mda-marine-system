@@ -352,7 +352,11 @@
     "runbook-result.md",
     "backup-repo/*",
     "special-reports/*",
-    "state/telegram-resend-*.json"
+    "state/telegram-resend-*.json",
+    "evidence/hermetic/*-20*T*Z-*.json",
+    "evidence/hermetic/raw/*-20*T*Z-*/*",
+    "evidence/hermetic/fingerprints/*-20*T*Z-*/*",
+    "evidence/hermetic/traces/*-20*T*Z-*.strace"
   ],
   "exempt_reasons": {
     "reports/*": "مخرجات: نصوص التقارير المولَّدة (يكتبها محرّك/الوكيل في خطوة W010)",
@@ -518,7 +522,11 @@
     "design/*": "مرجع تصميم محفوظ (design-v1) للقراءة فقط، لا تنفيذ فيه",
     "backup-repo/*": "شجرة مرآة الملفات التي تعيش في المستودع وحده (فهرس المستودع ومستندات الجلسة)؛ لا نظير لها على الخادم، ومقارنة التماثل تعتمدها من هذا المسار (ك-232).",
     "special-reports/*": "تقارير خاصة تُنجز بطلب المالك خارج خط الأنابيب اليومي (كالتقرير الخاص عن وقائع الخليج العربي) — لا تدخل تسلسل الكتيب ولا تُنشر تلقائيًا",
-    "state/telegram-resend-*.json": "سجل تفويض مكتوب ومؤرّخ لإعادة إرسال تلغرام؛ ينشأ عند أمر المالك لليوم نفسه (سجل لا شيفرة)"
+    "state/telegram-resend-*.json": "سجل تفويض مكتوب ومؤرّخ لإعادة إرسال تلغرام؛ ينشأ عند أمر المالك لليوم نفسه (سجل لا شيفرة)",
+    "evidence/hermetic/*-20*T*Z-*.json": "أدلة تشغيل محكم فريدة لكل أمر (hermetic_run.sh منذ 2026-12-06)، غير ملتزمة (.gitignore)، تُرفع في أثر logs-D؛ نسخة آخر تشغيل بالاسم الثابت تبقى مربوطة بـG000C",
+    "evidence/hermetic/raw/*-20*T*Z-*/*": "أدلة تشغيل محكم فريدة لكل أمر (hermetic_run.sh منذ 2026-12-06)، غير ملتزمة (.gitignore)، تُرفع في أثر logs-D؛ نسخة آخر تشغيل بالاسم الثابت تبقى مربوطة بـG000C",
+    "evidence/hermetic/fingerprints/*-20*T*Z-*/*": "أدلة تشغيل محكم فريدة لكل أمر (hermetic_run.sh منذ 2026-12-06)، غير ملتزمة (.gitignore)، تُرفع في أثر logs-D؛ نسخة آخر تشغيل بالاسم الثابت تبقى مربوطة بـG000C",
+    "evidence/hermetic/traces/*-20*T*Z-*.strace": "أدلة تشغيل محكم فريدة لكل أمر (hermetic_run.sh منذ 2026-12-06)، غير ملتزمة (.gitignore)، تُرفع في أثر logs-D؛ نسخة آخر تشغيل بالاسم الثابت تبقى مربوطة بـG000C"
   },
   "steps": [
     {
