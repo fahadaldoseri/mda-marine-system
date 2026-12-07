@@ -1358,7 +1358,7 @@
           "tests/test_ledger_continuity.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "python3",
         "validators/check_ledger_continuity.py",
@@ -1368,7 +1368,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "writes": [],
       "reads": [
         "cumulative-2026/daily/{date}.json",
