@@ -1,0 +1,3 @@
+{"ts": "2026-12-07T03:28:33Z", "rule": "AH-T1", "class": "technical", "action": "remove_empty_dated_page", "step": "S080", "rc": 1, "then": "retry", "note": "حُذفت صفحة فارغة: dist/reports/2026-12-06.html"}
+{"ts": "2026-12-07T03:34:08Z", "rule": "AH-C1", "class": "content", "action": "isolate", "step": "B010", "rc": 1, "then": "retry", "surface": "en", "note": "عزل en"}
+{"ts": "2026-12-07T03:36:11Z", "rule": "AH-C2", "class": "content", "action": "hold", "step": "G054", "rc": 2, "then": "stop", "note": "احتجاز: رقم منشور بلا مصدر مربوط"}

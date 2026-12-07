@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-06",
+  "window": "خلال 24 ساعة السابقة",
+  "scale_version": 1,
+  "registry_version": 1,
+  "scale_levels": [
+    {
+      "ar": "حرج",
+      "rank": 5,
+      "token": "critical",
+      "color": "#FFA3A3",
+      "marker": "■ ■ ■ ■ ■"
+    },
+    {
+      "ar": "مرتفع جدًا",
+      "rank": 4,
+      "token": "severe",
+      "color": "#FFA96B",
+      "marker": "▲ ▲ ▲ ▲"
+    },
+    {
+      "ar": "مرتفع",
+      "rank": 3,
+      "token": "high",
+      "color": "#FFC24D",
+      "marker": "▲ ▲ ▲"
+    },
+    {
+      "ar": "متوسط",
+      "rank": 2,
+      "token": "med",
+      "color": "#d29119",
+      "marker": "▲ ▲"
+    },
+    {
+      "ar": "منخفض",
+      "rank": 1,
+      "token": "low",
+      "color": "#28b45a",
+      "marker": "▲"
+    }
+  ],
+  "overall": {
+    "level": "متوسط",
+    "rank": 2,
+    "top_zone": "مضيق هرمز وخليج عُمان والخليج العربي",
+    "top_zone_id": "Z1",
+    "basis": "أعلى نطاق: مضيق هرمز وخليج عُمان والخليج العربي — وقائع مؤهّلة: بلاغ غير مؤكد — نقل وكالة مهر الإيرانية رواية عن انفجار خمس ناقلات نفط شرق مضيق هرمز · 05/12/2026 · بلاغ غير مؤكد — نقل TradeWinds خبر وفاة بحّار على ناقلة تابعة لشركة Navios وسط هجمات على سفن قرب الفجيرة · 05/12/2026"
+  },
+  "zones": [
+    {
+      "id": "Z1",
+      "name": "مضيق هرمز وخليج عُمان والخليج العربي",
+      "level": "متوسط",
+      "rank": 2,
+      "confirmed": 0,
+      "probable": 0,
+      "excluded": 1,
+      "events": 3,
+      "qualifying_codes": [
+        "MN-2026-12-06-01",
+        "MN-2026-12-06-03"
+      ],
+      "categories": [
+        "انفجار قرب سفينة"
+      ],
+      "basis": "وقائع مؤهّلة: بلاغ غير مؤكد — نقل وكالة مهر الإيرانية رواية عن انفجار خمس ناقلات نفط شرق مضيق هرمز · 05/12/2026 · بلاغ غير مؤكد — نقل TradeWinds خبر وفاة بحّار على ناقلة تابعة لشركة Navios وسط هجمات على سفن قرب الفجيرة · 05/12/2026",
+      "flags": {
+        "attack_with_damage": false,
+        "full_disruption": false,
+        "casualties": false,
+        "sinking": false
+      },
+      "carry_over": false,
+      "last_change": "2026-12-06"
+    },
+    {
+      "id": "Z2",
+      "name": "باب المندب والبحر الأحمر",
+      "level": "منخفض",
+      "rank": 1,
+      "confirmed": 0,
+      "probable": 0,
+      "excluded": 0,
+      "events": 0,
+      "qualifying_codes": [],
+      "categories": [],
+      "basis": "لا واقعة مؤهّلة داخل الفترة.",
+      "flags": {
+        "attack_with_damage": false,
+        "full_disruption": false,
+        "casualties": false,
+        "sinking": false
+      },
+      "carry_over": false,
+      "last_change": "2026-12-06"
+    },
+    {
+      "id": "Z3",
+      "name": "بحر العرب",
+      "level": "منخفض",
+      "rank": 1,
+      "confirmed": 0,
+      "probable": 0,
+      "excluded": 0,
+      "events": 0,
+      "qualifying_codes": [],
+      "categories": [],
+      "basis": "لا واقعة مؤهّلة داخل الفترة.",
+      "flags": {
+        "attack_with_damage": false,
+        "full_disruption": false,
+        "casualties": false,
+        "sinking": false
+      },
+      "carry_over": false,
+      "last_change": "2026-12-06"
+    },
+    {
+      "id": "Z4",
+      "name": "القرن الأفريقي",
+      "level": "متوسط",
+      "rank": 2,
+      "confirmed": 0,
+      "probable": 0,
+      "excluded": 0,
+      "events": 0,
+      "qualifying_codes": [],
+      "categories": [],
+      "basis": "استمراري — آخر واقعة مؤهّلة في هذا القطاع بتاريخ 2026-11-29.",
+      "flags": {
+        "attack_with_damage": false,
+        "full_disruption": false,
+        "casualties": false,
+        "sinking": false
+      },
+      "carry_over": true,
+      "last_change": "2026-11-29",
+      "carry_from": "2026-11-29"
+    },
+    {
+      "id": "Z5",
+      "name": "المحيط الهندي",
+      "level": "منخفض",
+      "rank": 1,
+      "confirmed": 0,
+      "probable": 0,
+      "excluded": 0,
+      "events": 0,
+      "qualifying_codes": [],
+      "categories": [],
+      "basis": "لا واقعة مؤهّلة داخل الفترة.",
+      "flags": {
+        "attack_with_damage": false,
+        "full_disruption": false,
+        "casualties": false,
+        "sinking": false
+      },
+      "carry_over": false,
+      "last_change": "2026-12-06"
+    }
+  ],
+  "counter": {
+    "total": 3,
+    "qualifying": 2,
+    "confirmed": 0,
+    "probable": 0,
+    "unconfirmed_qualifying": 2,
+    "unconfirmed_total": 3,
+    "excluded": 1,
+    "nonspatial": 0
+  },
+  "generated_from": "cumulative-2026/daily/2026-12-06.json",
+  "events": [
+    {
+      "code": "MN-2026-12-06-01",
+      "title": "بلاغ غير مؤكد — نقل وكالة مهر الإيرانية رواية عن انفجار خمس ناقلات نفط شرق مضيق هرمز · 05/12/2026",
+      "area": "مضيق هرمز",
+      "class": "نقل إعلامي",
+      "zone": "Z1",
+      "nonspatial": false,
+      "zone_reason": "كلمة الموقع «مضيق هرمز»",
+      "qualifying": true,
+      "confirmation": "unconfirmed",
+      "qualify_reason": "نوع مؤهّل: «انفجار» وهدف بحري/ملاحي: «ناقلات»",
+      "incident_group": "MN-2026-12-06-01",
+      "source_excerpt": "5 non-compliant tankers detonate east of Hormuz Strait",
+      "category": "انفجار قرب سفينة"
+    },
+    {
+      "code": "MN-2026-12-06-02",
+      "title": "بلاغ غير مؤكد — نقل وكالة مهر الإيرانية رواية عن سيطرة الحرس الثوري على زورق أمريكي مسيّر في مضيق هرمز · 05/12/2026",
+      "area": "مضيق هرمز",
+      "class": "نقل إعلامي",
+      "zone": "Z1",
+      "nonspatial": false,
+      "zone_reason": "كلمة الموقع «مضيق هرمز»",
+      "qualifying": false,
+      "confirmation": "unconfirmed",
+      "qualify_reason": "لا نوع مؤهّل في العنوان",
+      "incident_group": "MN-2026-12-06-02",
+      "source_excerpt": "الحرس الثوري يسيطر على زورق امريكي مسير من طراز\"كورسير\" في مضيق هرمز",
+      "category": ""
+    },
+    {
+      "code": "MN-2026-12-06-03",
+      "title": "بلاغ غير مؤكد — نقل TradeWinds خبر وفاة بحّار على ناقلة تابعة لشركة Navios وسط هجمات على سفن قرب الفجيرة · 05/12/2026",
+      "area": "خليج عُمان",
+      "class": "نقل إعلامي",
+      "zone": "Z1",
+      "nonspatial": false,
+      "zone_reason": "كلمة الموقع «خليج عُمان»",
+      "qualifying": true,
+      "confirmation": "unconfirmed",
+      "qualify_reason": "نوع مؤهّل: «هجوم» وهدف بحري/ملاحي: «سفن»",
+      "incident_group": "MN-2026-12-06-03",
+      "source_excerpt": "Seafarer dies on Navios tanker in barrage of ship attacks off Fujairah",
+      "category": ""
+    }
+  ]
+}

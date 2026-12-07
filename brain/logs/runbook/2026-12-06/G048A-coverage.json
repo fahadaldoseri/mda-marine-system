@@ -1,0 +1,2307 @@
+{
+  "date": "2026-12-06",
+  "period_start": "2026-11-07",
+  "period_end": "2026-12-06",
+  "days": 30,
+  "manifest_path": "/home/ubuntu/mda-marine-system/brain/appendices/sources-manifest.json",
+  "registry_path": "/home/ubuntu/mda-marine-system/brain/appendices/source-reliability-40.json",
+  "approved_source_count": 62,
+  "manifest_declared_source_count": 62,
+  "approved_source_floor": 62,
+  "route_declared_unique_count": 49,
+  "route_declared_row_count": 66,
+  "manual_reference_count": 13,
+  "manual_reference": [
+    3,
+    4,
+    13,
+    20,
+    27,
+    28,
+    29,
+    33,
+    34,
+    39,
+    52,
+    58,
+    62
+  ],
+  "manual_reference_reasons": {
+    "3": "مرجع يدوي منذ 2026-11-30 بقرار المالك: نجاح كاذب بالتكرار؛ صفحة التنبيهات الإرشادية (عبر وسيط القراءة) أعادت من 18 إلى 30 نوفمبر العنصرين نفسيهما اللذين يعيدهما المصدر 2 (التحذيرات)، فلا مادة مستقلة. تُراجع الصفحة الرسمية يدويًا عند صدور تنبيه إرشادي، ومادة UKMTO الآلية تبقى من المصدرين 2 و15.",
+    "4": "مرجع يدوي منذ 2026-11-30 بقرار المالك: نجاح كاذب بالتكرار؛ صفحة التقارير الأسبوعية (عبر وسيط القراءة) أعادت من 18 إلى 30 نوفمبر العنصرين نفسيهما اللذين يعيدهما المصدر 2، لا تقريرًا أسبوعيًا. يُراجع التقرير الأسبوعي الرسمي يدويًا.",
+    "13": "مرجع يدوي منذ 2026-11-30 بقرار المالك: أداة تحقق لا تغذية؛ المسار سجل سفينة ثابت واحد (CAMEROON PROSPERITY، IMO 9315159) عمره 105 أيام وكان يُحسب نجاحًا كل يوم. يُستعمل يدويًا للتحقق من رقم IMO واسم السفينة عند الحاجة.",
+    "20": "مُوقَف 2026-11-30 بقرار المالك: نجاح كاذب ثم تعطّل؛ تغذيات feedburner تعيد أخبارًا من يناير 2024 (عمر 1051 يومًا)، وalayam.com خلف Cloudflare (HTTP 403) ولا يُتجاوز الحجب، وصفحة RSS ترد HTTP 500. لا مسار رسمي بديل مثبت.",
+    "27": "مرجع يدوي منذ 2026-11-30 بقرار المالك: نجح على المشغّل 6 من 9 أيام بعناصر قوائم فقط («الصفحة الرئيسية») عبر وسيط القراءة، والموقع يرد HTTP 500 من الصندوق في 30 نوفمبر. لا تغذية رسمية مثبتة؛ يُراجع بيان كونا يدويًا عند الحاجة.",
+    "28": "مرجع يدوي منذ 2026-11-30 بقرار المالك: نجاح كاذب؛ rss.ona لا يُصل إليه، والصفّان البديلان (rssinfo والرئيسية) يعيدان عناوين أقسام بلا تاريخ («وكالة الأنباء العمانية»). لا تغذية رسمية مثبتة؛ يُراجع يدويًا.",
+    "29": "مرجع يدوي منذ 2026-11-30 بقرار المالك: نجاح كاذب؛ صفحة الأخبار تعيد ثلاثة عناصر تنقل («Royal Navy News» و«60 Second Update»)، وصف وسيط القراءة يعيد تنقلًا («Skip to content»). لا تغذية رسمية مثبتة؛ يُراجع يدويًا.",
+    "33": "مرجع يدوي منذ 2026-11-30 بقرار المالك: نجاح كاذب؛ rss.xml عبر وسيط القراءة يعيد روابط node بلا عناوين ولا تواريخ، وصفحة msci-advisories ترد 403 Access Denied ولا يُتجاوز الحجب. تُراجع تنبيهات MSCI يدويًا.",
+    "34": "مرجع يدوي منذ 2026-11-30 بقرار المالك: نجاح كاذب؛ صفحة التنبيهات تعيد «Recent Incidents (0)» وعناصر تنقل، وصف وسيط القراءة يعيد «MSCIO Products». يُراجع يدويًا.",
+    "39": "IHO: المسارات الرسمية التي قيسَت أعادت HTTP 200 دون عناوين/مادة دلالية (sitemap روابط وfeed صفحة stub)، لذلك تبقى مرجعية يدوية.",
+    "52": "Synmax: التغذية الرسمية قيسَت HTTP 200 بصفر عنصر، والواجهة أعادت مصفوفة فارغة، لذلك تبقى مرجعية يدوية.",
+    "58": "مُوقَف 2026-11-30 بقرار المالك: نجاح كاذب؛ 47 رابطًا كلها إلى الصفحة الرئيسية بلا تاريخ ومتطابقة بين 29 و30 نوفمبر. الجهة نفسها مغطاة بقناتها الرسمية على تليغرام t.me/army21ye (المصدر 59).",
+    "62": "مُوقَف 2026-11-30 بقرار المالك: الحساب غير موجود على X (X API v2: Not Found، وx.com يرد 404)، ونجاحه من 8 إلى 28 نوفمبر كان كاذبًا بعناصر «This account doesn't exist». بديلا الجهة: yafm.net (58) وt.me/army21ye (59)."
+  },
+  "checked_unique_count": 49,
+  "checked_union_manual_count": 62,
+  "checked_missing_sources": [],
+  "checked_unknown_sources": [],
+  "status_manual_reference": [
+    3,
+    4,
+    13,
+    20,
+    27,
+    28,
+    29,
+    33,
+    34,
+    39,
+    52,
+    58,
+    62
+  ],
+  "status_file": "/home/ubuntu/mda-marine-system/brain/feeds/feeds-2026-12-06.status.json",
+  "status_value": "degraded",
+  "status_declared_checked": 49,
+  "status_declared_ok": 47,
+  "status_declared_failed": 2,
+  "daily_files_count": 27,
+  "daily_files": [
+    "2026-11-07.json",
+    "2026-11-08.json",
+    "2026-11-09.json",
+    "2026-11-10.json",
+    "2026-11-11.json",
+    "2026-11-12.json",
+    "2026-11-13.json",
+    "2026-11-14.json",
+    "2026-11-15.json",
+    "2026-11-16.json",
+    "2026-11-17.json",
+    "2026-11-18.json",
+    "2026-11-19.json",
+    "2026-11-20.json",
+    "2026-11-21.json",
+    "2026-11-22.json",
+    "2026-11-26.json",
+    "2026-11-27.json",
+    "2026-11-28.json",
+    "2026-11-29.json",
+    "2026-11-30.json",
+    "2026-12-01.json",
+    "2026-12-02.json",
+    "2026-12-03.json",
+    "2026-12-04.json",
+    "2026-12-05.json",
+    "2026-12-06.json"
+  ],
+  "daily_invalid_names": [],
+  "daily_event_count": 77,
+  "sources_reaching_ledger_count": 25,
+  "sources_without_ledger_events_count": 37,
+  "sources": [
+    {
+      "num": 1,
+      "name": "UKMTO — الحوادث الأخيرة",
+      "url": "https://www.ukmto.org/recent-incidents",
+      "route_kind": "مسار آلي",
+      "route_state": "معطّل",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 0,
+      "status_failed_route_count": 1,
+      "feed_items_count": 0,
+      "event_count": 22,
+      "direct_source_count": 21,
+      "source_excerpt_count": 2,
+      "last_access": "2026-11-29",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://www.ukmto.org/recent-incidents"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 2,
+      "name": "UKMTO — التحذيرات 2026",
+      "url": "https://www.ukmto.org/ukmto-products/warnings/2026",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 9,
+      "event_count": 22,
+      "direct_source_count": 21,
+      "source_excerpt_count": 17,
+      "last_access": "2026-12-05",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 3,
+      "name": "UKMTO — التنبيهات الإرشادية 2026",
+      "url": "https://www.ukmto.org/ukmto-products/advisories/2026",
+      "route_kind": "مرجعية يدوية",
+      "route_state": "مرجعية يدوية",
+      "route_count": 0,
+      "status_route_count": 0,
+      "status_ok_route_count": 0,
+      "status_failed_route_count": 0,
+      "feed_items_count": 0,
+      "event_count": 2,
+      "direct_source_count": 0,
+      "source_excerpt_count": 2,
+      "last_access": "2026-11-11",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "مرجع يدوي منذ 2026-11-30 بقرار المالك: نجاح كاذب بالتكرار؛ صفحة التنبيهات الإرشادية (عبر وسيط القراءة) أعادت من 18 إلى 30 نوفمبر العنصرين نفسيهما اللذين يعيدهما المصدر 2 (التحذيرات)، فلا مادة مستقلة. تُراجع الصفحة الرسمية يدويًا عند صدور تنبيه إرشادي، ومادة UKMTO الآلية تبقى من المصدرين 2 و15.",
+      "manual": true,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://www.ukmto.org/ukmto-products/advisories/2026"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 4,
+      "name": "UKMTO — التقارير الأسبوعية 2026",
+      "url": "https://www.ukmto.org/ukmto-products/weekly-reports/2026",
+      "route_kind": "مرجعية يدوية",
+      "route_state": "مرجعية يدوية",
+      "route_count": 0,
+      "status_route_count": 0,
+      "status_ok_route_count": 0,
+      "status_failed_route_count": 0,
+      "feed_items_count": 0,
+      "event_count": 3,
+      "direct_source_count": 1,
+      "source_excerpt_count": 2,
+      "last_access": "2026-11-12",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "مرجع يدوي منذ 2026-11-30 بقرار المالك: نجاح كاذب بالتكرار؛ صفحة التقارير الأسبوعية (عبر وسيط القراءة) أعادت من 18 إلى 30 نوفمبر العنصرين نفسيهما اللذين يعيدهما المصدر 2، لا تقريرًا أسبوعيًا. يُراجع التقرير الأسبوعي الرسمي يدويًا.",
+      "manual": true,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://www.ukmto.org/ukmto-products/weekly-reports/2026"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 5,
+      "name": "IMO — سجل الحوادث المؤكدة",
+      "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 8,
+      "event_count": 7,
+      "direct_source_count": 7,
+      "source_excerpt_count": 3,
+      "last_access": "2026-11-18",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 6,
+      "name": "straits.live",
+      "url": "https://straits.live/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 2,
+      "status_route_count": 2,
+      "status_ok_route_count": 2,
+      "status_failed_route_count": 0,
+      "feed_items_count": 116,
+      "event_count": 10,
+      "direct_source_count": 9,
+      "source_excerpt_count": 9,
+      "last_access": "2026-12-05",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 7,
+      "name": "gCaptain",
+      "url": "https://gcaptain.com",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 12,
+      "event_count": 5,
+      "direct_source_count": 5,
+      "source_excerpt_count": 3,
+      "last_access": "2026-11-21",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 8,
+      "name": "TradeWinds",
+      "url": "https://www.tradewindsnews.com",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 178,
+      "event_count": 6,
+      "direct_source_count": 5,
+      "source_excerpt_count": 5,
+      "last_access": "2026-12-06",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 9,
+      "name": "Seatrade Maritime",
+      "url": "https://www.seatrade-maritime.com",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 50,
+      "event_count": 4,
+      "direct_source_count": 3,
+      "source_excerpt_count": 2,
+      "last_access": "2026-11-26",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 10,
+      "name": "الجزيرة نت",
+      "url": "https://www.ajnet.me/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 25,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 25 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 11,
+      "name": "الجزيرة الإنجليزية",
+      "url": "https://www.aljazeera.com/where/iran/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 25,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 25 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 12,
+      "name": "OFAC — الإجراءات الأخيرة",
+      "url": "https://ofac.treasury.gov/recent-actions",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 9,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 9 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 13,
+      "name": "ShipNext — التحقق من السفن",
+      "url": "https://shipnext.com/vessel/9315159-cameroon-prosperity",
+      "route_kind": "مرجعية يدوية",
+      "route_state": "مرجعية يدوية",
+      "route_count": 0,
+      "status_route_count": 0,
+      "status_ok_route_count": 0,
+      "status_failed_route_count": 0,
+      "feed_items_count": 0,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "أ",
+      "zero_reason": "لا مسار استخراج آلي؛ المصدر معلن مرجعية يدوية",
+      "manual_reason": "مرجع يدوي منذ 2026-11-30 بقرار المالك: أداة تحقق لا تغذية؛ المسار سجل سفينة ثابت واحد (CAMEROON PROSPERITY، IMO 9315159) عمره 105 أيام وكان يُحسب نجاحًا كل يوم. يُستعمل يدويًا للتحقق من رقم IMO واسم السفينة عند الحاجة.",
+      "manual": true,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://shipnext.com/vessel/9315159-cameroon-prosperity"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 14,
+      "name": "قناة العربية",
+      "url": "https://www.alarabiya.net/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 4,
+      "status_route_count": 4,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 3,
+      "feed_items_count": 5,
+      "event_count": 4,
+      "direct_source_count": 4,
+      "source_excerpt_count": 0,
+      "last_access": "2026-11-08",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 15,
+      "name": "حساب @UK_MTO على X",
+      "url": "https://x.com/UK_MTO",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 5,
+      "event_count": 2,
+      "direct_source_count": 2,
+      "source_excerpt_count": 1,
+      "last_access": "2026-11-20",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://x.com/UK_MTO"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 16,
+      "name": "حساب @bna_ar على X",
+      "url": "https://x.com/bna_ar",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 8,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 8 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 17,
+      "name": "حساب @bna_en على X",
+      "url": "https://x.com/bna_en",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 2,
+      "status_route_count": 2,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 1,
+      "feed_items_count": 5,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 5 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 18,
+      "name": "حساب @bahdiplomatic على X",
+      "url": "https://x.com/bahdiplomatic",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 5,
+      "event_count": 2,
+      "direct_source_count": 2,
+      "source_excerpt_count": 2,
+      "last_access": "2026-11-20",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://x.com/bahdiplomatic"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 19,
+      "name": "حساب @US5thFleet على X",
+      "url": "https://x.com/us5thfleet",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 41,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 41 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://x.com/us5thfleet"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 20,
+      "name": "جريدة الأيام",
+      "url": "https://www.alayam.com/",
+      "route_kind": "مرجعية يدوية",
+      "route_state": "مرجعية يدوية",
+      "route_count": 0,
+      "status_route_count": 0,
+      "status_ok_route_count": 0,
+      "status_failed_route_count": 0,
+      "feed_items_count": 0,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "أ",
+      "zero_reason": "لا مسار استخراج آلي؛ المصدر معلن مرجعية يدوية",
+      "manual_reason": "مُوقَف 2026-11-30 بقرار المالك: نجاح كاذب ثم تعطّل؛ تغذيات feedburner تعيد أخبارًا من يناير 2024 (عمر 1051 يومًا)، وalayam.com خلف Cloudflare (HTTP 403) ولا يُتجاوز الحجب، وصفحة RSS ترد HTTP 500. لا مسار رسمي بديل مثبت.",
+      "manual": true,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://www.alayam.com/pages/rss"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 21,
+      "name": "جريدة أخبار الخليج",
+      "url": "https://akhbar-alkhaleej.com/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 47,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 47 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://akhbar-alkhaleej.com/"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 22,
+      "name": "جريدة البلاد",
+      "url": "https://www.albiladpress.com/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 100,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 100 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 23,
+      "name": "Gulf Daily News",
+      "url": "https://www.gdnonline.com",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 49,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 49 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://www.gdnonline.com"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 24,
+      "name": "وكالة الأنباء القطرية (قنا)",
+      "url": "https://qna.org.qa/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 3,
+      "status_route_count": 3,
+      "status_ok_route_count": 3,
+      "status_failed_route_count": 0,
+      "feed_items_count": 104,
+      "event_count": 4,
+      "direct_source_count": 4,
+      "source_excerpt_count": 0,
+      "last_access": "2026-11-08",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://qna.org.qa/en/RSS-Feeds"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 25,
+      "name": "وكالة أنباء الإمارات (وام)",
+      "url": "https://www.wam.ae/ar",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 2,
+      "status_route_count": 2,
+      "status_ok_route_count": 2,
+      "status_failed_route_count": 0,
+      "feed_items_count": 36,
+      "event_count": 1,
+      "direct_source_count": 1,
+      "source_excerpt_count": 1,
+      "last_access": "2026-11-26",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 26,
+      "name": "وكالة الأنباء السعودية (واس)",
+      "url": "https://www.spa.gov.sa",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 2,
+      "status_route_count": 2,
+      "status_ok_route_count": 2,
+      "status_failed_route_count": 0,
+      "feed_items_count": 26,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 26 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 27,
+      "name": "وكالة الأنباء الكويتية (كونا)",
+      "url": "https://www.kuna.net.kw",
+      "route_kind": "مرجعية يدوية",
+      "route_state": "مرجعية يدوية",
+      "route_count": 0,
+      "status_route_count": 0,
+      "status_ok_route_count": 0,
+      "status_failed_route_count": 0,
+      "feed_items_count": 0,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "أ",
+      "zero_reason": "لا مسار استخراج آلي؛ المصدر معلن مرجعية يدوية",
+      "manual_reason": "مرجع يدوي منذ 2026-11-30 بقرار المالك: نجح على المشغّل 6 من 9 أيام بعناصر قوائم فقط («الصفحة الرئيسية») عبر وسيط القراءة، والموقع يرد HTTP 500 من الصندوق في 30 نوفمبر. لا تغذية رسمية مثبتة؛ يُراجع بيان كونا يدويًا عند الحاجة.",
+      "manual": true,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://www.kuna.net.kw"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 28,
+      "name": "وكالة الأنباء العُمانية",
+      "url": "https://omannews.gov.om",
+      "route_kind": "مرجعية يدوية",
+      "route_state": "مرجعية يدوية",
+      "route_count": 0,
+      "status_route_count": 0,
+      "status_ok_route_count": 0,
+      "status_failed_route_count": 0,
+      "feed_items_count": 0,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "أ",
+      "zero_reason": "لا مسار استخراج آلي؛ المصدر معلن مرجعية يدوية",
+      "manual_reason": "مرجع يدوي منذ 2026-11-30 بقرار المالك: نجاح كاذب؛ rss.ona لا يُصل إليه، والصفّان البديلان (rssinfo والرئيسية) يعيدان عناوين أقسام بلا تاريخ («وكالة الأنباء العمانية»). لا تغذية رسمية مثبتة؛ يُراجع يدويًا.",
+      "manual": true,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://omannews.gov.om/"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 29,
+      "name": "البحرية الملكية البريطانية",
+      "url": "https://www.royalnavy.mod.uk/news",
+      "route_kind": "مرجعية يدوية",
+      "route_state": "مرجعية يدوية",
+      "route_count": 0,
+      "status_route_count": 0,
+      "status_ok_route_count": 0,
+      "status_failed_route_count": 0,
+      "feed_items_count": 0,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "أ",
+      "zero_reason": "لا مسار استخراج آلي؛ المصدر معلن مرجعية يدوية",
+      "manual_reason": "مرجع يدوي منذ 2026-11-30 بقرار المالك: نجاح كاذب؛ صفحة الأخبار تعيد ثلاثة عناصر تنقل («Royal Navy News» و«60 Second Update»)، وصف وسيط القراءة يعيد تنقلًا («Skip to content»). لا تغذية رسمية مثبتة؛ يُراجع يدويًا.",
+      "manual": true,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://www.royalnavy.mod.uk/news"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 30,
+      "name": "القيادة المركزية الأمريكية (سنتكوم)",
+      "url": "https://www.centcom.mil/MEDIA/PRESS-RELEASES/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 44,
+      "event_count": 4,
+      "direct_source_count": 4,
+      "source_excerpt_count": 4,
+      "last_access": "2026-12-05",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 31,
+      "name": "JMIC — المنظمة البحرية المشتركة",
+      "url": "https://combinedmaritimeforces.com/jmic/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 15,
+      "event_count": 1,
+      "direct_source_count": 1,
+      "source_excerpt_count": 0,
+      "last_access": "2026-11-12",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 32,
+      "name": "IMB/ICC — القرصنة",
+      "url": "https://iccwbo.org/global-insights/trade/maritime-piracy-and-armed-robbery",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 10,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 10 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 33,
+      "name": "MARAD/MSCI",
+      "url": "https://www.maritime.dot.gov/msci",
+      "route_kind": "مرجعية يدوية",
+      "route_state": "مرجعية يدوية",
+      "route_count": 0,
+      "status_route_count": 0,
+      "status_ok_route_count": 0,
+      "status_failed_route_count": 0,
+      "feed_items_count": 0,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "أ",
+      "zero_reason": "لا مسار استخراج آلي؛ المصدر معلن مرجعية يدوية",
+      "manual_reason": "مرجع يدوي منذ 2026-11-30 بقرار المالك: نجاح كاذب؛ rss.xml عبر وسيط القراءة يعيد روابط node بلا عناوين ولا تواريخ، وصفحة msci-advisories ترد 403 Access Denied ولا يُتجاوز الحجب. تُراجع تنبيهات MSCI يدويًا.",
+      "manual": true,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://www.maritime.dot.gov/msci"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 34,
+      "name": "MSCIO",
+      "url": "https://www.mscio.eu",
+      "route_kind": "مرجعية يدوية",
+      "route_state": "مرجعية يدوية",
+      "route_count": 0,
+      "status_route_count": 0,
+      "status_ok_route_count": 0,
+      "status_failed_route_count": 0,
+      "feed_items_count": 0,
+      "event_count": 2,
+      "direct_source_count": 2,
+      "source_excerpt_count": 2,
+      "last_access": "2026-11-12",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "مرجع يدوي منذ 2026-11-30 بقرار المالك: نجاح كاذب؛ صفحة التنبيهات تعيد «Recent Incidents (0)» وعناصر تنقل، وصف وسيط القراءة يعيد «MSCIO Products». يُراجع يدويًا.",
+      "manual": true,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://www.mscio.eu"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 35,
+      "name": "Splash 247",
+      "url": "https://splash247.com",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 2,
+      "status_route_count": 2,
+      "status_ok_route_count": 2,
+      "status_failed_route_count": 0,
+      "feed_items_count": 20,
+      "event_count": 1,
+      "direct_source_count": 1,
+      "source_excerpt_count": 0,
+      "last_access": "2026-11-07",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://splash247.com"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 36,
+      "name": "Lloyd's List",
+      "url": "https://www.lloydslist.com",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 2,
+      "status_route_count": 2,
+      "status_ok_route_count": 2,
+      "status_failed_route_count": 0,
+      "feed_items_count": 24,
+      "event_count": 1,
+      "direct_source_count": 1,
+      "source_excerpt_count": 0,
+      "last_access": "2026-11-09",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 37,
+      "name": "MarineLink",
+      "url": "https://www.marinelink.com",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 2,
+      "status_route_count": 2,
+      "status_ok_route_count": 2,
+      "status_failed_route_count": 0,
+      "feed_items_count": 20,
+      "event_count": 2,
+      "direct_source_count": 2,
+      "source_excerpt_count": 0,
+      "last_access": "2026-11-09",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 38,
+      "name": "Jerusalem Post",
+      "url": "https://www.jpost.com/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 2,
+      "status_route_count": 2,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 1,
+      "feed_items_count": 30,
+      "event_count": 2,
+      "direct_source_count": 2,
+      "source_excerpt_count": 1,
+      "last_access": "2026-11-17",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 39,
+      "name": "IHO — المنظمة الهيدروغرافية الدولية",
+      "url": "https://iho.int/",
+      "route_kind": "مرجعية يدوية",
+      "route_state": "مرجعية يدوية",
+      "route_count": 0,
+      "status_route_count": 0,
+      "status_ok_route_count": 0,
+      "status_failed_route_count": 0,
+      "feed_items_count": 0,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "أ",
+      "zero_reason": "لا مسار استخراج آلي؛ المصدر معلن مرجعية يدوية",
+      "manual_reason": "IHO: المسارات الرسمية التي قيسَت أعادت HTTP 200 دون عناوين/مادة دلالية (sitemap روابط وfeed صفحة stub)، لذلك تبقى مرجعية يدوية.",
+      "manual": true,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://iho.int/"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 40,
+      "name": "MarineTraffic",
+      "url": "https://www.marinetraffic.com/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 18,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 18 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://www.marinetraffic.com/"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 41,
+      "name": "USNI News",
+      "url": "https://news.usni.org/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 30,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 30 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://news.usni.org/feed"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 42,
+      "name": "Naval News",
+      "url": "https://www.navalnews.com/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 2,
+      "status_route_count": 2,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 1,
+      "feed_items_count": 10,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 10 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 43,
+      "name": "The Maritime Executive",
+      "url": "https://maritime-executive.com/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 31,
+      "event_count": 1,
+      "direct_source_count": 1,
+      "source_excerpt_count": 0,
+      "last_access": "2026-11-09",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 44,
+      "name": "Windward",
+      "url": "https://www.windward.ai/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 12,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 12 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://www.windward.ai/"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 45,
+      "name": "IRIB News",
+      "url": "https://www.iribnews.ir/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 100,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 100 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 46,
+      "name": "ISNA",
+      "url": "https://www.isna.ir/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 2,
+      "status_route_count": 2,
+      "status_ok_route_count": 2,
+      "status_failed_route_count": 0,
+      "feed_items_count": 60,
+      "event_count": 1,
+      "direct_source_count": 1,
+      "source_excerpt_count": 0,
+      "last_access": "2026-11-09",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 47,
+      "name": "Mehr — العربي",
+      "url": "https://ar.mehrnews.com/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 2,
+      "status_route_count": 2,
+      "status_ok_route_count": 2,
+      "status_failed_route_count": 0,
+      "feed_items_count": 60,
+      "event_count": 5,
+      "direct_source_count": 5,
+      "source_excerpt_count": 5,
+      "last_access": "2026-12-06",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 48,
+      "name": "Institute for the Study of War",
+      "url": "https://www.understandingwar.org/",
+      "route_kind": "مسار آلي",
+      "route_state": "معطّل",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 0,
+      "status_failed_route_count": 1,
+      "feed_items_count": 0,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ج",
+      "zero_reason": "كل المسارات متعذّرة/محجوبة: all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403)",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://www.understandingwar.org/"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 49,
+      "name": "Sanaa Center",
+      "url": "https://sanaacenter.org/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 20,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 20 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 50,
+      "name": "Navy Times",
+      "url": "https://www.navytimes.com/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 10,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 10 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 51,
+      "name": "Baird Maritime",
+      "url": "https://www.bairdmaritime.com/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 55,
+      "event_count": 1,
+      "direct_source_count": 1,
+      "source_excerpt_count": 1,
+      "last_access": "2026-11-26",
+      "zero_category": "",
+      "zero_reason": "",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 52,
+      "name": "Synmax",
+      "url": "https://synmax.com/",
+      "route_kind": "مرجعية يدوية",
+      "route_state": "مرجعية يدوية",
+      "route_count": 0,
+      "status_route_count": 0,
+      "status_ok_route_count": 0,
+      "status_failed_route_count": 0,
+      "feed_items_count": 0,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "أ",
+      "zero_reason": "لا مسار استخراج آلي؛ المصدر معلن مرجعية يدوية",
+      "manual_reason": "Synmax: التغذية الرسمية قيسَت HTTP 200 بصفر عنصر، والواجهة أعادت مصفوفة فارغة، لذلك تبقى مرجعية يدوية.",
+      "manual": true,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://synmax.com/"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 53,
+      "name": "New York Times — الشرق الأوسط",
+      "url": "https://www.nytimes.com/international/section/world/middleeast",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 24,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 24 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 54,
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 2,
+      "status_route_count": 2,
+      "status_ok_route_count": 2,
+      "status_failed_route_count": 0,
+      "feed_items_count": 30,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 30 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 55,
+      "name": "Axios",
+      "url": "https://www.axios.com/",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 100,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 100 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": null,
+      "browser_only": false
+    },
+    {
+      "num": 56,
+      "name": "المجلس الأعلى للمقاومة الشعبية — اليمن",
+      "url": "https://x.com/YemenResistanc1",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 5,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 5 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://x.com/YemenResistanc1"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 57,
+      "name": "الناطق الرسمي للقوات المسلحة اليمنية",
+      "url": "https://x.com/spokespersonyem",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 5,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 5 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://x.com/spokespersonyem"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 58,
+      "name": "المركز الإعلامي للقوات المسلحة اليمنية",
+      "url": "https://yafm.net/",
+      "route_kind": "مرجعية يدوية",
+      "route_state": "مرجعية يدوية",
+      "route_count": 0,
+      "status_route_count": 0,
+      "status_ok_route_count": 0,
+      "status_failed_route_count": 0,
+      "feed_items_count": 0,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "أ",
+      "zero_reason": "لا مسار استخراج آلي؛ المصدر معلن مرجعية يدوية",
+      "manual_reason": "مُوقَف 2026-11-30 بقرار المالك: نجاح كاذب؛ 47 رابطًا كلها إلى الصفحة الرئيسية بلا تاريخ ومتطابقة بين 29 و30 نوفمبر. الجهة نفسها مغطاة بقناتها الرسمية على تليغرام t.me/army21ye (المصدر 59).",
+      "manual": true,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://yafm.net/"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 59,
+      "name": "المتحدث العسكري للطرف المقابل (تليغرام)",
+      "url": "https://t.me/army21ye",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 17,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 17 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://t.me/army21ye"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 60,
+      "name": "المتحدث الرسمي باسم قوات التحالف (X)",
+      "url": "https://x.com/CJFCSpox",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 5,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 5 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://x.com/CJFCSpox"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 61,
+      "name": "معمر الإرياني — وزير الإعلام اليمني (X)",
+      "url": "https://x.com/ERYANIM",
+      "route_kind": "مسار آلي",
+      "route_state": "مسار آلي",
+      "route_count": 1,
+      "status_route_count": 1,
+      "status_ok_route_count": 1,
+      "status_failed_route_count": 0,
+      "feed_items_count": 5,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "ب",
+      "zero_reason": "المسار أنتج 5 عنصرًا في التغذية لكن لم تُسجّل واقعة دفترية خلال الفترة",
+      "manual_reason": "",
+      "manual": false,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://x.com/ERYANIM"
+      },
+      "browser_only": false
+    },
+    {
+      "num": 62,
+      "name": "المركز الإعلامي للقوات المسلحة اليمنية — إنجليزي (X)",
+      "url": "https://x.com/Yemenarmyeng",
+      "route_kind": "مرجعية يدوية",
+      "route_state": "مرجعية يدوية",
+      "route_count": 0,
+      "status_route_count": 0,
+      "status_ok_route_count": 0,
+      "status_failed_route_count": 0,
+      "feed_items_count": 0,
+      "event_count": 0,
+      "direct_source_count": 0,
+      "source_excerpt_count": 0,
+      "last_access": "",
+      "zero_category": "أ",
+      "zero_reason": "لا مسار استخراج آلي؛ المصدر معلن مرجعية يدوية",
+      "manual_reason": "مُوقَف 2026-11-30 بقرار المالك: الحساب غير موجود على X (X API v2: Not Found، وx.com يرد 404)، ونجاحه من 8 إلى 28 نوفمبر كان كاذبًا بعناصر «This account doesn't exist». بديلا الجهة: yafm.net (58) وt.me/army21ye (59).",
+      "manual": true,
+      "browser_route": {
+        "path": "browser",
+        "url": "https://x.com/Yemenarmyeng"
+      },
+      "browser_only": false
+    }
+  ],
+  "unmatched_source_values": {
+    "حساب UKMTO الرسمي على X": 2
+  },
+  "event_matches": [
+    {
+      "date": "2026-11-07",
+      "code": "MN-2026-11-07-01",
+      "matched_source_numbers": [
+        2,
+        15
+      ],
+      "source": "UKMTO — التحذيرات 2026؛ حساب @UK_MTO على X",
+      "source_excerpt_from": "feeds/feeds-2026-11-07.json · 2. UKMTO — التحذيرات 2026 · item 2"
+    },
+    {
+      "date": "2026-11-07",
+      "code": "MN-2026-11-07-02",
+      "matched_source_numbers": [
+        6,
+        7,
+        8,
+        35,
+        37
+      ],
+      "source": "straits.live؛ gCaptain؛ MarineLink؛ Splash 247؛ TradeWinds",
+      "source_excerpt_from": "feeds/feeds-2026-11-07.json · 6. straits.live · item 2 (Fri, 06 Nov 2026 18:31:16 GMT)"
+    },
+    {
+      "date": "2026-11-08",
+      "code": "MN-2026-11-08-01",
+      "matched_source_numbers": [
+        2,
+        14,
+        24
+      ],
+      "source": "UKMTO — التحذيرات 2026؛ قناة العربية — الحساب الرسمي على X",
+      "source_excerpt_from": "feeds/feeds-2026-11-08.json · 2. UKMTO — التحذيرات 2026 · item 3"
+    },
+    {
+      "date": "2026-11-08",
+      "code": "MN-2026-11-08-02",
+      "matched_source_numbers": [
+        6,
+        14,
+        24
+      ],
+      "source": "straits.live؛ قناة العربية — الحساب الرسمي على X",
+      "source_excerpt_from": "feeds/feeds-2026-11-08.json · 6. straits.live · item 2 (Sun, 08 Nov 2026 03:38:31 GMT)"
+    },
+    {
+      "date": "2026-11-08",
+      "code": "MN-2026-11-08-03",
+      "matched_source_numbers": [
+        7,
+        14,
+        24
+      ],
+      "source": "gCaptain؛ قناة العربية — الحساب الرسمي على X",
+      "source_excerpt_from": "feeds/feeds-2026-11-08.json · 7. gCaptain · item 1 (Sat, 07 Nov 2026 22:04:32 +0000)"
+    },
+    {
+      "date": "2026-11-08",
+      "code": "MN-2026-11-08-04",
+      "matched_source_numbers": [
+        6,
+        14,
+        24
+      ],
+      "source": "straits.live؛ قناة العربية — الحساب الرسمي على X",
+      "source_excerpt_from": "feeds/feeds-2026-11-08.json · 6. straits.live · item 1 (Sun, 08 Nov 2026 03:53:26 GMT)"
+    },
+    {
+      "date": "2026-11-09",
+      "code": "MN-2026-11-09-01",
+      "matched_source_numbers": [
+        2
+      ],
+      "source": "UKMTO — التحذيرات 2026",
+      "source_excerpt_from": "feeds/feeds-2026-11-09.json · 2. UKMTO — التحذيرات 2026 · item 3"
+    },
+    {
+      "date": "2026-11-09",
+      "code": "MN-2026-11-09-02",
+      "matched_source_numbers": [
+        2
+      ],
+      "source": "UKMTO — التحذيرات 2026",
+      "source_excerpt_from": "feeds/feeds-2026-11-09.json · 2. UKMTO — التحذيرات 2026 · item 4"
+    },
+    {
+      "date": "2026-11-09",
+      "code": "MN-2026-11-09-03",
+      "matched_source_numbers": [
+        2
+      ],
+      "source": "UKMTO — التحذيرات 2026",
+      "source_excerpt_from": "feeds/feeds-2026-11-09.json · 2. UKMTO — التحذيرات 2026 · item 1"
+    },
+    {
+      "date": "2026-11-09",
+      "code": "MN-2026-11-09-04",
+      "matched_source_numbers": [
+        2
+      ],
+      "source": "UKMTO — التحذيرات 2026",
+      "source_excerpt_from": "feeds/feeds-2026-11-09.json · 2. UKMTO — التحذيرات 2026 · item 2"
+    },
+    {
+      "date": "2026-11-09",
+      "code": "MN-2026-11-09-05",
+      "matched_source_numbers": [
+        6,
+        38,
+        46,
+        47
+      ],
+      "source": "straits.live؛ ISNA؛ Mehr — العربي؛ Jerusalem Post",
+      "source_excerpt_from": "feeds/feeds-2026-11-09.json · 47. Mehr — العربي · item 28 (Sun, 08 Nov 2026 03:38:31 GMT)"
+    },
+    {
+      "date": "2026-11-09",
+      "code": "MN-2026-11-09-06",
+      "matched_source_numbers": [
+        7,
+        8,
+        9,
+        36,
+        37,
+        43
+      ],
+      "source": "gCaptain؛ TradeWinds؛ Seatrade Maritime؛ Lloyd's List؛ The Maritime Executive؛ MarineLink",
+      "source_excerpt_from": "feeds/feeds-2026-11-09.json · 8. TradeWinds · item 2 (Sun, 08 Nov 2026 08:25:23 +0100)"
+    },
+    {
+      "date": "2026-11-10",
+      "code": "NI-2026-11-10",
+      "matched_source_numbers": [
+        1,
+        2,
+        5,
+        34
+      ],
+      "source": "UKMTO — الحوادث الأخيرة؛ UKMTO — التحذيرات 2026؛ IMO — سجل الحوادث المؤكدة؛ MSCIO",
+      "source_excerpt_from": "feeds/feeds-2026-11-10.json · 34. MSCIO · item 1"
+    },
+    {
+      "date": "2026-11-11",
+      "code": "MN-2026-11-11-01",
+      "matched_source_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source": "UKMTO — الحوادث الأخيرة",
+      "source_excerpt_from": "feeds/feeds-2026-11-11.json · 2. UKMTO — التحذيرات 2026 · item 3 · https://www.ukmto.org/recent-incidents#c151e68e-75d0-4014-b192-491812e31aac"
+    },
+    {
+      "date": "2026-11-11",
+      "code": "MN-2026-11-11-02",
+      "matched_source_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source": "UKMTO — التحذيرات 2026؛ حساب UKMTO الرسمي على X",
+      "source_excerpt_from": "feeds/feeds-2026-11-11.json · 2. UKMTO — التحذيرات 2026 · item 4 · https://www.ukmto.org/recent-incidents#a748d412-b74a-4982-8107-15beb5ffe5ed"
+    },
+    {
+      "date": "2026-11-12",
+      "code": "NI-2026-11-12",
+      "matched_source_numbers": [
+        1,
+        4,
+        5,
+        9,
+        31,
+        34
+      ],
+      "source": "UKMTO — الحوادث الأخيرة؛ UKMTO — التقارير الأسبوعية 2026؛ IMO — سجل الحوادث المؤكدة؛ MSCIO؛ JMIC؛ Seatrade Maritime",
+      "source_excerpt_from": "feeds/feeds-2026-11-12.json · 34. MSCIO · item 1"
+    },
+    {
+      "date": "2026-11-13",
+      "code": "NI-2026-11-13",
+      "matched_source_numbers": [
+        1,
+        5
+      ],
+      "source": "UKMTO — الحوادث الأخيرة؛ IMO — سجل الحوادث المؤكدة؛ حساب UKMTO الرسمي على X",
+      "source_excerpt_from": "archive/originals/2026-11-13/ukmto-recent-incidents.md (نسخة جلب 2026-11-18)"
+    },
+    {
+      "date": "2026-11-14",
+      "code": "MN-2026-11-14-01",
+      "matched_source_numbers": [
+        1
+      ],
+      "source": "UKMTO — الحوادث الأخيرة",
+      "source_excerpt_from": "archive/originals/2026-11-14/ukmto-recent-incidents.md (نسخة جلب 2026-11-18) · بند 13 November 2026"
+    },
+    {
+      "date": "2026-11-14",
+      "code": "MN-2026-11-14-02",
+      "matched_source_numbers": [
+        5
+      ],
+      "source": "IMO — سجل الحوادث المؤكدة",
+      "source_excerpt_from": "archive/originals/2026-11-14/imo-highlighted-incidents.md (نسخة جلب 2026-11-18)"
+    },
+    {
+      "date": "2026-11-15",
+      "code": "NI-2026-11-15",
+      "matched_source_numbers": [
+        1,
+        5
+      ],
+      "source": "UKMTO — الحوادث الأخيرة؛ IMO — سجل الحوادث المؤكدة؛ حساب UKMTO الرسمي على X",
+      "source_excerpt_from": "archive/originals/2026-11-15/ukmto-recent-incidents.md (نسخة جلب 2026-11-18)"
+    },
+    {
+      "date": "2026-11-16",
+      "code": "MN-2026-11-16-01",
+      "matched_source_numbers": [
+        1
+      ],
+      "source": "UKMTO — الحوادث الأخيرة",
+      "source_excerpt_from": "archive/originals/2026-11-16/ukmto-recent-incidents.md (نسخة جلب 2026-11-18) · بند 15 November 2026"
+    },
+    {
+      "date": "2026-11-16",
+      "code": "MN-2026-11-16-02",
+      "matched_source_numbers": [
+        5
+      ],
+      "source": "IMO — سجل الحوادث المؤكدة",
+      "source_excerpt_from": "archive/originals/2026-11-16/imo-highlighted-incidents.md (نسخة جلب 2026-11-18)"
+    },
+    {
+      "date": "2026-11-17",
+      "code": "MN-2026-11-17-01",
+      "matched_source_numbers": [
+        1
+      ],
+      "source": "UKMTO — الحوادث الأخيرة",
+      "source_excerpt_from": "archive/originals/2026-11-17/ukmto-recent-incidents.md (نسخة جلب 2026-11-18) · بند 16 November 2026"
+    },
+    {
+      "date": "2026-11-17",
+      "code": "MN-2026-11-17-02",
+      "matched_source_numbers": [
+        1
+      ],
+      "source": "UKMTO — الحوادث الأخيرة",
+      "source_excerpt_from": "archive/originals/2026-11-17/ukmto-recent-incidents.md (نسخة جلب 2026-11-18) · بند 16 November 2026"
+    },
+    {
+      "date": "2026-11-17",
+      "code": "MN-2026-11-17-03",
+      "matched_source_numbers": [
+        1
+      ],
+      "source": "UKMTO — الحوادث الأخيرة",
+      "source_excerpt_from": "archive/originals/2026-11-17/ukmto-recent-incidents.md (نسخة جلب 2026-11-18) · بند 16 November 2026"
+    },
+    {
+      "date": "2026-11-17",
+      "code": "MN-2026-11-17-04",
+      "matched_source_numbers": [
+        38
+      ],
+      "source": "Jerusalem Post",
+      "source_excerpt_from": "feeds/feeds-2026-11-18.json · 38. Jerusalem Post · item 26 (منشور 2026-11-16T06:46:11Z)"
+    },
+    {
+      "date": "2026-11-18",
+      "code": "MN-2026-11-18-01",
+      "matched_source_numbers": [
+        1
+      ],
+      "source": "UKMTO — الحوادث الأخيرة",
+      "source_excerpt_from": "archive/originals/2026-11-18/ukmto-recent-incidents.md"
+    },
+    {
+      "date": "2026-11-18",
+      "code": "MN-2026-11-18-02",
+      "matched_source_numbers": [
+        1
+      ],
+      "source": "UKMTO — الحوادث الأخيرة",
+      "source_excerpt_from": "archive/originals/2026-11-18/ukmto-recent-incidents.md"
+    },
+    {
+      "date": "2026-11-18",
+      "code": "MN-2026-11-18-03",
+      "matched_source_numbers": [
+        2
+      ],
+      "source": "UKMTO — التحذيرات 2026",
+      "source_excerpt_from": "feeds/feeds-2026-11-18.json · 2. UKMTO — التحذيرات 2026 · item 4"
+    },
+    {
+      "date": "2026-11-18",
+      "code": "MN-2026-11-18-04",
+      "matched_source_numbers": [
+        2
+      ],
+      "source": "UKMTO — التحذيرات 2026",
+      "source_excerpt_from": "feeds/feeds-2026-11-18.json · 2. UKMTO — التحذيرات 2026 · item 1"
+    },
+    {
+      "date": "2026-11-18",
+      "code": "MN-2026-11-18-05",
+      "matched_source_numbers": [
+        2
+      ],
+      "source": "UKMTO — التحذيرات 2026",
+      "source_excerpt_from": "feeds/feeds-2026-11-18.json · 2. UKMTO — التحذيرات 2026 · item 2"
+    },
+    {
+      "date": "2026-11-18",
+      "code": "MN-2026-11-18-06",
+      "matched_source_numbers": [
+        1
+      ],
+      "source": "UKMTO — الحوادث الأخيرة",
+      "source_excerpt_from": "archive/originals/2026-11-18/ukmto-recent-incidents.md"
+    },
+    {
+      "date": "2026-11-18",
+      "code": "MN-2026-11-18-07",
+      "matched_source_numbers": [
+        1
+      ],
+      "source": "UKMTO — الحوادث الأخيرة",
+      "source_excerpt_from": "archive/originals/2026-11-18/ukmto-recent-incidents.md"
+    },
+    {
+      "date": "2026-11-18",
+      "code": "MN-2026-11-18-08",
+      "matched_source_numbers": [
+        2
+      ],
+      "source": "UKMTO — التحذيرات 2026",
+      "source_excerpt_from": "feeds/feeds-2026-11-18.json · 2. UKMTO — التحذيرات 2026 · item 5"
+    },
+    {
+      "date": "2026-11-18",
+      "code": "MN-2026-11-18-09",
+      "matched_source_numbers": [
+        5
+      ],
+      "source": "IMO — سجل الحوادث المؤكدة",
+      "source_excerpt_from": "archive/originals/2026-11-18/imo-highlighted-incidents.md"
+    },
+    {
+      "date": "2026-11-18",
+      "code": "MN-2026-11-18-10",
+      "matched_source_numbers": [
+        6
+      ],
+      "source": "straits.live",
+      "source_excerpt_from": "feeds/feeds-2026-11-18.json · 6. straits.live · item 2"
+    },
+    {
+      "date": "2026-11-19",
+      "code": "MN-2026-11-19-01",
+      "matched_source_numbers": [
+        1
+      ],
+      "source": "UKMTO — الحوادث الأخيرة",
+      "source_excerpt_from": "archive/originals/2026-11-19/ukmto-recent-incidents.md"
+    },
+    {
+      "date": "2026-11-19",
+      "code": "MN-2026-11-19-02",
+      "matched_source_numbers": [
+        1
+      ],
+      "source": "UKMTO — الحوادث الأخيرة",
+      "source_excerpt_from": "archive/originals/2026-11-19/ukmto-recent-incidents.md"
+    },
+    {
+      "date": "2026-11-19",
+      "code": "MN-2026-11-19-03",
+      "matched_source_numbers": [
+        18
+      ],
+      "source": "حساب @bahdiplomatic على X",
+      "source_excerpt_from": "feeds/feeds-2026-11-19.json · 71. حساب @bahdiplomatic على X · item 1"
+    },
+    {
+      "date": "2026-11-19",
+      "code": "MN-2026-11-19-04",
+      "matched_source_numbers": [
+        7,
+        8
+      ],
+      "source": "gCaptain",
+      "source_excerpt_from": "feeds/feeds-2026-11-19.json · 8. gCaptain · item 11"
+    },
+    {
+      "date": "2026-11-19",
+      "code": "MN-2026-11-19-05",
+      "matched_source_numbers": [
+        6
+      ],
+      "source": "straits.live",
+      "source_excerpt_from": "feeds/feeds-2026-11-19.json · 6. straits.live · item 5"
+    },
+    {
+      "date": "2026-11-20",
+      "code": "MN-2026-11-20-01",
+      "matched_source_numbers": [
+        15
+      ],
+      "source": "حساب @UK_MTO على X",
+      "source_excerpt_from": "feeds/feeds-2026-11-20.json · 69. حساب @UK_MTO على X · item 1"
+    },
+    {
+      "date": "2026-11-20",
+      "code": "MN-2026-11-20-02",
+      "matched_source_numbers": [
+        6
+      ],
+      "source": "straits.live",
+      "source_excerpt_from": "feeds/feeds-2026-11-20.json · 6. straits.live · item 28"
+    },
+    {
+      "date": "2026-11-20",
+      "code": "MN-2026-11-20-03",
+      "matched_source_numbers": [
+        18
+      ],
+      "source": "حساب @bahdiplomatic على X",
+      "source_excerpt_from": "feeds/feeds-2026-11-20.json · 71. حساب @bahdiplomatic على X · item 1"
+    },
+    {
+      "date": "2026-11-20",
+      "code": "MN-2026-11-20-04",
+      "matched_source_numbers": [
+        8,
+        9
+      ],
+      "source": "TradeWinds",
+      "source_excerpt_from": "feeds/feeds-2026-11-20.json · 9. TradeWinds · item 8"
+    },
+    {
+      "date": "2026-11-21",
+      "code": "MN-2026-11-21-01",
+      "matched_source_numbers": [
+        1
+      ],
+      "source": "UKMTO — الحوادث الأخيرة",
+      "source_excerpt_from": "archive/originals/2026-11-21/ukmto-recent-incidents.md"
+    },
+    {
+      "date": "2026-11-21",
+      "code": "MN-2026-11-21-02",
+      "matched_source_numbers": [
+        1
+      ],
+      "source": "UKMTO — الحوادث الأخيرة",
+      "source_excerpt_from": "archive/originals/2026-11-21/ukmto-recent-incidents.md"
+    },
+    {
+      "date": "2026-11-21",
+      "code": "MN-2026-11-21-03",
+      "matched_source_numbers": [
+        7
+      ],
+      "source": "gCaptain",
+      "source_excerpt_from": "feeds/feeds-2026-11-21.json · 7. gCaptain · item 4"
+    },
+    {
+      "date": "2026-11-22",
+      "code": "MN-2026-11-22-01",
+      "matched_source_numbers": [
+        1
+      ],
+      "source": "UKMTO — الحوادث الأخيرة",
+      "source_excerpt_from": "archive/originals/2026-11-22/ukmto-recent-incidents.md"
+    },
+    {
+      "date": "2026-11-22",
+      "code": "MN-2026-11-22-02",
+      "matched_source_numbers": [
+        1
+      ],
+      "source": "UKMTO — الحوادث الأخيرة",
+      "source_excerpt_from": "archive/originals/2026-11-22/ukmto-recent-incidents.md"
+    },
+    {
+      "date": "2026-11-26",
+      "code": "MN-2026-11-26-01",
+      "matched_source_numbers": [
+        2
+      ],
+      "source": "UKMTO — التحذيرات 2026",
+      "source_excerpt_from": "feeds/feeds-2026-11-26.json · 2. UKMTO — التحذيرات 2026 · item 4"
+    },
+    {
+      "date": "2026-11-26",
+      "code": "MN-2026-11-26-02",
+      "matched_source_numbers": [
+        2
+      ],
+      "source": "UKMTO — التحذيرات 2026",
+      "source_excerpt_from": "feeds/feeds-2026-11-26.json · 2. UKMTO — التحذيرات 2026 · item 3"
+    },
+    {
+      "date": "2026-11-26",
+      "code": "MN-2026-11-26-03",
+      "matched_source_numbers": [
+        25
+      ],
+      "source": "وكالة أنباء الإمارات (وام)",
+      "source_excerpt_from": "feeds/feeds-2026-11-26.json · 25. وكالة أنباء الإمارات (وام) · item 13"
+    },
+    {
+      "date": "2026-11-26",
+      "code": "MN-2026-11-26-04",
+      "matched_source_numbers": [
+        9
+      ],
+      "source": "Seatrade Maritime",
+      "source_excerpt_from": "feeds/feeds-2026-11-26.json · 9. Seatrade Maritime · item 2"
+    },
+    {
+      "date": "2026-11-26",
+      "code": "MN-2026-11-26-05",
+      "matched_source_numbers": [
+        51
+      ],
+      "source": "Baird Maritime",
+      "source_excerpt_from": "feeds/feeds-2026-11-26.json · 51. Baird Maritime · item 3"
+    },
+    {
+      "date": "2026-11-26",
+      "code": "MN-2026-11-26-06",
+      "matched_source_numbers": [
+        47
+      ],
+      "source": "Mehr — العربي",
+      "source_excerpt_from": "feeds/feeds-2026-11-26.json · 47. Mehr — العربي · item 5"
+    },
+    {
+      "date": "2026-11-27",
+      "code": "MN-2026-11-27-01",
+      "matched_source_numbers": [
+        30
+      ],
+      "source": "القيادة المركزية الأمريكية (سنتكوم)",
+      "source_excerpt_from": "archive/originals/2026-11-28/dvids-centcom-580348.md · فجلب 2026-11-28 لا يوم الإصدار · 30. القيادة المركزية الأمريكية (سنتكوم) · item 1"
+    },
+    {
+      "date": "2026-11-27",
+      "code": "MN-2026-11-27-02",
+      "matched_source_numbers": [
+        2
+      ],
+      "source": "UKMTO — التحذيرات 2026",
+      "source_excerpt_from": "archive/originals/2026-11-28/ukmto-recent-incidents.md · Advisory UKMTO #224 · فجلب 2026-11-28 لا يوم الإصدار · 2. UKMTO — التحذيرات 2026 · item 3"
+    },
+    {
+      "date": "2026-11-28",
+      "code": "MN-2026-11-28-01",
+      "matched_source_numbers": [
+        30
+      ],
+      "source": "القيادة المركزية الأمريكية (سنتكوم)",
+      "source_excerpt_from": "archive/originals/2026-11-28/dvids-centcom-580348.md · feeds/feeds-2026-11-28.json · 30. القيادة المركزية الأمريكية (سنتكوم) · item 1"
+    },
+    {
+      "date": "2026-11-28",
+      "code": "MN-2026-11-28-02",
+      "matched_source_numbers": [
+        2
+      ],
+      "source": "UKMTO — التحذيرات 2026",
+      "source_excerpt_from": "archive/originals/2026-11-28/ukmto-recent-incidents.md · Advisory UKMTO #224 · feeds/feeds-2026-11-28.json · 2. UKMTO — التحذيرات 2026 · item 3"
+    },
+    {
+      "date": "2026-11-28",
+      "code": "MN-2026-11-28-03",
+      "matched_source_numbers": [
+        6,
+        47
+      ],
+      "source": "Mehr — العربي",
+      "source_excerpt_from": "feeds/feeds-2026-11-28.json · 6. straits.live · item (Mehr 27/11 13:45)"
+    },
+    {
+      "date": "2026-11-28",
+      "code": "MN-2026-11-28-04",
+      "matched_source_numbers": [
+        8
+      ],
+      "source": "TradeWinds",
+      "source_excerpt_from": "feeds/feeds-2026-11-28.json · 8. TradeWinds · item 2"
+    },
+    {
+      "date": "2026-11-29",
+      "code": "MN-2026-11-29-01",
+      "matched_source_numbers": [
+        1
+      ],
+      "source": "UKMTO — الحوادث الأخيرة",
+      "source_excerpt_from": "archive/originals/2026-11-29/ukmto-warning-225-26.txt"
+    },
+    {
+      "date": "2026-11-30",
+      "code": "MN-2026-11-30-01",
+      "matched_source_numbers": [
+        30
+      ],
+      "source": "القيادة المركزية الأمريكية (سنتكوم)",
+      "source_excerpt_from": "feeds/feeds-2026-11-30.json · 30. القيادة المركزية الأمريكية (سنتكوم) · item 1"
+    },
+    {
+      "date": "2026-11-30",
+      "code": "MN-2026-11-30-02",
+      "matched_source_numbers": [
+        6
+      ],
+      "source": "straits.live",
+      "source_excerpt_from": "straits.live الصفحة الحية (قُرئت 2026-11-30) — فقرة IRNA الظاهرة في الصفحة"
+    },
+    {
+      "date": "2026-12-01",
+      "code": "MN-2026-12-01-01",
+      "matched_source_numbers": [
+        2
+      ],
+      "source": "UKMTO — التحذيرات 2026",
+      "source_excerpt_from": "ملف التحذير الرسمي 20261130-ukmto_warning_226-26.pdf على موقع UKMTO (قُرئ 2026-12-05)"
+    },
+    {
+      "date": "2026-12-01",
+      "code": "MN-2026-12-01-02",
+      "matched_source_numbers": [
+        2
+      ],
+      "source": "UKMTO — التحذيرات 2026",
+      "source_excerpt_from": "ملف التحذير الرسمي 20261130-ukmto_warning_227-26.pdf على موقع UKMTO (قُرئ 2026-12-05)"
+    },
+    {
+      "date": "2026-12-01",
+      "code": "MN-2026-12-01-03",
+      "matched_source_numbers": [
+        2
+      ],
+      "source": "UKMTO — التحذيرات 2026",
+      "source_excerpt_from": "ملف التحذير الرسمي 20261130-ukmto_warning_228-26.pdf على موقع UKMTO (قُرئ 2026-12-05)"
+    },
+    {
+      "date": "2026-12-02",
+      "code": "NI-2026-12-02",
+      "matched_source_numbers": [],
+      "source": "حساب UKMTO الرسمي على X",
+      "source_excerpt_from": ""
+    },
+    {
+      "date": "2026-12-03",
+      "code": "MN-2026-12-03-01",
+      "matched_source_numbers": [
+        2
+      ],
+      "source": "UKMTO — التحذيرات 2026",
+      "source_excerpt_from": "ملف التحذير الرسمي 20261202-ukmto_warning_229-26.pdf على موقع UKMTO (قُرئ 2026-12-05)"
+    },
+    {
+      "date": "2026-12-04",
+      "code": "NI-2026-12-04",
+      "matched_source_numbers": [],
+      "source": "حساب UKMTO الرسمي على X",
+      "source_excerpt_from": ""
+    },
+    {
+      "date": "2026-12-05",
+      "code": "MN-2026-12-05-01",
+      "matched_source_numbers": [
+        2
+      ],
+      "source": "UKMTO — التحذيرات 2026",
+      "source_excerpt_from": "feeds/feeds-2026-12-05.json · 2. UKMTO — التحذيرات 2026 · item 2 · وملف التحديث 001 الرسمي على موقع UKMTO"
+    },
+    {
+      "date": "2026-12-05",
+      "code": "MN-2026-12-05-02",
+      "matched_source_numbers": [
+        30
+      ],
+      "source": "القيادة المركزية الأمريكية (سنتكوم)",
+      "source_excerpt_from": "feeds/feeds-2026-12-05.json · 30. القيادة المركزية الأمريكية (سنتكوم) · item 2"
+    },
+    {
+      "date": "2026-12-05",
+      "code": "MN-2026-12-05-03",
+      "matched_source_numbers": [
+        6
+      ],
+      "source": "straits.live",
+      "source_excerpt_from": "straits.live الموجز اليومي 2026-12-05 (قُرئ 2026-12-05) — فقرة Situation"
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MN-2026-12-06-01",
+      "matched_source_numbers": [
+        47
+      ],
+      "source": "Mehr — العربي",
+      "source_excerpt_from": "feeds/feeds-2026-12-06.json · 47. Mehr — العربي · عنوان الخبر (قُرئ 2026-12-06)"
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MN-2026-12-06-02",
+      "matched_source_numbers": [
+        47
+      ],
+      "source": "Mehr — العربي",
+      "source_excerpt_from": "feeds/feeds-2026-12-06.json · 47. Mehr — العربي · عنوان الخبر (قُرئ 2026-12-06)"
+    },
+    {
+      "date": "2026-12-06",
+      "code": "MN-2026-12-06-03",
+      "matched_source_numbers": [
+        8
+      ],
+      "source": "TradeWinds",
+      "source_excerpt_from": "feeds/feeds-2026-12-06.json · 8. TradeWinds · عنوان الخبر (قُرئ 2026-12-06)"
+    }
+  ],
+  "checked_declared": 49,
+  "disclosed_transient": {
+    "count": 2,
+    "numbers": [
+      1,
+      48
+    ],
+    "reason": "تعذر جلب مصدرين (UKMTO حوادث أخيرة تغذية معطوبة وISW حجب) من الشبكة السحابية — إعلان ليوم 2026-12-06 · صالح لليوم وحده"
+  },
+  "gate": "check_source_daily_coverage",
+  "problems": [],
+  "exit_code": 0
+}

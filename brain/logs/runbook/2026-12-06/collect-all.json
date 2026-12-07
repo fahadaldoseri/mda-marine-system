@@ -1,0 +1,732 @@
+{
+ "date": "2026-12-06",
+ "mode": "collect-all",
+ "failed": 3,
+ "blocked": 21,
+ "passed": 94,
+ "rows": [
+  {
+   "step": "S040",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "write"
+  },
+  {
+   "step": "S050",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "write"
+  },
+  {
+   "step": "S065",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "write"
+  },
+  {
+   "step": "S070",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "write"
+  },
+  {
+   "step": "S071",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "write"
+  },
+  {
+   "step": "S072",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "write"
+  },
+  {
+   "step": "S073",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "write"
+  },
+  {
+   "step": "S074",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "write"
+  },
+  {
+   "step": "W040",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "write"
+  },
+  {
+   "step": "G000",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G000A",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G000B",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G000C",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G000C2",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G000D",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G001",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G002",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G003",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G004",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G006",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G007",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G008",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G009",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G010",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G011",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G011H",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G012",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G013",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G014",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G015",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G016",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G017",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G018",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G018A",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G019",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G020",
+   "status": "PASS",
+   "rc": 1,
+   "phase": "gates"
+  },
+  {
+   "step": "G021",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G022",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G023",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G024",
+   "status": "PASS",
+   "rc": 1,
+   "phase": "gates"
+  },
+  {
+   "step": "G025",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G026",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G028",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G030",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G031",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G032",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G033",
+   "status": "PASS",
+   "rc": 1,
+   "phase": "gates"
+  },
+  {
+   "step": "G034",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G035",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G036",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G044",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G044B",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G048",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G048A",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G040",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G041",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G057",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G058",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G059",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "G060",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "gates"
+  },
+  {
+   "step": "S085",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "build"
+  },
+  {
+   "step": "B004A",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "build"
+  },
+  {
+   "step": "B005",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "build"
+  },
+  {
+   "step": "B006",
+   "status": "FAIL",
+   "rc": 1,
+   "problems": [
+    "رمز الخروج 1"
+   ],
+   "phase": "build",
+   "log": "logs/runbook/2026-12-06/B006.log"
+  },
+  {
+   "step": "B009",
+   "status": "PASS",
+   "rc": 1,
+   "phase": "build"
+  },
+  {
+   "step": "B010",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "build"
+  },
+  {
+   "step": "G049",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "build"
+  },
+  {
+   "step": "G052",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "build"
+  },
+  {
+   "step": "G050",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "build"
+  },
+  {
+   "step": "G051",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "build"
+  },
+  {
+   "step": "G053",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "build"
+  },
+  {
+   "step": "G047",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "build"
+  },
+  {
+   "step": "G046",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "build"
+  },
+  {
+   "step": "G045",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "build"
+  },
+  {
+   "step": "B035",
+   "status": "PASS",
+   "rc": 1,
+   "phase": "build"
+  },
+  {
+   "step": "B040",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "build"
+  },
+  {
+   "step": "G005",
+   "status": "PASS",
+   "rc": 1,
+   "phase": "outputs"
+  },
+  {
+   "step": "G027",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "outputs"
+  },
+  {
+   "step": "G029",
+   "status": "PASS",
+   "rc": 1,
+   "phase": "outputs"
+  },
+  {
+   "step": "G037",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "outputs"
+  },
+  {
+   "step": "G056",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "finalize"
+  },
+  {
+   "step": "G055",
+   "status": "PASS",
+   "rc": 1,
+   "phase": "finalize"
+  },
+  {
+   "step": "G054",
+   "status": "FAIL",
+   "rc": 2,
+   "problems": [
+    "رمز الخروج 2",
+    "احتجاز ذاتي AH-C2: يُصحَّح الرقم في المتن من مالكه الحاكم المذكور في سجل G054، أو يُحذف البند الذي يحمله، ثم يُستأنف الخط بالأمر نفسه (الإعادة الآلية تعيد ما بعده)."
+   ],
+   "phase": "finalize",
+   "log": "logs/runbook/2026-12-06/G054.log"
+  },
+  {
+   "step": "G042",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "finalize"
+  },
+  {
+   "step": "G043",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "finalize"
+  },
+  {
+   "step": "G038",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "finalize"
+  },
+  {
+   "step": "G039",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "finalize"
+  },
+  {
+   "step": "G061",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "finalize"
+  },
+  {
+   "step": "G062",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "finalize"
+  },
+  {
+   "step": "G062R",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "finalize"
+  },
+  {
+   "step": "G063",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "finalize"
+  },
+  {
+   "step": "G064",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "finalize"
+  },
+  {
+   "step": "G065",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "finalize"
+  },
+  {
+   "step": "G066",
+   "status": "PASS",
+   "rc": 1,
+   "phase": "finalize"
+  },
+  {
+   "step": "G068",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "finalize"
+  },
+  {
+   "step": "G067",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "finalize"
+  },
+  {
+   "step": "G069",
+   "status": "FAIL",
+   "rc": 2,
+   "problems": [
+    "رمز الخروج 2"
+   ],
+   "phase": "finalize",
+   "log": "logs/runbook/2026-12-06/G069.log"
+  },
+  {
+   "step": "D005",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "deliver"
+  },
+  {
+   "step": "D010",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "deliver"
+  },
+  {
+   "step": "D020",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "deliver"
+  },
+  {
+   "step": "D021",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "deliver"
+  },
+  {
+   "step": "D016",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "deliver"
+  },
+  {
+   "step": "D030",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "deliver"
+  },
+  {
+   "step": "D031",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "deliver"
+  },
+  {
+   "step": "D032",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "deliver"
+  },
+  {
+   "step": "D033",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "deliver"
+  },
+  {
+   "step": "D035",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "deliver"
+  },
+  {
+   "step": "D036",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "deliver"
+  },
+  {
+   "step": "D040",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "deliver"
+  },
+  {
+   "step": "D045",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "deliver"
+  },
+  {
+   "step": "D050",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "deliver"
+  },
+  {
+   "step": "D060",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "deliver"
+  },
+  {
+   "step": "D071",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "deliver"
+  },
+  {
+   "step": "Q010",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "maintenance"
+  },
+  {
+   "step": "Q012",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "maintenance"
+  },
+  {
+   "step": "Q015",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "maintenance"
+  },
+  {
+   "step": "Q020",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "maintenance"
+  },
+  {
+   "step": "D070",
+   "status": "BLOCKED",
+   "by": "B006",
+   "phase": "maintenance"
+  }
+ ],
+ "exit_code": 2,
+ "written_utc": "2026-12-07T03:36:49Z"
+}

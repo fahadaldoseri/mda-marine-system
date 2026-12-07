@@ -1,0 +1,96 @@
+{
+  "created_by": "mark_components",
+  "created_reason": "bootstrap قبل اشتقاق أول مكوّن في خط اليوم",
+  "date": "2026-12-06",
+  "feeds": {
+    "browser_only": [],
+    "checked": 49,
+    "derived_from": "feeds/feeds-2026-12-06.status.json",
+    "empty": [],
+    "fail_ratio": 0.041,
+    "failed": 2,
+    "failed_feeds": [
+      {
+        "block_reason": "all routes failed: primary: placeholder items only (1 undated, self-linked) · curl: placeholder items only (1 undated, self-linked) · curl أعاد محتوى غير مقروء | official-page:jina.ai/ukmto-incidents: derived items without real content (0) · curl: derived items without real content (0) · curl أعاد محتوى غير مقروء | browser: placeholder items only (1 undated, self-linked)",
+        "error": "placeholder items only (1 undated, self-linked)",
+        "name": "UKMTO — الحوادث الأخيرة",
+        "num": 1
+      },
+      {
+        "block_reason": "all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403)",
+        "error": "حجب مصدر — blocked page: Just a moment (HTTP 403)",
+        "name": "Institute for the Study of War",
+        "num": 48
+      }
+    ],
+    "note": "مصدر نجح على مسار وفشل على آخر لا يُحسب متعذّرًا (عطل ك-137)",
+    "ok": 47,
+    "stale": [
+      32,
+      49
+    ],
+    "status": "degraded"
+  },
+  "final_gate": {
+    "blocked_steps": [
+      "بوابة ربط الأرقام بمصادرها"
+    ],
+    "dir": "logs/gate-2026-12-06",
+    "exit_code": 2,
+    "note": "نتيجة بوابة التسليم النهائية — كُتبت العلامة بعدها.",
+    "status": "block"
+  },
+  "finished_utc": "2026-12-07T03:25:12Z",
+  "gate_finished_utc": "2026-12-07T03:36:48Z",
+  "gate_note": "علامة مرحلة الخط اليومي — بوابة التسليم لم تُشغَّل بعد.",
+  "gate_state": "not_run",
+  "language": {
+    "banned_terms": 0,
+    "edit_pass": null,
+    "long_sentences": 8,
+    "orthography_errors": 0,
+    "waw_pct": 1.6,
+    "waw_runs3": 0
+  },
+  "ledger_merge": {
+    "added_this_run_count": 3,
+    "derived_from": "cumulative-2026/daily/2026-12-06.json",
+    "merged_before_marker": true,
+    "note": "دُمج ملف اليوم في الدفتر الجامع (3 واقعة)",
+    "status": "ok"
+  },
+  "ofac": {
+    "derived_from": "watchlist/ofac-targets.txt + archive/ofac-screen-latest.json",
+    "list": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+    "matches": [],
+    "note": "فُحص 14 مستهدفًا — الحالة: ok",
+    "results_file": "archive/ofac-screen-latest.json",
+    "status": "ok",
+    "targets": 14
+  },
+  "originals": {
+    "derived_from": "archive/originals/2026-12-06/",
+    "empty_shell": 0,
+    "failed": 0,
+    "healthy": 3,
+    "manifest": "archive/originals/2026-12-06/manifest.json",
+    "note": "حُفظت الأصول في archive/originals/2026-12-06",
+    "status": "ok"
+  },
+  "overall": "degraded",
+  "pipeline_version": 4,
+  "report_present_at_pipeline_end": true,
+  "schema_version": 1,
+  "sources": {
+    "approved": 62,
+    "checked": 49,
+    "failed": 2,
+    "failed_names": [
+      "UKMTO — الحوادث الأخيرة",
+      "Institute for the Study of War"
+    ],
+    "ok": 47,
+    "status_file": "feeds/feeds-2026-12-06.status.json"
+  },
+  "written_stage": "final"
+}
