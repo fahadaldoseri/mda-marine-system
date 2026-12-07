@@ -885,7 +885,10 @@ def run(root, date, only_phase=None, redo=None, only_steps=None, auto=None):
             append(root, m, date, {"step": s["id"], "status": "failed", "rc": r.returncode, "problems": probs, "log": os.path.relpath(logf, root),
                                    "elapsed_s": round(elapsed_seconds, 3)})
             if s.get("on_fail") == "continue":
-                print("  ⚠ فشل مع المتابعة (مسموح في المانيفست)")
+                # Record as done_warn so prior_ok allows subsequent steps to run.
+                append(root, m, date, {"step": s["id"], "status": "done_warn", "rc": r.returncode, "problems": probs, "log": os.path.relpath(logf, root),
+                                       "elapsed_s": round(elapsed_seconds, 3), "continued": True})
+                print("  ⚠ فشل مع المتابعة (مسموح في المانيفست) — يُسجَّل done_warn")
                 continue
             if collect and s.get("phase") in COLLECT_PHASES:
                 failed[s["id"]] = probs
