@@ -105,7 +105,9 @@ def verify(directory: Path, date: str, now: dt.datetime | None = None,
     age_h = (now - written).total_seconds() / 3600
     if age_h > max_age_h:
         raise FrozenFetchError(f"الجلب المجمّد أقدم من {max_age_h:g} ساعة (عمره {age_h:.1f}) — يلزم جلب جديد")
-    if age_h < -1:
+    # Allow limited future skew (timezone or clock offset on the writer).
+    # -12h covers Bahrain +3 and common runner offsets without opening the window wide.
+    if age_h < -12:
         raise FrozenFetchError(f"وقت الجلب المجمّد في المستقبل ({age_h:.1f} ساعة)")
     manifest["_age_h"] = round(age_h, 2)
     return manifest
