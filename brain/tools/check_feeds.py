@@ -773,9 +773,19 @@ def main():
     for r in stale:
         print(f"   ◐ {r['num']} {r['name'][:34]}: محتوى متقادم — عمر أحدث مادة {r['latest_age_days']} يومًا")
 
+    # Known-fault awareness (per owner directive): X account blocks and gCaptain
+    # are disclosed known faults. If all current failures are covered by allowed
+    # known-fault entries within their max_items, do not hard-fail the ratio.
+    try:
+        from known_faults import classify_component
+        fail_items = [str(r.get('block_reason') or r.get('error') or r.get('name') or '') for r in failed]
+        clf = classify_component('feeds', 'failed' if failed else 'ok', '', items=fail_items)
+        known_covered = clf.get('allowed', False) and not clf.get('uncovered')
+    except Exception:
+        known_covered = False
     if not ok:
         status = 'failed'
-    elif ratio > FAIL_RATIO_LIMIT:
+    elif ratio > FAIL_RATIO_LIMIT and not known_covered:
         status = 'failed'
     elif failed:
         status = 'degraded'
