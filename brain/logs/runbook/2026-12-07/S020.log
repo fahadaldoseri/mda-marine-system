@@ -1,0 +1,16 @@
+  تغذيات مرصودة: 66
+  نجح: 45 مصدرًا (57 مسارًا) · فشل: 4 مصدرًا · يُفحص بالمتصفح: 0 · عناصر مقروءة: 1548
+  ◻ مرجعية تُراجع يدويًا: 13 مصدرًا · الأرقام: [3, 4, 13, 20, 27, 28, 29, 33, 34, 39, 52, 58, 62]
+   ✘ 1 UKMTO — الحوادث الأخيرة: all routes failed: primary: placeholder items only (1 undated, self-linked) · curl: placeholder items only (1 undated, self-linked) · curl أعاد محتوى غير مقروء | official-page:jina.ai/ukmto-incidents: حجب مصدر — رفض الخادم الطلب (HTTP 401) | browser: placeholder items only (1 undated, self-linked)
+   ✘ 2 UKMTO — التحذيرات 2026: all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 401)
+   ✘ 5 IMO — سجل الحوادث المؤكدة: all routes failed: primary: derived items without real content (2) · curl: derived items without real content (2) · curl أعاد محتوى غير مقروء | official-page:jina.ai/imo-middle-east-incidents: حجب مصدر — رفض الخادم الطلب (HTTP 401) | browser: derived items without real content (2)
+   ✘ 48 Institute for the Study of War: all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403)
+   ◐ 32 IMB/ICC — القرصنة: محتوى متقادم — عمر أحدث مادة 52 يومًا
+   ◐ 49 Sanaa Center: محتوى متقادم — عمر أحدث مادة 20 يومًا
+  ✔ حُفظ: feeds-2026-12-07.json / .md / .status.json — الحالة: degraded
+  · لا علامة تشغيل: /home/ubuntu/mda-marine-system/brain/logs/pipeline-2026-12-07.json — إنشاء علامة pipeline عبر write_mark
+  ✔ العلامة (pipeline): /home/ubuntu/mda-marine-system/brain/logs/pipeline-2026-12-07.json · المخطط v1 · نص التقرير موجود: False · المصادر: 62/49/45 · البوابة: not_run
+  · أضيف أثر الإنشاء: created_by=mark_components
+  ✔ حُدّثت المكوّنات ['feeds'] من المخرجات · الحالة العامة: degraded
+     feeds: {"status": "degraded", "checked": 49, "ok": 45, "failed": 4, "failed_feeds": [{"num": 1, "name": "UKMTO — الحوادث الأخيرة", "error
+elapsed_seconds=45.427638
