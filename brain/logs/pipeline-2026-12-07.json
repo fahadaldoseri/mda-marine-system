@@ -1,0 +1,50 @@
+{
+  "created_by": "mark_components",
+  "created_reason": "bootstrap قبل اشتقاق أول مكوّن في خط اليوم",
+  "date": "2026-12-07",
+  "feeds": {},
+  "finished_utc": "2026-12-07T05:43:29Z",
+  "gate_finished_utc": "",
+  "gate_note": "علامة مرحلة الخط اليومي — بوابة التسليم لم تُشغَّل بعد.",
+  "gate_state": "not_run",
+  "language": {
+    "banned_terms": null,
+    "edit_pass": null,
+    "long_sentences": null,
+    "orthography_errors": null,
+    "waw_pct": null,
+    "waw_runs3": null
+  },
+  "ledger_merge": {
+    "added_this_run_count": 3,
+    "derived_from": "cumulative-2026/daily/2026-12-07.json",
+    "merged_before_marker": true,
+    "note": "دُمج ملف اليوم في الدفتر الجامع (3 واقعة)",
+    "status": "ok"
+  },
+  "ofac": {
+    "derived_from": "watchlist/ofac-targets.txt + archive/ofac-screen-latest.json",
+    "list": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+    "matches": [],
+    "note": "فُحص 14 مستهدفًا — الحالة: ok",
+    "results_file": "archive/ofac-screen-latest.json",
+    "status": "ok",
+    "targets": 14
+  },
+  "overall": "ok",
+  "pipeline_version": 4,
+  "report_present_at_pipeline_end": true,
+  "schema_version": 1,
+  "sources": {
+    "approved": 62,
+    "checked": 49,
+    "failed": 2,
+    "failed_names": [
+      "UKMTO — الحوادث الأخيرة",
+      "Institute for the Study of War"
+    ],
+    "ok": 47,
+    "status_file": "feeds/feeds-2026-12-07.status.json"
+  },
+  "written_stage": "pipeline"
+}
