@@ -32,7 +32,7 @@
  "checked_feeds": [
   {
    "num": 1,
-   "name": "UKMTO — الحوادث الأخيرة",
+   "name": "UKMTO \u2014 \u0627\u0644\u062d\u0648\u0627\u062f\u062b \u0627\u0644\u0623\u062e\u064a\u0631\u0629",
    "primary_url": "https://www.ukmto.org/recent-incidents",
    "ok": false,
    "via": null,
@@ -41,11 +41,11 @@
    "content_chars": 0,
    "latest_age_days": null,
    "tls_verification": "verified",
-   "block_reason": "all routes failed: primary: placeholder items only (1 undated, self-linked) · curl: placeholder items only (1 undated, self-linked) · curl أعاد محتوى غير مقروء | official-page:jina.ai/ukmto-incidents: derived items without real content (0) · curl: derived items without real content (0) · curl أعاد محتوى غير مقروء | browser: placeholder items only (1 undated, self-linked)"
+   "block_reason": "all routes failed: primary: placeholder items only (1 undated, self-linked) \u00b7 curl: placeholder items only (1 undated, self-linked) \u00b7 curl \u0623\u0639\u0627\u062f \u0645\u062d\u062a\u0648\u0649 \u063a\u064a\u0631 \u0645\u0642\u0631\u0648\u0621 | official-page:jina.ai/ukmto-incidents: derived items without real content (0) \u00b7 curl: derived items without real content (0) \u00b7 curl \u0623\u0639\u0627\u062f \u0645\u062d\u062a\u0648\u0649 \u063a\u064a\u0631 \u0645\u0642\u0631\u0648\u0621 | browser: placeholder items only (1 undated, self-linked)"
   },
   {
    "num": 2,
-   "name": "UKMTO — التحذيرات 2026",
+   "name": "UKMTO \u2014 \u0627\u0644\u062a\u062d\u0630\u064a\u0631\u0627\u062a 2026",
    "primary_url": "https://r.jina.ai/https://www.ukmto.org/ukmto-products/warnings/2026",
    "ok": true,
    "via": "primary",
@@ -57,7 +57,7 @@
   },
   {
    "num": 5,
-   "name": "IMO — سجل الحوادث المؤكدة",
+   "name": "IMO \u2014 \u0633\u062c\u0644 \u0627\u0644\u062d\u0648\u0627\u062f\u062b \u0627\u0644\u0645\u0624\u0643\u062f\u0629",
    "primary_url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
    "ok": true,
    "via": "official-page:jina.ai/imo-middle-east-incidents",
@@ -129,7 +129,7 @@
   },
   {
    "num": 10,
-   "name": "الجزيرة نت",
+   "name": "\u0627\u0644\u062c\u0632\u064a\u0631\u0629 \u0646\u062a",
    "primary_url": "https://www.ajnet.me/rss",
    "ok": true,
    "via": "primary",
@@ -141,7 +141,7 @@
   },
   {
    "num": 11,
-   "name": "الجزيرة الإنجليزية",
+   "name": "\u0627\u0644\u062c\u0632\u064a\u0631\u0629 \u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a\u0629",
    "primary_url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
    "via": "primary",
@@ -153,7 +153,7 @@
   },
   {
    "num": 12,
-   "name": "OFAC — الإجراءات الأخيرة",
+   "name": "OFAC \u2014 \u0627\u0644\u0625\u062c\u0631\u0627\u0621\u0627\u062a \u0627\u0644\u0623\u062e\u064a\u0631\u0629",
    "primary_url": "https://ofac.treasury.gov/rss.xml",
    "ok": true,
    "via": "official:ofac-recent-actions",
@@ -165,7 +165,7 @@
   },
   {
    "num": 14,
-   "name": "قناة العربية",
+   "name": "\u0642\u0646\u0627\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629",
    "primary_url": "https://www.alarabiya.net/feed/rss2/ar.xml",
    "ok": false,
    "via": null,
@@ -174,11 +174,11 @@
    "content_chars": 0,
    "latest_age_days": null,
    "tls_verification": "verified",
-   "block_reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)"
+   "block_reason": "all routes failed: primary: \u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 \u0631\u0641\u0636 \u0627\u0644\u062e\u0627\u062f\u0645 \u0627\u0644\u0637\u0644\u0628 (HTTP 403)"
   },
   {
    "num": 14,
-   "name": "قناة العربية",
+   "name": "\u0642\u0646\u0627\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629",
    "primary_url": "https://www.alarabiya.net/feed/rss2/ar/arab-and-world.xml",
    "ok": false,
    "via": null,
@@ -187,11 +187,11 @@
    "content_chars": 0,
    "latest_age_days": null,
    "tls_verification": "verified",
-   "block_reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)"
+   "block_reason": "all routes failed: primary: \u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 \u0631\u0641\u0636 \u0627\u0644\u062e\u0627\u062f\u0645 \u0627\u0644\u0637\u0644\u0628 (HTTP 403)"
   },
   {
    "num": 14,
-   "name": "قناة العربية",
+   "name": "\u0642\u0646\u0627\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629",
    "primary_url": "https://www.alarabiya.net/feed/rss2/ar/aswaq.xml",
    "ok": false,
    "via": null,
@@ -200,11 +200,11 @@
    "content_chars": 0,
    "latest_age_days": null,
    "tls_verification": "verified",
-   "block_reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)"
+   "block_reason": "all routes failed: primary: \u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 \u0631\u0641\u0636 \u0627\u0644\u062e\u0627\u062f\u0645 \u0627\u0644\u0637\u0644\u0628 (HTTP 403)"
   },
   {
    "num": 16,
-   "name": "حساب @bna_ar على X",
+   "name": "\u062d\u0633\u0627\u0628 @bna_ar \u0639\u0644\u0649 X",
    "primary_url": "https://www.bahrain.bh/wps/portal/en/BNP/RssFeedReader",
    "ok": true,
    "via": "primary",
@@ -216,7 +216,7 @@
   },
   {
    "num": 17,
-   "name": "حساب @bna_en على X",
+   "name": "\u062d\u0633\u0627\u0628 @bna_en \u0639\u0644\u0649 X",
    "primary_url": "https://web.archive.org/web/20260108135704/https://www.bna.bh/en/RSSFeeds.aspx?cms=iQRpheuphYtJ6pyXUGiNqqtA5DItoRVa",
    "ok": false,
    "via": null,
@@ -225,11 +225,11 @@
    "content_chars": 0,
    "latest_age_days": null,
    "tls_verification": "verified",
-   "block_reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403) | official:bna-en-rss-local: حجب مصدر — human verification page (HTTP 405) | official:bna-en-rss: حجب مصدر — human verification page (HTTP 405)"
+   "block_reason": "all routes failed: primary: \u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 \u0631\u0641\u0636 \u0627\u0644\u062e\u0627\u062f\u0645 \u0627\u0644\u0637\u0644\u0628 (HTTP 403) | official:bna-en-rss-local: \u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 human verification page (HTTP 405) | official:bna-en-rss: \u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 human verification page (HTTP 405)"
   },
   {
    "num": 21,
-   "name": "جريدة أخبار الخليج",
+   "name": "\u062c\u0631\u064a\u062f\u0629 \u0623\u062e\u0628\u0627\u0631 \u0627\u0644\u062e\u0644\u064a\u062c",
    "primary_url": "https://akhbar-alkhaleej.com/",
    "ok": true,
    "via": "primary",
@@ -241,7 +241,7 @@
   },
   {
    "num": 22,
-   "name": "جريدة البلاد",
+   "name": "\u062c\u0631\u064a\u062f\u0629 \u0627\u0644\u0628\u0644\u0627\u062f",
    "primary_url": "https://www.albiladpress.com/rss",
    "ok": true,
    "via": "primary",
@@ -265,7 +265,7 @@
   },
   {
    "num": 24,
-   "name": "وكالة الأنباء القطرية (قنا)",
+   "name": "\u0648\u0643\u0627\u0644\u0629 \u0627\u0644\u0623\u0646\u0628\u0627\u0621 \u0627\u0644\u0642\u0637\u0631\u064a\u0629 (\u0642\u0646\u0627)",
    "primary_url": "https://qna.org.qa/en/RSS-Feeds",
    "ok": true,
    "via": "browser",
@@ -277,7 +277,7 @@
   },
   {
    "num": 24,
-   "name": "وكالة الأنباء القطرية (قنا)",
+   "name": "\u0648\u0643\u0627\u0644\u0629 \u0627\u0644\u0623\u0646\u0628\u0627\u0621 \u0627\u0644\u0642\u0637\u0631\u064a\u0629 (\u0642\u0646\u0627)",
    "primary_url": "https://qna.org.qa/en/Pages/RSS-Feeds/Analysis-and-Reports",
    "ok": true,
    "via": "primary",
@@ -289,7 +289,7 @@
   },
   {
    "num": 24,
-   "name": "وكالة الأنباء القطرية (قنا)",
+   "name": "\u0648\u0643\u0627\u0644\u0629 \u0627\u0644\u0623\u0646\u0628\u0627\u0621 \u0627\u0644\u0642\u0637\u0631\u064a\u0629 (\u0642\u0646\u0627)",
    "primary_url": "https://qna.org.qa/en/Pages/RSS-Feeds/Qatar",
    "ok": true,
    "via": "primary",
@@ -301,7 +301,7 @@
   },
   {
    "num": 25,
-   "name": "وكالة أنباء الإمارات (وام)",
+   "name": "\u0648\u0643\u0627\u0644\u0629 \u0623\u0646\u0628\u0627\u0621 \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a (\u0648\u0627\u0645)",
    "primary_url": "https://www.wam.ae/ar/rss",
    "ok": true,
    "via": "official-telegram:wamnews_en",
@@ -313,7 +313,7 @@
   },
   {
    "num": 25,
-   "name": "وكالة أنباء الإمارات (وام)",
+   "name": "\u0648\u0643\u0627\u0644\u0629 \u0623\u0646\u0628\u0627\u0621 \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a (\u0648\u0627\u0645)",
    "primary_url": "https://www.wam.ae/en/rss",
    "ok": true,
    "via": "official-telegram:wamnews_en",
@@ -325,7 +325,7 @@
   },
   {
    "num": 26,
-   "name": "وكالة الأنباء السعودية (واس)",
+   "name": "\u0648\u0643\u0627\u0644\u0629 \u0627\u0644\u0623\u0646\u0628\u0627\u0621 \u0627\u0644\u0633\u0639\u0648\u062f\u064a\u0629 (\u0648\u0627\u0633)",
    "primary_url": "https://www.spa.gov.sa/rss.xml",
    "ok": true,
    "via": "primary",
@@ -337,7 +337,7 @@
   },
   {
    "num": 26,
-   "name": "وكالة الأنباء السعودية (واس)",
+   "name": "\u0648\u0643\u0627\u0644\u0629 \u0627\u0644\u0623\u0646\u0628\u0627\u0621 \u0627\u0644\u0633\u0639\u0648\u062f\u064a\u0629 (\u0648\u0627\u0633)",
    "primary_url": "https://www.spa.gov.sa/feed",
    "ok": true,
    "via": "primary",
@@ -349,7 +349,7 @@
   },
   {
    "num": 30,
-   "name": "القيادة المركزية الأمريكية (سنتكوم)",
+   "name": "\u0627\u0644\u0642\u064a\u0627\u062f\u0629 \u0627\u0644\u0645\u0631\u0643\u0632\u064a\u0629 \u0627\u0644\u0623\u0645\u0631\u064a\u0643\u064a\u0629 (\u0633\u0646\u062a\u0643\u0648\u0645)",
    "primary_url": "https://www.centcom.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=808&isdashboardselected=0&max=20",
    "ok": true,
    "via": "official:dvids-centcom-public-affairs",
@@ -373,7 +373,7 @@
   },
   {
    "num": 32,
-   "name": "IMB/ICC — القرصنة",
+   "name": "IMB/ICC \u2014 \u0627\u0644\u0642\u0631\u0635\u0646\u0629",
    "primary_url": "https://icc-ccs.org/feed/",
    "ok": true,
    "via": "primary",
@@ -466,7 +466,7 @@
    "content_chars": 0,
    "latest_age_days": null,
    "tls_verification": "verified",
-   "block_reason": "all routes failed: primary: placeholder items only (3 undated, self-linked) · curl: placeholder items only (3 undated, self-linked) · curl أعاد محتوى غير مقروء"
+   "block_reason": "all routes failed: primary: placeholder items only (3 undated, self-linked) \u00b7 curl: placeholder items only (3 undated, self-linked) \u00b7 curl \u0623\u0639\u0627\u062f \u0645\u062d\u062a\u0648\u0649 \u063a\u064a\u0631 \u0645\u0642\u0631\u0648\u0621"
   },
   {
    "num": 38,
@@ -578,7 +578,7 @@
   },
   {
    "num": 47,
-   "name": "Mehr — العربي",
+   "name": "Mehr \u2014 \u0627\u0644\u0639\u0631\u0628\u064a",
    "primary_url": "https://ar.mehrnews.com/rss",
    "ok": true,
    "via": "primary",
@@ -590,7 +590,7 @@
   },
   {
    "num": 47,
-   "name": "Mehr — العربي",
+   "name": "Mehr \u2014 \u0627\u0644\u0639\u0631\u0628\u064a",
    "primary_url": "https://en.mehrnews.com/rss",
    "ok": true,
    "via": "primary",
@@ -611,7 +611,7 @@
    "content_chars": 0,
    "latest_age_days": null,
    "tls_verification": "verified",
-   "block_reason": "all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403)"
+   "block_reason": "all routes failed: primary: \u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 blocked page: Just a moment (HTTP 403)"
   },
   {
    "num": 49,
@@ -651,7 +651,7 @@
   },
   {
    "num": 53,
-   "name": "New York Times — الشرق الأوسط",
+   "name": "New York Times \u2014 \u0627\u0644\u0634\u0631\u0642 \u0627\u0644\u0623\u0648\u0633\u0637",
    "primary_url": "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml",
    "ok": true,
    "via": "primary",
@@ -699,7 +699,7 @@
   },
   {
    "num": 15,
-   "name": "حساب @UK_MTO على X",
+   "name": "\u062d\u0633\u0627\u0628 @UK_MTO \u0639\u0644\u0649 X",
    "primary_url": "https://x.com/UK_MTO",
    "ok": true,
    "via": "official-api:x-snapshot",
@@ -711,7 +711,7 @@
   },
   {
    "num": 17,
-   "name": "حساب @bna_en على X",
+   "name": "\u062d\u0633\u0627\u0628 @bna_en \u0639\u0644\u0649 X",
    "primary_url": "https://x.com/bna_en",
    "ok": true,
    "via": "official-api:x-snapshot",
@@ -723,7 +723,7 @@
   },
   {
    "num": 18,
-   "name": "حساب @bahdiplomatic على X",
+   "name": "\u062d\u0633\u0627\u0628 @bahdiplomatic \u0639\u0644\u0649 X",
    "primary_url": "https://x.com/bahdiplomatic",
    "ok": true,
    "via": "official-api:x-snapshot",
@@ -735,7 +735,7 @@
   },
   {
    "num": 19,
-   "name": "حساب @US5thFleet على X",
+   "name": "\u062d\u0633\u0627\u0628 @US5thFleet \u0639\u0644\u0649 X",
    "primary_url": "https://x.com/us5thfleet",
    "ok": true,
    "via": "official:dvids-navcent-c5f",
@@ -747,7 +747,7 @@
   },
   {
    "num": 56,
-   "name": "حساب @YemenResistanc1 على X",
+   "name": "\u062d\u0633\u0627\u0628 @YemenResistanc1 \u0639\u0644\u0649 X",
    "primary_url": "https://x.com/YemenResistanc1",
    "ok": true,
    "via": "official-api:x-snapshot",
@@ -759,7 +759,7 @@
   },
   {
    "num": 57,
-   "name": "حساب @spokespersonyem على X",
+   "name": "\u062d\u0633\u0627\u0628 @spokespersonyem \u0639\u0644\u0649 X",
    "primary_url": "https://x.com/spokespersonyem",
    "ok": true,
    "via": "official-api:x-snapshot",
@@ -771,7 +771,7 @@
   },
   {
    "num": 59,
-   "name": "المتحدث العسكري للطرف المقابل (تلغرام)",
+   "name": "\u0627\u0644\u0645\u062a\u062d\u062f\u062b \u0627\u0644\u0639\u0633\u0643\u0631\u064a \u0644\u0644\u0637\u0631\u0641 \u0627\u0644\u0645\u0642\u0627\u0628\u0644 (\u062a\u0644\u063a\u0631\u0627\u0645)",
    "primary_url": "https://t.me/s/army21ye",
    "ok": true,
    "via": "primary",
@@ -783,7 +783,7 @@
   },
   {
    "num": 60,
-   "name": "حساب @CJFCSpox على X",
+   "name": "\u062d\u0633\u0627\u0628 @CJFCSpox \u0639\u0644\u0649 X",
    "primary_url": "https://x.com/CJFCSpox",
    "ok": true,
    "via": "official-api:x-snapshot",
@@ -795,7 +795,7 @@
   },
   {
    "num": 61,
-   "name": "حساب @ERYANIM على X",
+   "name": "\u062d\u0633\u0627\u0628 @ERYANIM \u0639\u0644\u0649 X",
    "primary_url": "https://x.com/ERYANIM",
    "ok": true,
    "via": "official-api:x-snapshot",
@@ -807,7 +807,7 @@
   },
   {
    "num": 14,
-   "name": "قناة العربية — الحساب الرسمي على X",
+   "name": "\u0642\u0646\u0627\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u2014 \u0627\u0644\u062d\u0633\u0627\u0628 \u0627\u0644\u0631\u0633\u0645\u064a \u0639\u0644\u0649 X",
    "primary_url": "https://x.com/AlArabiya",
    "ok": true,
    "via": "official-api:x-snapshot",
@@ -819,7 +819,7 @@
   },
   {
    "num": 42,
-   "name": "Naval News — الحساب الرسمي على X",
+   "name": "Naval News \u2014 \u0627\u0644\u062d\u0633\u0627\u0628 \u0627\u0644\u0631\u0633\u0645\u064a \u0639\u0644\u0649 X",
    "primary_url": "https://x.com/navalnewscom",
    "ok": false,
    "via": null,
@@ -828,29 +828,29 @@
    "content_chars": 0,
    "latest_age_days": null,
    "tls_verification": "verified",
-   "block_reason": "all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: لا منشورات للحساب navalnewscom في x-api-snapshot-2026-12-07.json"
+   "block_reason": "all routes failed: primary: \u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: \u0644\u0627 \u0645\u0646\u0634\u0648\u0631\u0627\u062a \u0644\u0644\u062d\u0633\u0627\u0628 navalnewscom \u0641\u064a x-api-snapshot-2026-12-07.json"
   }
  ],
  "failed_feeds": [
   {
    "num": 1,
-   "name": "UKMTO — الحوادث الأخيرة",
+   "name": "UKMTO \u2014 \u0627\u0644\u062d\u0648\u0627\u062f\u062b \u0627\u0644\u0623\u062e\u064a\u0631\u0629",
    "primary_url": "https://www.ukmto.org/recent-incidents",
    "error": "placeholder items only (1 undated, self-linked)",
-   "block_reason": "all routes failed: primary: placeholder items only (1 undated, self-linked) · curl: placeholder items only (1 undated, self-linked) · curl أعاد محتوى غير مقروء | official-page:jina.ai/ukmto-incidents: derived items without real content (0) · curl: derived items without real content (0) · curl أعاد محتوى غير مقروء | browser: placeholder items only (1 undated, self-linked)",
+   "block_reason": "all routes failed: primary: placeholder items only (1 undated, self-linked) \u00b7 curl: placeholder items only (1 undated, self-linked) \u00b7 curl \u0623\u0639\u0627\u062f \u0645\u062d\u062a\u0648\u0649 \u063a\u064a\u0631 \u0645\u0642\u0631\u0648\u0621 | official-page:jina.ai/ukmto-incidents: derived items without real content (0) \u00b7 curl: derived items without real content (0) \u00b7 curl \u0623\u0639\u0627\u062f \u0645\u062d\u062a\u0648\u0649 \u063a\u064a\u0631 \u0645\u0642\u0631\u0648\u0621 | browser: placeholder items only (1 undated, self-linked)",
    "attempts": [
     {
      "url": "https://www.ukmto.org/recent-incidents",
      "via": "primary",
      "ok": false,
-     "error": "placeholder items only (1 undated, self-linked) · curl: placeholder items only (1 undated, self-linked) · curl أعاد محتوى غير مقروء",
+     "error": "placeholder items only (1 undated, self-linked) \u00b7 curl: placeholder items only (1 undated, self-linked) \u00b7 curl \u0623\u0639\u0627\u062f \u0645\u062d\u062a\u0648\u0649 \u063a\u064a\u0631 \u0645\u0642\u0631\u0648\u0621",
      "tls_verification": "verified"
     },
     {
      "url": "https://r.jina.ai/https://www.ukmto.org/recent-incidents",
      "via": "official-page:jina.ai/ukmto-incidents",
      "ok": false,
-     "error": "derived items without real content (0) · curl: derived items without real content (0) · curl أعاد محتوى غير مقروء",
+     "error": "derived items without real content (0) \u00b7 curl: derived items without real content (0) \u00b7 curl \u0623\u0639\u0627\u062f \u0645\u062d\u062a\u0648\u0649 \u063a\u064a\u0631 \u0645\u0642\u0631\u0648\u0621",
      "tls_verification": "verified"
     },
     {
@@ -866,14 +866,14 @@
    "num": 48,
    "name": "Institute for the Study of War",
    "primary_url": "https://www.understandingwar.org/wp-json/wp/v2/posts?per_page=10",
-   "error": "حجب مصدر — blocked page: Just a moment (HTTP 403)",
-   "block_reason": "all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403)",
+   "error": "\u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 blocked page: Just a moment (HTTP 403)",
+   "block_reason": "all routes failed: primary: \u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 blocked page: Just a moment (HTTP 403)",
    "attempts": [
     {
      "url": "https://www.understandingwar.org/wp-json/wp/v2/posts?per_page=10",
      "via": "primary",
      "ok": false,
-     "error": "حجب مصدر — blocked page: Just a moment (HTTP 403)",
+     "error": "\u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 blocked page: Just a moment (HTTP 403)",
      "tls_verification": "verified"
     }
    ]
@@ -882,60 +882,60 @@
  "failed_attempts": [
   {
    "num": 1,
-   "name": "UKMTO — الحوادث الأخيرة",
+   "name": "UKMTO \u2014 \u0627\u0644\u062d\u0648\u0627\u062f\u062b \u0627\u0644\u0623\u062e\u064a\u0631\u0629",
    "via": null,
    "error": "placeholder items only (1 undated, self-linked)",
-   "block_reason": "all routes failed: primary: placeholder items only (1 undated, self-linked) · curl: placeholder items only (1 undated, self-linked) · curl أعاد محتوى غير مقروء | official-page:jina.ai/ukmto-incidents: derived items without real content (0) · curl: derived items without real content (0) · curl أعاد محتوى غير مقروء | browser: placeholder items only (1 undated, self-linked)"
+   "block_reason": "all routes failed: primary: placeholder items only (1 undated, self-linked) \u00b7 curl: placeholder items only (1 undated, self-linked) \u00b7 curl \u0623\u0639\u0627\u062f \u0645\u062d\u062a\u0648\u0649 \u063a\u064a\u0631 \u0645\u0642\u0631\u0648\u0621 | official-page:jina.ai/ukmto-incidents: derived items without real content (0) \u00b7 curl: derived items without real content (0) \u00b7 curl \u0623\u0639\u0627\u062f \u0645\u062d\u062a\u0648\u0649 \u063a\u064a\u0631 \u0645\u0642\u0631\u0648\u0621 | browser: placeholder items only (1 undated, self-linked)"
   },
   {
    "num": 14,
-   "name": "قناة العربية",
+   "name": "\u0642\u0646\u0627\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629",
    "via": null,
-   "error": "حجب مصدر — رفض الخادم الطلب (HTTP 403)",
-   "block_reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)"
+   "error": "\u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 \u0631\u0641\u0636 \u0627\u0644\u062e\u0627\u062f\u0645 \u0627\u0644\u0637\u0644\u0628 (HTTP 403)",
+   "block_reason": "all routes failed: primary: \u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 \u0631\u0641\u0636 \u0627\u0644\u062e\u0627\u062f\u0645 \u0627\u0644\u0637\u0644\u0628 (HTTP 403)"
   },
   {
    "num": 14,
-   "name": "قناة العربية",
+   "name": "\u0642\u0646\u0627\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629",
    "via": null,
-   "error": "حجب مصدر — رفض الخادم الطلب (HTTP 403)",
-   "block_reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)"
+   "error": "\u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 \u0631\u0641\u0636 \u0627\u0644\u062e\u0627\u062f\u0645 \u0627\u0644\u0637\u0644\u0628 (HTTP 403)",
+   "block_reason": "all routes failed: primary: \u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 \u0631\u0641\u0636 \u0627\u0644\u062e\u0627\u062f\u0645 \u0627\u0644\u0637\u0644\u0628 (HTTP 403)"
   },
   {
    "num": 14,
-   "name": "قناة العربية",
+   "name": "\u0642\u0646\u0627\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629",
    "via": null,
-   "error": "حجب مصدر — رفض الخادم الطلب (HTTP 403)",
-   "block_reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)"
+   "error": "\u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 \u0631\u0641\u0636 \u0627\u0644\u062e\u0627\u062f\u0645 \u0627\u0644\u0637\u0644\u0628 (HTTP 403)",
+   "block_reason": "all routes failed: primary: \u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 \u0631\u0641\u0636 \u0627\u0644\u062e\u0627\u062f\u0645 \u0627\u0644\u0637\u0644\u0628 (HTTP 403)"
   },
   {
    "num": 17,
-   "name": "حساب @bna_en على X",
+   "name": "\u062d\u0633\u0627\u0628 @bna_en \u0639\u0644\u0649 X",
    "via": null,
-   "error": "حجب مصدر — human verification page (HTTP 405)",
-   "block_reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403) | official:bna-en-rss-local: حجب مصدر — human verification page (HTTP 405) | official:bna-en-rss: حجب مصدر — human verification page (HTTP 405)"
+   "error": "\u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 human verification page (HTTP 405)",
+   "block_reason": "all routes failed: primary: \u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 \u0631\u0641\u0636 \u0627\u0644\u062e\u0627\u062f\u0645 \u0627\u0644\u0637\u0644\u0628 (HTTP 403) | official:bna-en-rss-local: \u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 human verification page (HTTP 405) | official:bna-en-rss: \u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 human verification page (HTTP 405)"
   },
   {
    "num": 38,
    "name": "Jerusalem Post",
    "via": null,
-   "error": "placeholder items only (3 undated, self-linked) · curl: placeholder items only (3 undated, self-linked) · curl أعاد محتوى غير مقروء",
-   "block_reason": "all routes failed: primary: placeholder items only (3 undated, self-linked) · curl: placeholder items only (3 undated, self-linked) · curl أعاد محتوى غير مقروء"
+   "error": "placeholder items only (3 undated, self-linked) \u00b7 curl: placeholder items only (3 undated, self-linked) \u00b7 curl \u0623\u0639\u0627\u062f \u0645\u062d\u062a\u0648\u0649 \u063a\u064a\u0631 \u0645\u0642\u0631\u0648\u0621",
+   "block_reason": "all routes failed: primary: placeholder items only (3 undated, self-linked) \u00b7 curl: placeholder items only (3 undated, self-linked) \u00b7 curl \u0623\u0639\u0627\u062f \u0645\u062d\u062a\u0648\u0649 \u063a\u064a\u0631 \u0645\u0642\u0631\u0648\u0621"
   },
   {
    "num": 48,
    "name": "Institute for the Study of War",
    "via": null,
-   "error": "حجب مصدر — blocked page: Just a moment (HTTP 403)",
-   "block_reason": "all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403)"
+   "error": "\u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 blocked page: Just a moment (HTTP 403)",
+   "block_reason": "all routes failed: primary: \u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 blocked page: Just a moment (HTTP 403)"
   },
   {
    "num": 42,
-   "name": "Naval News — الحساب الرسمي على X",
+   "name": "Naval News \u2014 \u0627\u0644\u062d\u0633\u0627\u0628 \u0627\u0644\u0631\u0633\u0645\u064a \u0639\u0644\u0649 X",
    "via": null,
-   "error": "x-snapshot: لا منشورات للحساب navalnewscom في x-api-snapshot-2026-12-07.json",
-   "block_reason": "all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: لا منشورات للحساب navalnewscom في x-api-snapshot-2026-12-07.json"
+   "error": "x-snapshot: \u0644\u0627 \u0645\u0646\u0634\u0648\u0631\u0627\u062a \u0644\u0644\u062d\u0633\u0627\u0628 navalnewscom \u0641\u064a x-api-snapshot-2026-12-07.json",
+   "block_reason": "all routes failed: primary: \u062d\u062c\u0628 \u0645\u0635\u062f\u0631 \u2014 blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: \u0644\u0627 \u0645\u0646\u0634\u0648\u0631\u0627\u062a \u0644\u0644\u062d\u0633\u0627\u0628 navalnewscom \u0641\u064a x-api-snapshot-2026-12-07.json"
   }
  ],
- "written_utc": "2026-12-07T11:38:54Z"
+ "written_utc": "2026-12-07T04:38:00Z"
 }
