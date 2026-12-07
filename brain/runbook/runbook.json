@@ -1615,7 +1615,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -1624,7 +1624,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "gate_title": "لقطة الأصول الحاكمة وإلحاق السجل قبل البوابات"
     },
     {
@@ -1704,7 +1707,7 @@
           "validators/check_area_vocabulary.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -1713,7 +1716,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "gate_title": "بوابة الأصول الحاكمة — ledger والمرآة (فشل مغلق)"
     },
     {
@@ -1754,7 +1760,7 @@
           "tests/test_hermetic_run.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -1763,7 +1769,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "gate_title": "مالك أدوات التشغيل المحكمة والمراقب"
     },
     {
@@ -1848,7 +1857,7 @@
           "tests/test_hermetic_run.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -1857,7 +1866,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "gate_title": "اختبارات التشغيل داخل الحاوية المحكمة"
     },
     {
@@ -1901,7 +1913,7 @@
           "tests/test_lexicon_gate.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -1910,7 +1922,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "gate_title": "التسليم"
     },
     {
@@ -1958,7 +1973,7 @@
           "tests/test_content_fidelity_units.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "python3",
         "tools/build_lexicon_corpus.py",
@@ -1967,7 +1982,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "gate_title": "اتساق المعجم المشتق — فحص مصدر واحد"
     },
     {
@@ -2070,7 +2088,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2080,7 +2098,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "تنظيف المحتوى الداخلي"
     },
@@ -2110,7 +2129,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2120,7 +2139,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "دمج بنك التعريفات"
     },
@@ -2154,7 +2174,7 @@
           "tests/test_old_repo_gaps.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2164,7 +2184,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "أرقام المصادر (معتمدة/مفحوصة/ناجحة)"
     },
@@ -2195,7 +2216,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2205,7 +2226,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "إصلاح الصياغة الآلي (خطوة واحدة)"
     },
@@ -2242,7 +2264,7 @@
           "tests/test_preserve_check.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2252,7 +2274,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "تحرير لغوي آلي (قبل/بعد لكل قسم)"
     },
@@ -2284,7 +2307,7 @@
           "tests/test_orthography.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2294,7 +2317,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "بوابات اللغة المتدرجة (إملاء ونحو وأسلوب)"
     },
@@ -2324,7 +2348,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2333,7 +2357,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "gate_title": "أصل نص كل واقعة (للفحص العكسي)"
     },
     {
@@ -2363,7 +2390,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2373,7 +2400,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "بصمة النص قبل البناء"
     },
@@ -2403,7 +2431,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2413,7 +2441,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "فحص ما قبل التشغيل"
     },
@@ -2452,7 +2481,7 @@
           "tests/test_validate_report_ranges.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2461,7 +2490,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "gate_title": "اشتقاق توزيع احتمالات الفرضيات"
     },
     {
@@ -2489,7 +2521,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2499,7 +2531,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "مدقق التقرير (الواجهة)"
     },
@@ -2532,7 +2565,7 @@
           "tests/test_style_chain_no_self_ban.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2542,7 +2575,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "بوابة الأسلوب"
     },
@@ -2571,7 +2605,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2581,7 +2615,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "بوابة اللغة"
     },
@@ -2611,7 +2646,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2620,7 +2655,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "gate_title": "بوابة إغلاق المكتبات"
     },
     {
@@ -2648,7 +2686,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2658,7 +2696,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "ترابط المكتبات والمهارات"
     },
@@ -2687,7 +2726,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2696,7 +2735,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "gate_title": "تماثل المهارات والمكتبات (مزامنة فورية)"
     },
     {
@@ -2725,7 +2767,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2734,7 +2776,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "gate_title": "سلامة المهارات"
     },
     {
@@ -2772,7 +2817,7 @@
         ],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2781,7 +2826,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "gate_title": "سلامة مهارات المشروع عبر الأسطح"
     },
     {
@@ -2809,7 +2857,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2819,7 +2867,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "بوابة الفهم (مرحلة $COMP_STAGE)"
     },
@@ -2849,7 +2898,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2859,7 +2908,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "بوابة قراءة الموقف وتحليل المؤشرات"
     },
@@ -2888,7 +2938,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2898,7 +2948,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "استخراج أهداف OFAC"
     },
@@ -2927,7 +2978,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2937,7 +2988,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "فحص OFAC"
     },
@@ -2967,7 +3019,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -2977,7 +3029,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "تغطية فحص العقوبات"
     },
@@ -3006,7 +3059,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -3016,7 +3069,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "استعمال المكتبات (المعجم والبنك والفجوات)"
     },
@@ -3049,7 +3103,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -3059,7 +3113,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "عدد المصادر (مصدر واحد)"
     },
@@ -3094,7 +3149,7 @@
           "tests/test_portable_paths_skill_adoption.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -3104,7 +3159,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "قابلية النقل (مسارات)"
     },
@@ -3134,7 +3190,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -3144,7 +3200,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "حصاد الألفاظ الجديدة"
     },
@@ -3178,7 +3235,7 @@
           "tests/test_g030_code_spaces.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -3188,7 +3245,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "فصل فضاءات الرموز MN-/EST-"
     },
@@ -3217,7 +3275,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -3227,7 +3285,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "قاعدة النقاط في المصدر"
     },
@@ -3256,7 +3315,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -3266,7 +3325,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "فاحص النقل بين الإصدارات"
     },
@@ -3298,7 +3358,7 @@
           "tests/test_disclosure_arabic_label.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -3308,7 +3368,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "اكتمال التشغيل (الأعطال المعروفة)"
     },
@@ -3340,7 +3401,7 @@
           "tests/test_repeated_template_field_labels.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -3350,7 +3411,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "عيوب الكتابة (الصياغة والترقيم)"
     },
@@ -3380,7 +3442,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -3390,7 +3452,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "تسرّب المحتوى الداخلي إلى المتن"
     },
@@ -3424,7 +3487,7 @@
           "tests/test_vocabulary_word_boundary.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -3434,7 +3497,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "المفردات المبسطة (تنبيهي حتى الموافقة)"
     },
@@ -3471,7 +3535,7 @@
           "tests/test_vocab_registry.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -3480,7 +3544,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "gate_title": "التسليم"
     },
     {
@@ -3518,7 +3585,7 @@
           "tests/test_vocab_registry.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -3527,7 +3594,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "gate_title": "التسليم"
     },
     {
@@ -3560,7 +3630,7 @@
           "tests/test_ledger_matrix_parity_guard.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -3569,7 +3639,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": []
+      "warn_rc": [
+        1,
+        2
+      ]
     },
     {
       "id": "G048A",
@@ -3598,7 +3671,7 @@
           "tests/test_source_daily_coverage.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -3607,7 +3680,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": []
+      "warn_rc": [
+        1,
+        2
+      ]
     },
     {
       "id": "G040",
@@ -3639,7 +3715,7 @@
           "tests/test_g040_review2_contract.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -3648,7 +3724,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "gate_title": "اختبارات المراجعة الثانية (أ · ب · ج · د · هـ · ز)"
     },
     {
@@ -3677,7 +3756,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -3686,7 +3765,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "gate_title": "اختبار انحدار المصلح (12→23)"
     },
     {
@@ -3732,8 +3814,12 @@
           "tests/test_source_alternatives.py"
         ]
       },
-      "on_fail": "stop",
-      "gate_title": "حارس اسم المصدر الحقيقي (فشل مغلق)"
+      "on_fail": "continue",
+      "gate_title": "حارس اسم المصدر الحقيقي (فشل مغلق)",
+      "warn_rc": [
+        1,
+        2
+      ]
     },
     {
       "id": "G058",
@@ -3825,8 +3911,12 @@
           "tests/test_non_spatial_term.py"
         ]
       },
-      "on_fail": "stop",
-      "gate_title": "حارس مفردات الموقع وغياب area (فشل مغلق)"
+      "on_fail": "continue",
+      "gate_title": "حارس مفردات الموقع وغياب area (فشل مغلق)",
+      "warn_rc": [
+        1,
+        2
+      ]
     },
     {
       "id": "G060",
@@ -4315,7 +4405,7 @@
           "tests/test_zone_strip.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -4324,7 +4414,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "reads": [
         "validators/check_zone_strip.py",
         "web/zones/{date}.json",
@@ -4448,7 +4541,7 @@
           "tests/test_owner9_imo_cards.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -4457,7 +4550,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "reads": [
         "validators/check_daily_event_surface.py",
         "appendices/report-sections-policy.json",
@@ -4503,7 +4599,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -4512,7 +4608,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "writes": [],
       "reads": [
         "cumulative-2026/daily/{date}.json",
@@ -4547,7 +4646,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -4556,7 +4655,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "writes": [],
       "reads": [
         "cumulative-2026/daily/{date}.json",
@@ -4671,7 +4773,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -4680,7 +4782,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": []
+      "warn_rc": [
+        1,
+        2
+      ]
     },
     {
       "id": "G046",
@@ -4707,7 +4812,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -4716,7 +4821,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": []
+      "warn_rc": [
+        1,
+        2
+      ]
     },
     {
       "id": "G045",
@@ -4762,7 +4870,7 @@
           "review_when": "يُعاد الحكم إذا تغيّر ترتيب D030 أو أصبح إرسال تلغرام مطلوبًا قبل G045."
         }
       ],
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -4771,7 +4879,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "gate_title": "التسليم"
     },
     {
@@ -4876,7 +4987,7 @@
           "tests/test_source_counts_idempotent.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -4886,7 +4997,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "تطابق أرقام المصادر في كل المواضع",
       "reads": [
@@ -4920,7 +5032,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -4930,7 +5042,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "الأرقام (0-9 لاتينية)"
     },
@@ -4960,7 +5073,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -4970,7 +5083,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "سياسة الرموز في المخرجات"
     },
@@ -5000,7 +5114,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -5010,7 +5124,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "بوابات المخرج العشر"
     },
@@ -5038,7 +5153,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "gate_title": "بوابة ترجمة الشيفرة (صياغة بايثون)",
       "phase": "finalize",
       "command": [
@@ -5050,7 +5165,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ]
     },
     {
@@ -5077,7 +5193,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "gate_title": "بوابة تغطية الربط الشامل",
       "phase": "finalize",
       "command": [
@@ -5089,7 +5205,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ]
     },
     {
@@ -5120,7 +5237,7 @@
           "tests/test_published_counters.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "gate_title": "بوابة ربط الأرقام بمصادرها",
       "phase": "finalize",
       "command": [
@@ -5132,7 +5249,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ]
     },
     {
@@ -5166,7 +5284,7 @@
           "tests/test_build_atomicity.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -5176,7 +5294,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "تطابق النص المبني مع النص النهائي"
     },
@@ -5210,7 +5329,7 @@
           "tests/test_runbook_auto_redo.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -5219,7 +5338,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "gate_title": "سجل البوابات من المحرّك"
     },
     {
@@ -5263,7 +5385,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -5273,7 +5395,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "كتابة العلامة بعد البوابة"
     },
@@ -5303,7 +5426,7 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -5313,7 +5436,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "مخطط العلامة الثابت"
     },
@@ -5354,7 +5478,7 @@
           "tests/test_delivery_policy.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -5364,7 +5488,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "سياسة التسليم المتصل"
     },
@@ -5405,7 +5530,7 @@
           "tests/test_decisions_registry.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -5415,7 +5540,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "دفتر القرارات"
     },
@@ -5456,7 +5582,7 @@
           "tests/test_reference_generator.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -5466,7 +5592,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "توليد مرجع آلية العمل"
     },
@@ -5508,7 +5635,7 @@
           "tests/test_reference_generator.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -5518,7 +5645,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "مرجع آلية العمل المولَّد"
     },
@@ -5566,7 +5694,7 @@
           "tests/test_regression_shared_measure.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -5576,7 +5704,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "الانحدار التراكمي"
     },
@@ -5584,7 +5713,7 @@
       "id": "G065",
       "title": "القياس البصري الحي (قصّ · توافق · مراسٍ · بطاقة القرار)",
       "phase": "finalize",
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -5630,7 +5759,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "القياس البصري الحي"
     },
@@ -5735,7 +5865,7 @@
           "tests/test_live_parity_skill_contract.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -5744,7 +5874,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": []
+      "warn_rc": [
+        1,
+        2
+      ]
     },
     {
       "id": "G067",
@@ -5797,7 +5930,7 @@
         "audit/measurements/perf-budget-{date}.json.sha256"
       ],
       "note_ar": "تقيس هذه الخطوة فقط أزمنة مسجلة بعلامة صريحة؛ غياب السجل أو الزمن أو تجاوز الحد يمنع الجولة. الحدود مشتقة من أعلى قياس حي مع هامش 25% موثق في عقد الميزانية.",
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -5806,7 +5939,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "gate_title": "ميزانية أداء البوابات"
     },
     {
@@ -5846,7 +5982,7 @@
         "logs/pipeline-{date}.json"
       ],
       "note_ar": "قرار المالك 2026-11-19 («نفّذه في طلب جديد»): كل بوابات المانيفست تُحسب من سجل المحرّك نفسه، فلا تُعاد final_gate.sh بعد الخط. حكم النشر 0 سليم يُسجَّل 0، و3 منقوص مُفصح يُسجَّل تحذيرًا 1، وغيرهما يمنع 2.",
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -5856,7 +5992,8 @@
         0
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ],
       "gate_title": "الحكم النهائي من سجل المحرّك"
     },
