@@ -114,18 +114,34 @@ def send_barrier() -> None:
         check("حاجز الإرسال موجود", False)
         return
     env = {"TELEGRAM_BOT_TOKEN": "0000000000:" + "D" * 35, "TELEGRAM_DISABLED": "0"}
+    # 2026-12-07: سجل الإرسال يُوجَّه إلى مجلد مؤقت (SEND_LOG كما في test_three_root_causes_20261107)
+    # فلا تُلحق الحالات المرفوضة أسطرًا بـ logs/telegram-sends.jsonl الحقيقي. الأداة نفسها لم تتغير.
+    wrap = ("import importlib.util, sys; from pathlib import Path; "
+            "s = importlib.util.spec_from_file_location('telegram_send_barrier', sys.argv[1]); "
+            "m = importlib.util.module_from_spec(s); s.loader.exec_module(m); "
+            "m.SEND_LOG = Path(sys.argv[2]); sys.exit(m.main(sys.argv[3:]))")
+    real_log = B / "logs" / "telegram-sends.jsonl"
+    real_before = real_log.read_bytes() if real_log.exists() else None
     with tempfile.TemporaryDirectory() as td:
         f = Path(td) / "digest.html"
         f.write_text("<html>اختبار</html>", encoding="utf-8")
+        log = Path(td) / "telegram-sends.jsonl"
+
+        def send(args: list[str], e: dict) -> int:
+            return run([sys.executable, "-c", wrap, str(tool), str(log), *args], env=e)
+
         check("حاجز الإرسال: إرسال يدوي بلا تفويض = رفض",
-              run([sys.executable, str(tool), "--file", str(f), "--date", "2026-10-24"], env=env) == 3)
+              send(["--file", str(f), "--date", "2026-10-24"], env) == 3)
         check("حاجز الإرسال: تاريخ ليس تاريخ اليوم = رفض",
-              run([sys.executable, str(tool), "--file", str(f), "--date", "2026-10-30", "--daily-report"],
-                  env=env) == 3)
+              send(["--file", str(f), "--date", "2026-10-30", "--daily-report"], env) == 3)
         env2 = dict(env, TELEGRAM_DISABLED="1")
         check("حاجز الإرسال: مفتاح الإيقاف = رفض",
-              run([sys.executable, str(tool), "--file", str(f), "--date", "2026-10-24", "--daily-report"],
-                  env=env2) == 3)
+              send(["--file", str(f), "--date", "2026-10-24", "--daily-report"], env2) == 3)
+        lines = log.read_text(encoding="utf-8").splitlines() if log.exists() else []
+        check("حاجز الإرسال: الرفض الثلاثي مسجّل في السجل المؤقت",
+              len(lines) == 3 and all(json.loads(x).get("decision") == "refused" for x in lines))
+    real_after = real_log.read_bytes() if real_log.exists() else None
+    check("حاجز الإرسال: سجل الإرسال الحقيقي لم يتغير", real_before == real_after)
 
 
 def code_tracking() -> None:
