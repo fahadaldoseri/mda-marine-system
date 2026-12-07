@@ -1181,7 +1181,7 @@
       "ok_rc": [
         0
       ],
-      "on_fail": "stop",
+      "on_fail": "continue",
       "links": {
         "rules": [
           "ف4 — شريط نسب القطاعات"
@@ -1212,7 +1212,10 @@
         "writes": [
           "web/zones/{date}.json"
         ]
-      }
+      },
+      "warn_rc": [
+        2
+      ]
     },
     {
       "id": "W020",
