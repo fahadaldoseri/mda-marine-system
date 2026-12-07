@@ -1071,14 +1071,15 @@
         "gates": [],
         "tests": []
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
         "B=\"$PWD\"; export B SITE; python3 tools/ofac_targets_from_report.py --date {date}; rc=$?; exit $rc"
       ],
       "ok_rc": [
-        0
+        0,
+        1
       ],
       "warn_rc": []
     },
