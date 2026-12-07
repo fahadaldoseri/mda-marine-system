@@ -268,6 +268,9 @@ def prior_ok(m, ledger, idx):
         if s.get("optional"):
             continue
         e = ledger.get(s["id"])
+        # on_fail=continue steps are allowed to be incomplete for dependents
+        if s.get("on_fail") == "continue":
+            continue
         if not entry_allows_progress(s, e):
             return s["id"]
     return None
