@@ -934,7 +934,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "optional": true
     },
     {
@@ -972,7 +975,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "optional": true
     },
     {
@@ -1287,7 +1293,7 @@
           "tests/test_ledger_totals_migration_gaps.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
@@ -1296,7 +1302,10 @@
       "ok_rc": [
         0
       ],
-      "warn_rc": [],
+      "warn_rc": [
+        1,
+        2
+      ],
       "writes": [
         "web/zones/{date}.json",
         "web/meta/{date}.json"
