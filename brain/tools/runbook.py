@@ -690,7 +690,7 @@ def blocked_by(s: dict, date: str, root, poisoned: dict) -> str | None:
 
 def prior_ok_collect(m, ledger, idx, recorded: set[str]):
     for s in m["steps"][:idx]:
-        if s.get("optional") or s["id"] in recorded:
+        if s.get("optional") or s["id"] in recorded or s.get("on_fail") == "continue":
             continue
         if not entry_allows_progress(s, ledger.get(s["id"])):
             return s["id"]
