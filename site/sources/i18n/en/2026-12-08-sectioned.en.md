@@ -49,21 +49,21 @@ Today's file shows no new official figure for the number of ships transiting dur
 - Any official report on the mine accounts in the Strait of Hormuz is being followed.
 - Developments concerning the disabling of the Angolan tanker are being followed.
 ## Background
-- UKMTO issued warning 234-26 on 06/12/2026.
+- UKMTO issued on 06/12/2026 warning 234-26.
 - U.S. Central Command announced on 06/12/2026 the disabling of an Angolan tanker.
 - The International Maritime Organization (IMO) record shows 151 confirmed incidents as of 03/12/2026.
 ## Sources and References Status
 49 of 49 feeds were checked.
 
-The total of readable items reached 1623 items.
+The total of readable items reached 1537 items.
 
-2 of 49 feeds were unavailable.
+10 of 49 feeds were unavailable.
 
 Manual reference was recorded for sources 3, 4, 13, 20, 27, 28, 29, 33, 34, 39, 52, 58, 62 — total 13.
 
 Stale sources were marked according to the 14-day limit: 32, 49 — total 2; they were not relied upon alone to establish a new incident.
 
-Unavailability of source paths 1, 14, 17, 38, 48, 42 was recorded in subsidiary attempts, while the overall feed status remained successful via the approved alternative paths.
+Unavailability of source paths 1, 14, 17, 38, 48, 15, 18, 56, 57, 60, 61, 42 was recorded in subsidiary attempts, while the overall feed status remained successful via the approved alternative paths.
 
 No empty feed, and no entry is hidden from the reader.
 ## Sources and References

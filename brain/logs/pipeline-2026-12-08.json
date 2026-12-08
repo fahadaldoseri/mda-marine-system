@@ -1,0 +1,143 @@
+{
+  "created_by": "mark_components",
+  "created_reason": "bootstrap قبل اشتقاق أول مكوّن في خط اليوم",
+  "date": "2026-12-08",
+  "feeds": {
+    "browser_only": [],
+    "checked": 49,
+    "derived_from": "feeds/feeds-2026-12-08.status.json",
+    "empty": [],
+    "fail_ratio": 0.204,
+    "failed": 10,
+    "failed_feeds": [
+      {
+        "block_reason": "all routes failed: primary: placeholder items only (1 undated, self-linked) · curl: placeholder items only (1 undated, self-linked) · curl أعاد محتوى غير مقروء | official-page:jina.ai/ukmto-incidents: derived items without real content (0) · curl: derived items without real content (0) · curl أعاد محتوى غير مقروء | browser: placeholder items only (1 undated, self-linked)",
+        "error": "placeholder items only (1 undated, self-linked)",
+        "name": "UKMTO — الحوادث الأخيرة",
+        "num": 1
+      },
+      {
+        "block_reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)",
+        "error": "حجب مصدر — رفض الخادم الطلب (HTTP 403)",
+        "name": "قناة العربية",
+        "num": 14
+      },
+      {
+        "block_reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403) | official:bna-en-rss-local: حجب مصدر — human verification page (HTTP 405) | official:bna-en-rss: حجب مصدر — human verification page (HTTP 405)",
+        "error": "حجب مصدر — human verification page (HTTP 405)",
+        "name": "حساب @bna_en على X",
+        "num": 17
+      },
+      {
+        "block_reason": "all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403)",
+        "error": "حجب مصدر — blocked page: Just a moment (HTTP 403)",
+        "name": "Institute for the Study of War",
+        "num": 48
+      },
+      {
+        "block_reason": "all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: أحدث لقطة أقدم من 24 ساعة",
+        "error": "x-snapshot: أحدث لقطة أقدم من 24 ساعة",
+        "name": "حساب @UK_MTO على X",
+        "num": 15
+      },
+      {
+        "block_reason": "all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official:mofa-bh-news-ar: حجب مصدر — human verification page (HTTP 405) | official-api:x-snapshot: x-snapshot: أحدث لقطة أقدم من 24 ساعة",
+        "error": "x-snapshot: أحدث لقطة أقدم من 24 ساعة",
+        "name": "حساب @bahdiplomatic على X",
+        "num": 18
+      },
+      {
+        "block_reason": "all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: أحدث لقطة أقدم من 24 ساعة",
+        "error": "x-snapshot: أحدث لقطة أقدم من 24 ساعة",
+        "name": "حساب @YemenResistanc1 على X",
+        "num": 56
+      },
+      {
+        "block_reason": "all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: أحدث لقطة أقدم من 24 ساعة",
+        "error": "x-snapshot: أحدث لقطة أقدم من 24 ساعة",
+        "name": "حساب @spokespersonyem على X",
+        "num": 57
+      },
+      {
+        "block_reason": "all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: أحدث لقطة أقدم من 24 ساعة",
+        "error": "x-snapshot: أحدث لقطة أقدم من 24 ساعة",
+        "name": "حساب @CJFCSpox على X",
+        "num": 60
+      },
+      {
+        "block_reason": "all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: أحدث لقطة أقدم من 24 ساعة",
+        "error": "x-snapshot: أحدث لقطة أقدم من 24 ساعة",
+        "name": "حساب @ERYANIM على X",
+        "num": 61
+      }
+    ],
+    "note": "مصدر نجح على مسار وفشل على آخر لا يُحسب متعذّرًا (عطل ك-137)",
+    "ok": 39,
+    "stale": [
+      32,
+      49
+    ],
+    "status": "failed"
+  },
+  "finished_utc": "2026-12-08T05:34:49Z",
+  "gate_finished_utc": "",
+  "gate_note": "علامة مرحلة الخط اليومي — بوابة التسليم لم تُشغَّل بعد.",
+  "gate_state": "not_run",
+  "language": {
+    "banned_terms": 0,
+    "edit_pass": null,
+    "long_sentences": 3,
+    "orthography_errors": 0,
+    "waw_pct": 2.6,
+    "waw_runs3": 0
+  },
+  "ledger_merge": {
+    "added_this_run_count": 3,
+    "derived_from": "cumulative-2026/daily/2026-12-08.json",
+    "merged_before_marker": true,
+    "note": "دُمج ملف اليوم في الدفتر الجامع (3 واقعة)",
+    "status": "ok"
+  },
+  "ofac": {
+    "derived_from": "watchlist/ofac-targets.txt + archive/ofac-screen-latest.json",
+    "list": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+    "matches": [],
+    "note": "فُحص 14 مستهدفًا — الحالة: ok",
+    "results_file": "archive/ofac-screen-latest.json",
+    "status": "ok",
+    "targets": 14
+  },
+  "originals": {
+    "derived_from": "archive/originals/2026-12-08/",
+    "empty_shell": 0,
+    "failed": 0,
+    "healthy": 3,
+    "manifest": "archive/originals/2026-12-08/manifest.json",
+    "note": "حُفظت الأصول في archive/originals/2026-12-08",
+    "status": "ok"
+  },
+  "overall": "failed",
+  "pipeline_version": 4,
+  "report_present_at_pipeline_end": true,
+  "schema_version": 1,
+  "sources": {
+    "approved": 62,
+    "checked": 49,
+    "failed": 10,
+    "failed_names": [
+      "UKMTO — الحوادث الأخيرة",
+      "قناة العربية",
+      "حساب @bna_en على X",
+      "Institute for the Study of War",
+      "حساب @UK_MTO على X",
+      "حساب @bahdiplomatic على X",
+      "حساب @YemenResistanc1 على X",
+      "حساب @spokespersonyem على X",
+      "حساب @CJFCSpox على X",
+      "حساب @ERYANIM على X"
+    ],
+    "ok": 39,
+    "status_file": "feeds/feeds-2026-12-08.status.json"
+  },
+  "written_stage": "pipeline"
+}

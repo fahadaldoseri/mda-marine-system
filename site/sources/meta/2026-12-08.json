@@ -1,0 +1,378 @@
+{
+ "title": "التقرير اليومي لأمن الملاحة",
+ "subtitle": "مركز الوعي بالمجال البحري — مملكة البحرين",
+ "date_label": "08/12/2026",
+ "headline": "أصدر UKMTO في 07/12/2026 التحذيرين 236-26 و237-26 عن إصابة ناقلتين بمقذوف في مضيق هرمز، وأعلنت CENTCOM تعطيل ناقلة أنغولية.",
+ "lede": "المستوى العام متوسط. ويظل مضيق هرمز وخليج عُمان والخليج العربي أعلى القطاعات عند مستوى متوسط.",
+ "window": "خلال 24 ساعة السابقة (UTC)",
+ "version": "و ب 08/12/26",
+ "generated_label": "2026-12-08T04:00:00Z",
+ "threat_level": "متوسط",
+ "sources_checked": 49,
+ "sources_cited": 3,
+ "description": "مركز الوعي البحري — مملكة البحرين · 08/12/2026 · فترة التقرير: 070400Z–080400Z DEC 26",
+ "notice": "نسخة ويب من التقرير اليومي. المصادر المعتمدة 62 مصدرًا؛ 49 مرصودة آليًا، 39 ناجحة، 10 متعذّر، و13 يُفحص يدويًا.",
+ "footer_note": "يعرض سجل المنظمة البحرية الدولية (IMO) 151 حادثة مؤكدة حتى 03/12/2026.",
+ "classification": "عام",
+ "ledger_url": "/data/ledger/2026-12-08.json",
+ "report_schema_version": "2.1",
+ "event_count": 3,
+ "report_path": "/reports/2026-12-08-sectioned.md",
+ "threat_level_en": "High",
+ "sectors": {
+  "hormuz_oman_gulf": "High",
+  "bab_redsea": "Medium",
+  "arabian_sea": "Low",
+  "horn_africa": "Medium",
+  "indian_ocean": "Low"
+ },
+ "threat_zone_levels": {
+  "Z1": "متوسط",
+  "Z2": "منخفض",
+  "Z3": "منخفض",
+  "Z4": "منخفض",
+  "Z5": "منخفض"
+ },
+ "threat_zones": {
+  "overall": "متوسط",
+  "rank": 2,
+  "top_zone": "مضيق هرمز وخليج عُمان والخليج العربي",
+  "window": "خلال 24 ساعة السابقة",
+  "counter": {
+   "total": 3,
+   "qualifying": 0,
+   "confirmed": 0,
+   "probable": 0,
+   "unconfirmed_qualifying": 0,
+   "unconfirmed_total": 3,
+   "excluded": 3,
+   "nonspatial": 0
+  },
+  "zones": [
+   {
+    "id": "Z1",
+    "name": "مضيق هرمز وخليج عُمان والخليج العربي",
+    "level": "متوسط",
+    "rank": 2,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": true
+   },
+   {
+    "id": "Z2",
+    "name": "باب المندب والبحر الأحمر",
+    "level": "منخفض",
+    "rank": 1,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": false
+   },
+   {
+    "id": "Z3",
+    "name": "بحر العرب",
+    "level": "منخفض",
+    "rank": 1,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": false
+   },
+   {
+    "id": "Z4",
+    "name": "القرن الأفريقي",
+    "level": "منخفض",
+    "rank": 1,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": false
+   },
+   {
+    "id": "Z5",
+    "name": "المحيط الهندي",
+    "level": "منخفض",
+    "rank": 1,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": false
+   }
+  ]
+ },
+ "decision_card": {
+  "risk": "متوسط",
+  "risk_kind": "med",
+  "risk_ref": "بطاقة الترويسة: مستوى التهديد"
+ },
+ "map": {
+  "points": [],
+  "points_note": "",
+  "points_stats": {
+   "events": 0,
+   "with_area": 0,
+   "drawn": 0,
+   "exact": 0,
+   "approximate": 0,
+   "off_map": 0,
+   "excluded": 0,
+   "confirmed": 0,
+   "probable": 0,
+   "unconfirmed": 0,
+   "not_qualifying": 0,
+   "status_unknown": 0
+  }
+ },
+ "sources_approved": 62,
+ "sources_ok": 39,
+ "sources_failed": 10,
+ "sources_manual_reference": [
+  3,
+  4,
+  13,
+  20,
+  27,
+  28,
+  29,
+  33,
+  34,
+  39,
+  52,
+  58,
+  62
+ ],
+ "sources_manual_reference_count": 13,
+ "sources_line": "المصادر: 62 معتمدة = 49 بالمسار الآلي + 13 بالمرجعية اليدوية. الفحص: 39 ناجحة. 10 متعذّر: UKMTO — الحوادث الأخيرة — تغذية معطوبة · قناة العربية — حجب المصدر · @bna_en — حجب المصدر · Institute for the Study of War — حجب المصدر · @UK_MTO — حجب المصدر · @YemenResistanc1 — حجب المصدر · @spokespersonyem — حجب المصدر · @CJFCSpox — حجب المصدر · @ERYANIM — حجب المصدر · @bahdiplomatic — حجب المصدر. المرجعية اليدوية: 13 يُفحص يدويًا.",
+ "glossary": {
+  "UKMTO": "عمليات التجارة البحرية البريطانية (United Kingdom Maritime Trade Operations): قدرة تابعة للبحرية الملكية تتلقى بلاغات السفن وتصدر التحذيرات والتنبيهات في المنطقة.",
+  "CENTCOM": "القيادة المركزية الأمريكية: تغطي الشرق الأوسط وآسيا الوسطى.",
+  "الواقعة": "بلاغ أمني لم يثبت كونه هجومًا بعد.",
+  "IMO": "المنظمة البحرية الدولية: المرجع الرسمي لسجل الحوادث."
+ },
+ "hero_kpis": [
+  {
+   "id": "ukmto-reports",
+   "row": 1,
+   "title": "بلاغات UKMTO المرصودة",
+   "title_en": "Monitored UKMTO reports",
+   "tag": "Z1",
+   "tag_en": "Z1",
+   "source": "سجل الوقائع الرسمي UKMTO",
+   "value": "2",
+   "detail": "سجلات فريدة مصدرها UKMTO في سجل اليوم: 2",
+   "label": "بلاغات UKMTO المرصودة",
+   "note": "سجلات فريدة مصدرها UKMTO في سجل اليوم: 2؛ آخر تحديث المصدر: 08/12/2026.",
+   "accent": "ok",
+   "cumulative": "255",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "qualifying-incidents",
+   "row": 1,
+   "title": "وقائع مستوفية لمعيار الاحتساب",
+   "title_en": "Incidents meeting the counting criterion",
+   "tag": "",
+   "tag_en": "",
+   "source": "web/zones/{date}.json · counter",
+   "value": "0",
+   "detail": "0 مؤكدة + 0 مرجّحة + 0 غير مؤكدة مؤهلة",
+   "label": "وقائع مستوفية لمعيار الاحتساب",
+   "note": "0 مؤكدة + 0 مرجّحة + 0 غير مؤكدة مؤهلة؛ آخر تحديث المصدر: 08/12/2026.",
+   "accent": "ok"
+  },
+  {
+   "id": "unconfirmed-narratives",
+   "row": 1,
+   "title": "روايات لم تتأكد",
+   "title_en": "Unconfirmed accounts",
+   "tag": "التأهل للمعيار لا يعني الإثبات",
+   "tag_en": "Meeting the counting criterion does not establish confirmation",
+   "source": "سجل الوقائع الرسمي · روايات لم تثبت",
+   "value": "0",
+   "detail": "0 روايات في سجل اليوم · لم تثبت أيٌّ منها",
+   "label": "روايات لم تتأكد",
+   "note": "0 روايات في سجل اليوم · لم تثبت أيٌّ منها؛ آخر تحديث المصدر: 07/12/2026.",
+   "accent": "warn",
+   "cumulative": "45",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "proven-zones",
+   "row": 1,
+   "title": "وقائع مثبتة",
+   "title_en": "Confirmed incidents",
+   "tag": "Z2 · Z3 · Z4",
+   "tag_en": "Z2 · Z3 · Z4",
+   "source": "web/zones/{date}.json · Z2–Z4",
+   "value": "0",
+   "detail": "لا توجد وقائع مثبتة في هذه القطاعات خلال فترة التقرير",
+   "label": "وقائع مثبتة",
+   "note": "0 وقائع مثبتة في Z2 · Z3 · Z4 خلال فترة التقرير؛ آخر تحديث المصدر: 08/12/2026.",
+   "accent": "info"
+  },
+  {
+   "id": "imo-confirmed-incidents",
+   "row": 2,
+   "title": "سجل الحوادث المؤكدة من IMO",
+   "title_en": "IMO confirmed incidents log",
+   "tag": "بطاقة دائمة",
+   "tag_en": "Permanent card",
+   "source": "appendices/imo-incidents.json + https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+   "value": "0",
+   "detail": "لا زيادة بين التحديثين؛ الإجمالي 154 حادثة مؤكدة حتى 07/12/2026",
+   "label": "سجل الحوادث المؤكدة من IMO",
+   "note": "لا زيادة بين التحديثين؛ الإجمالي 154 حادثة مؤكدة حتى 07/12/2026؛ آخر تحديث المصدر: 07/12/2026.",
+   "accent": "info",
+   "cumulative": "154",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "imo-seafarer-deaths",
+   "row": 2,
+   "title": "أعداد الوفيات من IMO",
+   "title_en": "Seafarer deaths recorded by IMO",
+   "tag": "بطاقة دائمة",
+   "tag_en": "Permanent card",
+   "source": "appendices/imo-incidents.json + https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+   "value": "0",
+   "detail": "لا زيادة بين التحديثين؛ الإجمالي 26 وفاة بحّار مؤكدة حتى 07/12/2026",
+   "label": "أعداد الوفيات من IMO",
+   "note": "لا زيادة بين التحديثين؛ الإجمالي 26 وفاة بحّار مؤكدة حتى 07/12/2026؛ آخر تحديث المصدر: 07/12/2026.",
+   "accent": "info",
+   "cumulative": "26",
+   "updated": "2026-12-07"
+  }
+ ],
+ "hero_risk_patterns": [
+  "هجوم",
+  "حريق",
+  "ألغام"
+ ],
+ "official_cards": [
+  {
+   "id": "imo-seafarer-deaths",
+   "title": "أعداد الوفيات من IMO",
+   "title_en": "IMO seafarer fatalities",
+   "basis": "رسمي — قائمة IMO للوقائع المؤكدة",
+   "basis_en": "Official — IMO confirmed incidents list",
+   "source_label": "appendices/imo-incidents.json + https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+   "source_label_en": "IMO — confirmed incidents list",
+   "layers": {
+    "daily": {
+     "label": "عدد اليوم",
+     "label_en": "Today",
+     "state": "shown",
+     "value": "0",
+     "value_en": "0",
+     "source": "قائمة IMO الرسمية؛ الفرق بين القراءة الحالية والسابقة = 0",
+     "source_en": "Official IMO list; difference from the previous reading = 0"
+    },
+    "cumulative": {
+     "label": "المجموع منذ 28 فبراير 2026",
+     "label_en": "Total since 28 February 2026",
+     "value": "26",
+     "value_en": "26",
+     "source": "IMO — 26 وفاة بحّار مؤكدة حتى 07/12/2026",
+     "source_en": "IMO — 26 confirmed seafarer deaths as at 07/12/2026"
+    },
+    "updated": {
+     "label": "آخر تحديث للمصدر",
+     "label_en": "Source last updated",
+     "value": "07/12/2026",
+     "value_en": "07/12/2026",
+     "source": "القائمة الرسمية بتاريخ بيانات 07/12/2026",
+     "source_en": "Official list as at 07/12/2026"
+    }
+   },
+   "source_url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+  },
+  {
+   "id": "imo-transit-september-2026",
+   "title": "العبور اليومي عبر مضيق هرمز",
+   "title_en": "Daily transits through the Strait of Hormuz",
+   "basis": "رسمي — بيانات IMO الشهرية للعبور",
+   "basis_en": "Official — IMO monthly transit data",
+   "source_label": "IMO — بيانات العبور الرسمية",
+   "source_label_en": "IMO — official transit data",
+   "badges": [
+    "آخر تحديث سبتمبر 2026"
+   ],
+   "badges_en": [
+    "Last updated September 2026"
+   ],
+   "constraint": "أوقفت المنظمة تجميع بيانات العبور اليومية",
+   "constraint_en": "IMO no longer compiles data on daily ship transits",
+   "layers": {
+    "daily": {
+     "label": "عدد اليوم",
+     "label_en": "Today",
+     "state": "no_coverage",
+     "value": "لا تغطية",
+     "value_en": "No coverage",
+     "source": "لا قراءة رسمية ليوم 31 أكتوبر 2026",
+     "source_en": "No official reading for 31 October 2026"
+    },
+    "cumulative": {
+     "label": "المجموع منذ 28 فبراير 2026",
+     "label_en": "Total since 28 February 2026",
+     "state": "no_coverage",
+     "value": "لا تغطية",
+     "value_en": "No coverage",
+     "source": "المنظمة أوقفت تجميع البيانات اليومية؛ لا يُحسب مجموع تراكمي",
+     "source_en": "IMO stopped compiling daily data; no cumulative total is calculated"
+    },
+    "updated": {
+     "label": "آخر تحديث للمصدر",
+     "label_en": "Source last updated",
+     "value": "سبتمبر 2026",
+     "value_en": "September 2026",
+     "source": "الرسم الرسمي المتاح لشهر سبتمبر 2026",
+     "source_en": "Official chart available for September 2026"
+    }
+   },
+   "period": "سبتمبر 2026",
+   "period_en": "September 2026",
+   "average": "15.6",
+   "average_en": "15.6",
+   "high": "25.8 (23 سبتمبر)",
+   "high_en": "25.8 (23 September)",
+   "low": "8.0 (3 سبتمبر)",
+   "low_en": "8.0 (3 September)"
+  },
+  {
+   "id": "imo-confirmed-incidents",
+   "title": "سجل الحوادث المؤكدة من IMO",
+   "title_en": "IMO confirmed incidents log",
+   "basis": "رسمي — قائمة IMO للحوادث المؤكدة على سفن تجارية",
+   "basis_en": "Official — IMO confirmed incidents on commercial ships",
+   "source_label": "appendices/imo-incidents.json + https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+   "source_label_en": "IMO — confirmed incidents log",
+   "layers": {
+    "daily": {
+     "label": "عدد اليوم",
+     "value": "0",
+     "source": "قائمة IMO الرسمية؛ الفرق بين القراءة الحالية والسابقة = 0",
+     "state": "shown",
+     "value_en": "0",
+     "source_en": "Official IMO list; difference from the previous reading = 0"
+    },
+    "cumulative": {
+     "label": "المجموع منذ 28 فبراير 2026",
+     "value": "154",
+     "source": "IMO — 154 حادثة مؤكدة حتى 07/12/2026",
+     "value_en": "154",
+     "source_en": "IMO — 154 confirmed incidents as at 07/12/2026"
+    },
+    "updated": {
+     "label": "آخر تحديث للمصدر",
+     "value": "07/12/2026",
+     "source": "القائمة الرسمية بتاريخ بيانات 07/12/2026",
+     "value_en": "07/12/2026",
+     "source_en": "Official list as at 07/12/2026"
+    }
+   },
+   "source_url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+  }
+ ]
+}

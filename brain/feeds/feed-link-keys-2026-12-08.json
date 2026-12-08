@@ -1,0 +1,1347 @@
+{
+ "date": "2026-12-08",
+ "tool": "tools/feed_link_keys.py",
+ "rule": "مفاتيح حرفية من نص المادة فقط؛ لا تثبت واقعة ولا تُغني عن مقتطف الأصل، ولا تغيّر عدًّا ولا عتبة.",
+ "totals": {
+  "items": 1475,
+  "dated": 1294,
+  "own_link": 1306,
+  "ukmto": 1,
+  "jmic": 0,
+  "imo": 0,
+  "vessel": 1,
+  "zones": 91
+ },
+ "cross_source_groups": [],
+ "groups": {
+  "UKMTO:236-26": [
+   {
+    "num": 2,
+    "name": "UKMTO — التحذيرات 2026",
+    "title": "07/12/2026 Attack:UKMTO WARNING 236-26 - ATTACK Incident Date: 07 Dec 2026 Incident Time:...",
+    "date": "",
+    "link": "https://www.ukmto.org/recent-incidents#ffcea350-6769-433f-ba40-ba836078a74a",
+    "zones": []
+   }
+  ],
+  "VESSEL:FOGAS": [
+   {
+    "num": 6,
+    "name": "straits.live",
+    "title": "U.S. Military Disables Angola-Flagged Tanker M/T Fogas in Gulf of Oman: who 9 outlets blamed",
+    "date": "2026-12-07",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM2NMYkVFenhVVl96eHhnX0FfSVo0SmhQcG1WcVptYTJ2NjE2UXRQLVVnVVoxdndNLUhSdTZYRWZxN2V4eV9Ybi1FMUtDRG1sSVRVQnk4RTN6UXh5c2xJQ2ZZb3lkci1KNFRlNlIxQzFYSnRsWXdvdFZTb1FJM05nZ2cwVWV0bkw2WmRoZmYxblNybGt6TG96RnNITU5hU3BCYzczcXdVSDlzTVNGNDJIMnpTM3JyVmVpbW1YN0Zac2VFRlIyZjhBN0JCWGZqR0k2NUdEWVI4U3I?oc=5",
+    "zones": [
+     "Z1"
+    ]
+   }
+  ]
+ },
+ "zone_items": [
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Two tankers struck in Strait of Hormuz, one catches fire",
+   "date": "2026-12-08",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaEUyR0g4QlE0cFBWYlBWMXp1d1pGRHdzc3pneWx2V2VpYkhtTFZRWGgtMzhjVFE1NVdBZEdZbHdzMHpiZUFWdXctOVRxdy1zdG9hTzBlQXpsb01jeTI0NXhFLTYzVG12eFh3V1AzMmhSdVM5Q2NpOWFCNHBBLTdEOHZtd3EtNVVDVEJiaWtMekFCdjU0NUFjTmc0VHhzZnV1cDhUZ0F0YU1vdVlDYnFDUWVySTFDLWl1bmxZcWdXeU0xYUt2d0Z4SWIyRGhtNC1XUzRTdWZn?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Qatari LNG Tanker Caught Fire in Strait of Hormuz After Attack",
+   "date": "2026-12-08",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMy1UcE9uRkdHOTIyLU15eW9WVS1iOHFfSTZWdjZ3QWRKUkdtMEdPTVdwUEk4WDMzdl9qUzR1eERjeFg3eHV3d3VJVWFaVXJUZ09wU3RDaHhUVGJwYWtRMFpUYk1UQkhZZk5FSXNhWHhlRG8zQUdjQzdsZGdndlFEZkI2TUphWDlRYkdhTy1UNWJTZzBVZ3RCenZ1R3lsb1Y3UldfUlllNnlfTFdka3pQNVEzdw?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Iran: 3 oil tankers struck mines in Strait of Hormuz",
+   "date": "2026-12-08",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYzVFZUNvZGtheGRVU0hPRGgzOHJpbHplSmpxbjdFRXFGbTZJOHJiWWpKNllrUTFZeEJDUGVNVU56Z0xoRjctcWdJeWhxRU1iTEJyN3pCTVhVU1NXYVN0N1JrX2FJZ296TnR3MTlPWmVRelBYLTgxYnBaTkhLdEo5dEl5MVFWLXlKdHZ0Slp1MFNaLXhaZ190Rg?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news",
+   "date": "2026-12-08",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNHFmQVR3VHNVMzBGOHhwVHlnN1dUVUl0RExGcXdibHVpeFF6QUxTckQyZndRQTlIRnUzY3VZWXg2UU9Ya3Z5QUJTcTV0OVlMZmdURzlSTlVjdHN4Uk5VTUpFUGcyUG1QNndqNDhjWC01Vk0tWUJab0wyUHp0Q0RkU2pyd3Q4bUVZUDJhVFRFZ2hNSmo4dlM2OTJUcmZNVzVJNkgyWnFNclJUZWY3N2lSNUhyenNUSVR6N2MwZzM3Q2I4blFjVGRfcm5iS1lGUzRNcUE?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Iran says oil tanker hit naval mine and caught fire in Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56Nmk3blhZMHRTc1VXZHZGc01CVG1ORlBCWGpqME9ERjlvb2M1RzJTc1VEdzM4MGFxZjZCSVNId1REMDRFczdkZFczTHI2Sk5DTUE?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Araghchi: Iran Ready to Swiftly Reopen Strait of Hormuz if US Meets Demands",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaGhfbTZVcHlQMDJOYTNNRnlMUHBsRXQ4UWR2ejJuMXU1azlydmNRa2s3eGxxbXRSclM5OGpmLUVNeG9kcTNtVnQ2WnVObkxFSTBncjBNSTFuMlByb3BSN1ZXeEpQMVExT0xvd3k3eVFmNHZNY1NhNnlQdXZfUjBFZDFNVjNOSUplSUJOUUFvczkyQi1BcEFlZDhPTlRzVnpxeUxPVA?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Iran steps up attacks in the Strait of Hormuz — but CIA says Trump is waiting out desperate regime",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONFhXdjhwVjdBX3RuMnJqX3N4bjFZUHprcHVYY2g0bTJnbi12Z3VrLW04UTcwNzZXZGNPSmhaYTNuLUoyaDlDZmprVDJ3bjVaeXJuSnk0eV9hdi1JYlJFeVRhaEJWRHJfdlNVMmw2aldUdUJ6MlVmMmZVX0VDczhyZHJTTDVaM3FrdHF6ZkY5T1AyajlreGN4Tk96SXVSUi1QdnZQdTR3Vjd3cVZxdHNQMm9YcHVUN01WS2hEVjNYOERlM3lxUENzWHZyZ3ZXTm9DLUhMRw?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Iran says three oil tankers hit mines in Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV0p2UEdhZWtTUlBiQlhvb0t4ejdKVEpGbEZLVlR3cG93RUJtakQ4NG9ZSUxDSk0tZ1RObElsRWg1bll4VWxodWdPdzlIZndZa2N5RXBoUjN0X283MXZhLXB6Y3hTd2dJbEVTbjFkell2NmdOUHNZeDZWNDV4U25Qd016SVNfNUU?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Iran’s Revolutionary Guard says 3 oil tankers struck naval mines and caught fire in Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOHpXREdxOTQ2NkFTeWtXZV8xRDJZek9IUTR0UThZM1pqa3JVbTBoWEF2YzBVVnl6WG01dHdsM1VXWFItUnljYlhoeWlCcUNRMGNXNVgxSTl6N19VMlJOaTFST1FKNmZpaFRUWGhwLXBMdlFQUHFpU3Jxd3ZqXzNsM3VDVWtXdk82b0dlTEdOaXZlWXRNd3pfSFFnT1kzM3JVRG1WLWRpTElpQS1Za0s2MHpFQkp4aWRjRmRqSDRnNUVRTVJNUzhBbGloUm9ESmNIYVM2b2xaNWR1endBT3c?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "LNG Tanker Ablaze After Projectile Strike in Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORk4xOGJkRFlWSDZjZ01NQ0t2TXFvTHpHV3p3MEVIWlNqTUZtdHhnSDBPNEJWcUV1MEp3MldHTF9ycVhlVlA0djU2d0tqVFV5czZ6cndhYzFacVJZV3lnNzBsX2kzVVZ5RlU5WTdyQmpMS1BHUmlSREM2SHdKcllKVDlVUEVNNDhtNHo0?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "LNG carrier crew battles fire after strike in Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ3pDMGFqYWpyLUVMSE5qZzRaZXFIX1pxcnM4QUV4MGQtR3VCOTJwWG1wUjh5VkRoNjlCM25BREtYUDdIUUg0QnQwRnBpeWFWaHBicmdtNFM5R2FQbWRJRmZETURnOF94U1UyZS1wd1ZSaXN1SEJEZmp3dW5rTFBQT29XMnhBMjNhd2xPQmdiWWxJV3BfLVlDZ2plSnBER0doN1otd0JxYmFmQXRrNEhMN2NkdmlydjQ?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "LNG tanker catches fire after projectile strike in Strait of Hormuz off Oman",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWmFSbEV6N1lsblFfckdjNWN4cEo2allDSG84X1BuUXFLdElLZUtQT0Rqd19hYnRrLWdsc2ZWaUZLclUwSXJ0LXJmU1JBRHd3SW5JeWU0WHh0MlF1Qk5lUEJkZmZWNEJaVkRBVjBpQWxWZVlvd2Y0TWxuU00zQzBfT3lwa0FiZVkzQjhsZGd2RWJFcTJrU1pxV2RVRVhELWF0RDVMZmdTamhzNG9oYm5YN0tBRmVnNW5MdEVfT0Nn?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "LNG tanker hit by unidentified projectile near Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcGpJUlltTlVyTFh4VDctSE5xeWg1akFIb0pOR09GWVVpNW16NmV2SWZWSVRzSFhYTWdiYmxramtMS1VrQXM1T1p6MHFYd1NtR3ZpeUhnY05LVTVOQmxIR3BtTjZlQk83OU5ad2JvOF9abzRoZ1RMV3ZKNVJXM2F4Rm1MbmFpSlhuU0JiZlBfcWdZWEd3OWc?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "LIVE: Tanker incidents reported in Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OaDliQk5Ock1aMHRvVVhHQ1o5X2NpbURVY1VBNjZFN1VtQXZGSmgxVlpvcTFEN3NMdnNWOTkxeU5VZkFveFpKdGhrSHVscEJMZWQ3WjU2ZHczNzE5MzAwT2s0VkxjN1diemhZd0VfaXRpZzZnX2hNbGJKYw?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbndRQXNKYzRKSjFFRl9hTzBrN20tcWoxMnhUaGZSaU1TR0NrN2FvckMzbFAxSzVMcmV1X2xOZXZzV0tpZ1RHSzFZN1Zib1B4b3dtZkxCVFVGdW5YQjluZEJoNFBZMXJqTmkxREZJS3JfSDJTU3QyR3R5Z2ZuMUxHT3JzdDlnaHY4SXRTeWptZkZMQmEzbUZkdHRfeGN3VkdlbExIOXZnU3FkYjN3SzBfOGg0eEpDRmtsaGcxVVBHanpYQQ?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Three oil tankers EXPLODED in the Strait of Hormuz within an hour",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR0VmTjJkYlJZTlJKZEdOSDFZX2c1SXZqYWh3STlkU1VDcnNNTVdibEZtN0ZpemxzcjVEWnh3b3ozTVAzVVFxTDItTHNLb3ZnYUkyTlJKNkFORjAxSnQzN01UTG84MkZLUmpjVXpjYjVMSldNaU04WU1wRXp0S1dCYzN2b01IZmJxRGVnOWk2RVdDRk9nVGdraWdJTWs?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Sinokor tanker hit in fresh drone attack in Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1FKYVR2NlJYclBEYjJHMU1OTzBDMUpIYVBkbkhIWEhPVlFaUF9VUVZOelZDc0doYV95aVJHM1E0RTNhbEFwTEFPRHlyLW83ZENxak52LVNJZVh6Zkh6cU5jSjd5TFUyT3B1U1Q1dXpJV2swTG0wR09HNzdNVWVLSDU3VDdGWkVKSVB2TVFHdUhpWmtWNExNWF9MMjg5Z3NHa0hJSldOSWExb1hXbndZUA?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Oil tanker struck by unknown projectile west of Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU1MwTlVWdnVYeEFjS1dIQjhmRUpCd0pMaEdNT3Y2eWxNQVNGelJVVk1oeWxGdG0tUTZkZUtIQ3JzenlWM3FMd0tMUXk1aS10YnZVNVhNMFgxNEg4dWQ5bldtdTJaTko1QUxOTXVtbXZNMEtFNEJxN1BFaWJfbGVNZE1USjcxSDNKX1J4bmJCSTJOMUZlM2l1TVhuZ2k?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb1ZSVVdSTURYNVdVcElmcldGT0xXWjNGNHY5TVFibU0zMElFRDhYZXpGOU9ERzJxWDVyZ2JrMFBSZjF6RVd2ekNWWmpBRTVNNFVNWEI0VUVzalp3YzJtOU1PN0NHNjFYNnVFUXc1WmNkWC0yUDRqTkhYWEdGMmhLbm1BMFE2cGVWRllNWmtrRkFseEVmT1djSUlFNTlRY0YwcHlTYnVUV2VXczFURk5DVU5fNFY5VER4N2doeGVyNTVocUJE0gHKAUFVX3lxTFBteG5MdGVpMUdCd1NKSDUtWGI1Y21QWjFOZHQ1UHVUWm42R0JsY0d4VGNveWttX1paRnNIOGszNzZjdnNvQ25uRXhqM29sX00yc0NKbXlwLXFualZDZEZtSXRub0FKZ0hvQjFESEl2ci1LV0lnQ2FEVnhhX0xQY1Q4cllCS3hseFhTRlZhYThmTXdYZkw3djIxbjRNbVdTRjAtQzNzZ3prUXJwMmVuYWo2MS1IcmpJem1Qdm9OTFZGdFE3X2VBOG1ydmc?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Unknown Projectile Strikes Tanker in Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sekJ6Vm1XYU42dzNhZzJtaE11Y0hodjNEMFlCTDNrQXZZNzNocXFqNWQ0bjYzRVFmU2FiaTdKOEJUeHgxQ25HZzY0VzJsc21pblZqQzBkVkc?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Why oil prices have plunged 20% while the Strait of Hormuz is still blocked",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52aXdueHJfMWFjd04tcWVPSFQxbVdQU0JxVnkzcEw0UmpBbEVFbl92dDBlYURFYkd2allVVDJfNnltcGZTRHhkbXJ4dkgxV2VpVXpqc3BkQ1M0S3hvdHlmcXpnOHpnb25UOEdEWVpjMlFFYTFfYjEweg?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "IRGC Navy Reports Explosions and Fires on Three Tankers in Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPakp6SlJTZGVqTWJZYmp3LXFVT3VFX0lwR25GMU5vYWdRNVpvWTlGT0x3T1BrVG9CM2V5dDVZTUVZcUFfNEVPN1JKdVZMUDRlaWk3cUxjMENvcU40S3hoSVVVdk1iRkhsNnlFempfbUM3d1dXTzdFRGJVRzd2SUVVN2tSZFp4bmx1cFhZMGhJVjlCMktXUENaeVpWaw?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "UKMTO Reports Projectile Strike on Oil Tanker West of Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTGNKay1OVGowamt3M3F6WWhuY0RSVG9ndkczVG5IOUhkckpyNG5lbjF3WnJLcjB6QmVPSVZYcWpaU05mWmJmcVgwYktMUS13MU9FaGg3Z253Q0hLSWlaUldlczVEdDdHMk5LUFoxb2s5WmV2cTByLTlsQ1M5cVRsWDFKbnhpOGNlWm04V3F5eDZjamda?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "IRGC captures more US drones as tanker hits mine in Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPblVSX2N1SGpmbFlUd1psQXd0YnFMUEVaQXVWUTdwUnQzc3g2S1dlVUZWdHZCRDJBRDd0VHU2YlJfTlUtZS1sbXBFN09od2ViOGJSQUMzZHU5Mk1DdmdLQ3ZDX0Rwa3ppdEp0bDJDQmEwcUFibEZnYzBTeDh1UFNuMDV5TVktOEVxZjRqTXBWV1dZUkJPa0tGbDZOMFZEVUFhUEs4?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Attacks On Ships In Strait Of Hormuz More-Than-Double In October",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNblFHMFNXYWd4WFdlMkdROS1tdEp1TVJlNi1fblM1N1dSWlUtT0FFbXhDaldIdWtIOWxFVTJQT3pKSkRsQjJHZWZzeUpDbWgzRXA5VklwOWR3cGlnMmpLWkkyY2xjd1d1a21ZT29ycExMMy00MjN6VENYc3RtN0dYTzJBd2hQelB2Rk1zMS1ZQ3JCWmJ6aGlVRHJIR2VvdFZDMXRnNUQySDPSAbABQVVfeXFMT1ZISkNDOXJEdTJ4RklsZ0ZYRS1PMDE3LTBvVUx1d3hiNmhSS3ZvemU0LWxocHdLcHBHU1hPVjJhQTRZRVowbXZRVUs0UGd6NFg3V2xzSVBVaHhrVDNiQXg5OTZyTFNyTEdvbXhmLXl6ZkR6T0xFaUlqYUNWN21sM0NFTXFkQV9zTXlrbVNxSTBvZFZpX01XXy1jamoxX1h4SEdoLUlUOHVlYzF5ZlY4bDY?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Iran Says Five Tankers Caught Fire in Strait of Hormuz After Hitting Mines",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUnB6OW9ORlQzUHZ6YW1WbUh6VldudDBnMWYycnV5QjFuRG9KeExYSUxNT1Bld2g5eW1nM0Uxa1VXZTZiQUMxVkFkVjZqaUZXV2NSbjlYd1JhSmxxYkNzVmRSTjNHRFFaMHFuQlZlbUFPU3V5UWE3bnJFcktQOXJvM282cjR0eUZER3U2MlR2VFlkUDVkcEZVQ3pIM0Nwbmo0OWtkYm9TVTBhMW5HeWpzdDB2LWYyMGJLMWFhRWNlNkI?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Iranian Navy Reports Oil Tanker Fire in Eastern Strait of Hormuz -",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRzVvUzVIampSUFVyZzNuV0E0eXdzNVloanlRNWY0eFc3ZzZncGc1RFRjT1lRdUxVLVphM2tKZWJQSjlXcHZhbUZQLXRieHFIaVhjZkZsMkI5UU1PU2pWSXQwMXJmRDNRN3FFUUlBTmJSNG9pMTdhTlRsUnpvcG9RY2s5b2tleTRlSldzXw?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Iran’s navy says oil tanker caught fire after hitting naval mine east of Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdVhqSy1abzllM2pCWEZKSUNSeGJhYzJuYVhWaW11T0hiNkJSUkQ2NEZBYlZ6eEdsWUNZa24zYzYzWWJHY2RMc2NMbzRnRElHVnN3Z3ozVlllS0U5aEJodXBUbmMxc1dTVThRaDdrWEJaWGNtM0R2d0hxRkVzcGczQ0VOVXpCMFNBemF6VkpuTm5LVHV4aFctSkVKQ0tRUnMwSGFwXzhuVlNKYS1lTHBvSXdpT2tUdnE4NHhlLWlBLUhuNXcyRU1ySXdR?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "US Forces Disable Iran-Linked LPG Tanker in Gulf of Oman Blockade",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUk5Znhybm1VdFdPY0VXRm9jZDZuZ1BFX1d5REZSMWJ3bTkzcTgxSE5YaktERVRBQUhGU0FIV2h5UzZYbHZiV1hnc2QtSDdTZDd1MGFmRmh3YXBQSHpyY0V3aEV1OXBpZXZiSjIxQWVTUEl5ZFJMczJibzBsTkgwMUptRzA1Vy1XaHdPd2t6UFFyWlpLUGVCWnY0WUdVaUFMMzcyZkpMZFhJa0x3?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "U.S. disables tanker in the Gulf of Oman",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YYjBjSm1sc2I0VG1Vd2JNaWJ5MnMxMFdqbGRyTXpuNXJpbjRZWFFwM3d4VVVEY0U2SkdwUDRsQVVtNy1IMzNtcTBvOVA0dW5FZzlac1V4MmtXTF9RRG5BTDNZMXFTaEl1aHI1OW9kZEJfYWw1UzZ1QVJYajNFNjg?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Iran announces tough decision on Strait of Hormuz: Warning to vessels attempting unauthorised passage",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0wtb3BtdzA0Tk5WNlpDTlV1cFBOVDNBbUs3QzV5eGZGTFlIWGtmNmp1Nm1XWEwyUjBxMnlUcXIyN3NRZkc0OW5ZQkpSQTZLYi1yQXhubVlzTHNwS1pGc3lYdkdGVU14RXZicTkzY0hjbGhsSkRYd2NRbUs5MVBaVC04bmdWVGlpYkh6blN5eU51b1pibGdhbmw5cmdJQXh5WkFaTktWZzMtRnhiZlhBZDBpUUVzWkJaT0pKMnJ1Nl9hN2x6ZWVtcnVaUQ?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "F-16 goes down over Strait of Hormuz and drone boat helps rescue the pilot",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVGNncmxDWFpQVk1tUWg1YWY4U2xSUWlTVDdxdGgwNHVRbnkyLXZkU1Q4MHlZcXdROHZoXzZ6d09QTXVBcUJQTEIzSmVoZWF0N283N2tTQnZMUm5POXh6WFhfOXBENG92dURxRHJWOWZtUThoVjNCQUlNenpsWEtPUjFSN2JfV3QyNU5DQV9WaVlUNDdLeHVScUx0RVowWTJLODZrRGZJelBkSldoUnd0aHBnYW1TdXd0bVEzRWhPd0pqcWRJQlZqWnpDT2lJMGs4WE5oRElQRWZKcU1kN1BJTlgxUEZUZWFkclhScG01cjl0YXpS?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "US military disables tanker in Gulf of Oman over alleged blockade violation",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmVGMlZ3S29QdUxHTEN4dzNFeEVKOVJ5MXJQbDFNM2ZxQ0ptVkxEY2Y1dWZ6RlRiS3Y4dklIbHNHdHlMcDl1QXJ1Y2FublZES2NuWWZrZWpuUEg2RG9EUS1kenNXRjdzbUJaT1prOW5ZdXFLWFlFRkVqUnUzY2Etem5WVEN4UkdsSkcwUTBYU1VVLURQYW85emY1MDBpT2pfQkxXNk5RQdIBrAFBVV95cUxNYzUyYTRXcUFUWHVaSVJ1a1E2emhyai1xV1pkcUZMdXhYM1lRTElPcVJGUWZ0QU5ZaTROdkd0dm53MGtzTFpoRWNDT0ZBckJrRldRZHBPb3FVZ0tNTWhVcHMzUjBZSDY3VGxvM2NmRnhkeW00RHN1QVlXaHB0SEhfMDBmWWFmX2cycFBMVGE4cmRIMWhLcUp4S2RqNF9mbEFWeHlQQ0JCQmJxX21L?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "Iran Hits 5 Tankers Off Fujairah, Strait Of Hormuz Bypass",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GSWJaTWFITVZoNTVSSGlpZUYyOXFFTDlRNWhrUWZGNFpEa084bENlRktTZkFnT2xWdXRXR0VjMkdQU0hvczRsaENkX3F5c1BfRE8tZGxXZWZBSzR1?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "US releases video of attack on liquefied natural gas tanker in Gulf of Oman.",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYjE1eGtTQVV2U2V1bTczUU1iZGxnNUZ0Rm1TbEVDaFVNWnp2elZPcnMxZUlkOVlqV3ZtTnY2Z0NWeTdjSjF4RG9ZbTRLdHM0bzJYX2RRYlNSaVlSMTRPOGgxWnc0NHZYMnBqZ2VSNWgtUHNkOXVRRjhTUE82RWxlbHROYjh6WnlIeEpEQmVacw?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "અમેરિકા 7 શરતો માની લે , તો તરત હોર્મુઝ ખોલી દઈશું : ઈરાને 2 દિવસનો સમય આપ્યો , કહ્યું - US છેલ્લા 47 વર્ષથી અમને ઝુકવવાનો પ્રયાસ કરી રહ્યું છે - Iran Abbas Ara",
+   "date": "2026-12-07",
+   "link": "https://www.divyabhaskar.co.in/international/news/iran-foreign-minister-abbas-araghchi-proposes-opening-strait-of-hormuz-us-accepts-7-demands-two-days-139913623.html",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "U.S. Military Disables Angola-Flagged Tanker M/T Fogas in Gulf of Oman: who 9 outlets blamed",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM2NMYkVFenhVVl96eHhnX0FfSVo0SmhQcG1WcVptYTJ2NjE2UXRQLVVnVVoxdndNLUhSdTZYRWZxN2V4eV9Ybi1FMUtDRG1sSVRVQnk4RTN6UXh5c2xJQ2ZZb3lkci1KNFRlNlIxQzFYSnRsWXdvdFZTb1FJM05nZ2cwVWV0bkw2WmRoZmYxblNybGt6TG96RnNITU5hU3BCYzczcXdVSDlzTVNGNDJIMnpTM3JyVmVpbW1YN0Zac2VFRlIyZjhBN0JCWGZqR0k2NUdEWVI4U3I?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 6,
+   "name": "straits.live",
+   "title": "US forces disable Angola-flagged tanker in Gulf of Oman over Iran blockade",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNGd5SndISHgxSDMyUWxUTTk2eTY0ZVFqMEZDQmZUaUUwSXhlVGNpc2pHXzNBMlQ3S3NJWEl6RUJ2aGtiUnlzWTFudEJSUUpVZlVLcTZNaldITG4tdWVlWnlqT0RmcXVxdmhMNXNlVlhmWEJoTVVJWk9XME93c1ZUd09OV3d5bEZvOHp4em42dkx1WkNtem9BMncwRlQ1OGhGUHp1NXV4Um01MThZNG1ObXJMWlpRdw?oc=5",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 7,
+   "name": "gCaptain",
+   "title": "LNG Tanker Ablaze After Projectile Strike in Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 8,
+   "name": "TradeWinds",
+   "title": "LNG carrier crew battles fire after strike in Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://www.tradewindsnews.com/casualties/lng-carrier-crew-battles-fire-after-strike-in-strait-of-hormuz/2-1-2085439",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 8,
+   "name": "TradeWinds",
+   "title": "Sinokor tanker hit in fresh drone attack in Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://www.tradewindsnews.com/tankers/sinokor-tanker-hit-in-fresh-drone-attack-in-strait-of-hormuz/2-1-2085396",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 8,
+   "name": "TradeWinds",
+   "title": "One in five of Strait of Hormuz shuttle fleet struck at least once",
+   "date": "2026-12-07",
+   "link": "https://www.tradewindsnews.com/tankers/one-in-five-of-strait-of-hormuz-shuttle-fleet-struck-at-least-once/2-1-2085242",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 8,
+   "name": "TradeWinds",
+   "title": "Tanker on fire and crew injured in latest Strait of Hormuz attack",
+   "date": "2026-12-04",
+   "link": "https://www.tradewindsnews.com/casualties/tanker-on-fire-and-crew-injured-in-latest-strait-of-hormuz-attack/2-1-2084472",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 8,
+   "name": "TradeWinds",
+   "title": "QatarEnergy LNG carriers set to pass in re-pioneering of Red Sea routing",
+   "date": "2026-12-03",
+   "link": "https://www.tradewindsnews.com/gas/qatarenergy-lng-carriers-set-to-pass-in-re-pioneering-of-red-sea-routing/2-1-2083287",
+   "zones": [
+    "Z2"
+   ]
+  },
+  {
+   "num": 8,
+   "name": "TradeWinds",
+   "title": "GasLog LNG carrier struck in 'projectile attack’ in Strait of Hormuz",
+   "date": "2026-12-02",
+   "link": "https://www.tradewindsnews.com/casualties/gaslog-lng-carrier-struck-in-projectile-attack-in-strait-of-hormuz/2-1-2083099",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 8,
+   "name": "TradeWinds",
+   "title": "Gulf of Oman now the ‘barometer’ for global VLCC spot rates",
+   "date": "2026-12-02",
+   "link": "https://www.tradewindsnews.com/tankers/gulf-of-oman-now-the-barometer-for-global-vlcc-spot-rates/2-1-2082971",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 8,
+   "name": "TradeWinds",
+   "title": "EU naval force begins boarding Russian-trading tankers in the Arabian Sea",
+   "date": "2026-12-02",
+   "link": "https://www.tradewindsnews.com/tankers/eu-naval-force-begins-boarding-russian-trading-tankers-in-the-arabian-sea/2-1-2082539",
+   "zones": [
+    "Z3"
+   ]
+  },
+  {
+   "num": 8,
+   "name": "TradeWinds",
+   "title": "Three tankers ‘on fire’ after being struck in Strait of Hormuz, Iran claims",
+   "date": "2026-12-01",
+   "link": "https://www.tradewindsnews.com/tankers/three-tankers-on-fire-after-being-struck-in-strait-of-hormuz-iran-claims/2-1-2082242",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 8,
+   "name": "TradeWinds",
+   "title": "UK judge orders delayed payout over VLCC seized in Strait of Hormuz",
+   "date": "2026-12-01",
+   "link": "https://www.tradewindsnews.com/tankers/uk-judge-orders-delayed-payout-over-vlcc-seized-in-strait-of-hormuz/2-1-2081977",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 9,
+   "name": "Seatrade Maritime",
+   "title": "Iran hits five ships in Gulf of Oman targeting STS operations",
+   "date": "2026-12-07",
+   "link": "https://www.seatrade-maritime.com/security/iran-hits-five-ships-in-gulf-of-oman-targeting-sts-operations",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 9,
+   "name": "Seatrade Maritime",
+   "title": "EU naval forces board shadow fleet tanker in Arabian Sea",
+   "date": "2026-12-02",
+   "link": "https://www.seatrade-maritime.com/security/eu-naval-forces-board-shadow-fleet-tanker-in-arabian-sea",
+   "zones": [
+    "Z3"
+   ]
+  },
+  {
+   "num": 10,
+   "name": "الجزيرة نت",
+   "title": "كل ما تحتاج معرفته عن قضية مخالفات مانشستر سيتي المالية",
+   "date": "2026-12-07",
+   "link": "https://www.ajnet.me/sport/2026/12/8/%d9%83%d9%84-%d9%85%d8%a7-%d8%aa%d8%ad%d8%aa%d8%a7%d8%ac-%d9%85%d8%b9%d8%b1%d9%81%d8%aa%d9%87-%d8%b9%d9%86-%d9%82%d8%b6%d9%8a%d8%a9-%d9%85%d8%ae%d8%a7%d9%84%d9%81%d8%a7%d8%aa?traffic_source=rss",
+   "zones": [
+    "Z2"
+   ]
+  },
+  {
+   "num": 21,
+   "name": "جريدة أخبار الخليج",
+   "title": "وزير النفط والبيئة ردا على النائب خالد بوعنق:86% انخفاضا في ضبطيات خفر السواحل للصيد المخالف للروبيان في 2026",
+   "date": "",
+   "link": "https://akhbar-alkhaleej.com/",
+   "zones": [
+    "Z2"
+   ]
+  },
+  {
+   "num": 22,
+   "name": "جريدة البلاد",
+   "title": "مؤشر \"ناسداك\" يتراجع 1% عند الافتتاح مع استمرار المخاوف بشأن الذكاء الاصطناعي",
+   "date": "2026-12-07",
+   "link": "https://www.albiladpress.com/news/2026/6629/finance/1035210.html",
+   "zones": [
+    "Z2"
+   ]
+  },
+  {
+   "num": 22,
+   "name": "جريدة البلاد",
+   "title": "\"البلاد\" توفد سيد عدنان جليل لأبوظبي لتغطية افتتاح متحف جوجنهايم",
+   "date": "2026-12-07",
+   "link": "https://www.albiladpress.com/news/2026/6629/bahrain/1035209.html",
+   "zones": [
+    "Z2"
+   ]
+  },
+  {
+   "num": 22,
+   "name": "جريدة البلاد",
+   "title": "تواصل الاحتجاجات الطلابية في فرنسا.. وسط مخاوف من ضياع العام الدراسي",
+   "date": "2026-12-07",
+   "link": "https://www.albiladpress.com/news/2026/6629/arab-and-world/1035208.html",
+   "zones": [
+    "Z2"
+   ]
+  },
+  {
+   "num": 22,
+   "name": "جريدة البلاد",
+   "title": "معامل البحر الأحمر تكشف عن المشاركين والخبراء من برنامج الموسيقى والصوت",
+   "date": "2026-12-07",
+   "link": "https://www.albiladpress.com/news/2026/6629/spaces/1035166.html",
+   "zones": [
+    "Z2"
+   ]
+  },
+  {
+   "num": 26,
+   "name": "وكالة الأنباء السعودية (واس)",
+   "title": "بيئي / جبال القهر تكوينات صخرية وأخاديد طبيعية تعكس التاريخ الجيولوجي لجازان",
+   "date": "2026-12-07",
+   "link": "N2745223",
+   "zones": [
+    "Z2"
+   ]
+  },
+  {
+   "num": 30,
+   "name": "القيادة المركزية الأمريكية (سنتكوم)",
+   "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz",
+   "date": "2026-11-29",
+   "link": "https://www.dvidshub.net/news/580363/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 30,
+   "name": "القيادة المركزية الأمريكية (سنتكوم)",
+   "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week [Image 4 of 5]",
+   "date": "2026-10-25",
+   "link": "https://www.dvidshub.net/image/10047130/centcom-commander-visits-strait-hormuz-during-milestone-week",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 30,
+   "name": "القيادة المركزية الأمريكية (سنتكوم)",
+   "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week [Image 1 of 5]",
+   "date": "2026-10-25",
+   "link": "https://www.dvidshub.net/image/10047126/centcom-commander-visits-strait-hormuz-during-milestone-week",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 30,
+   "name": "القيادة المركزية الأمريكية (سنتكوم)",
+   "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week [Image 2 of 5]",
+   "date": "2026-10-25",
+   "link": "https://www.dvidshub.net/image/10047125/centcom-commander-visits-strait-hormuz-during-milestone-week",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 30,
+   "name": "القيادة المركزية الأمريكية (سنتكوم)",
+   "title": "CENTCOM Commander Visits Strait of Hormuz during Milestone Week",
+   "date": "2026-10-25",
+   "link": "https://www.dvidshub.net/news/577799/centcom-commander-visits-strait-hormuz-during-milestone-week",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 31,
+   "name": "JMIC",
+   "title": "CTF 151 responds to Gulf of Aden piracy attack",
+   "date": "2026-12-01",
+   "link": "https://combinedmaritimeforces.com/2026/12/01/ctf-151-responds-to-gulf-of-aden-piracy-attack/",
+   "zones": [
+    "Z4"
+   ]
+  },
+  {
+   "num": 31,
+   "name": "JMIC",
+   "title": "CTF 151 tests response to piracy incidents in Gulf of Aden exercise",
+   "date": "2026-09-25",
+   "link": "https://combinedmaritimeforces.com/2026/09/25/ctf-151-tests-response-to-piracy-incidents-in-gulf-of-aden-exercise/",
+   "zones": [
+    "Z4"
+   ]
+  },
+  {
+   "num": 31,
+   "name": "JMIC",
+   "title": "Combined Task Force 151 Leads Response to Piracy Attack in Gulf of Aden",
+   "date": "2026-09-11",
+   "link": "https://combinedmaritimeforces.com/2026/09/11/combined-task-force-151-leads-response-to-piracy-attack-in-gulf-of-aden/",
+   "zones": [
+    "Z4"
+   ]
+  },
+  {
+   "num": 36,
+   "name": "Lloyd's List",
+   "title": "Container lines accelerate Red Sea return as Suez routing nears 80%",
+   "date": "2026-12-07",
+   "link": "https://www.lloydslist.com/LL1159473/Container%20lines%20accelerate%20Red%20Sea%20return%20as%20Suez%20routing%20nears%2080?utm_source=search&amp;utm_medium=RSS&amp;utm_term=&amp;utm_campaign=search_rss",
+   "zones": [
+    "Z2"
+   ]
+  },
+  {
+   "num": 36,
+   "name": "Lloyd's List",
+   "title": "The Week in Charts: Red Sea transits hit post-crisis highs despite Houthi threat | Not quite the boom seen in tankers, but dry bulk enjoys a strong year",
+   "date": "2026-12-07",
+   "link": "https://www.lloydslist.com/LL1159472/The%20Week%20in%20Charts%20Red%20Sea%20transits%20hit%20postcrisis%20highs%20despite%20Houthi%20threat%20%20Not%20quite%20the%20boom%20seen%20in%20tankers%20but%20dry%20bulk%20enjoys%20a%20strong%20year?utm_source=search&amp;utm_medium=RSS&amp;utm_term=&amp;utm_campaign=search_rss",
+   "zones": [
+    "Z2"
+   ]
+  },
+  {
+   "num": 40,
+   "name": "MarineTraffic",
+   "title": "Gulf of Oman sets the pace for the global VLCC market",
+   "date": "",
+   "link": "https://www.marinetraffic.com/blog/",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 41,
+   "name": "USNI News",
+   "title": "EU Forces Stop Russian Shadow Tanker in the Arabian Sea",
+   "date": "2026-12-02",
+   "link": "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea",
+   "zones": [
+    "Z3"
+   ]
+  },
+  {
+   "num": 44,
+   "name": "Windward",
+   "title": "EU Naval Forces Board Falsely Flagged Tanker SOUFIA 1 in the Arabian Sea",
+   "date": "2026-12-03",
+   "link": "https://windward.ai/blog/eu-naval-forces-board-falsely-flagged-tanker-soufia-1-in-the-arabian-sea/",
+   "zones": [
+    "Z3"
+   ]
+  },
+  {
+   "num": 44,
+   "name": "Windward",
+   "title": "Unregulated Squid Fishing in the Arabian Sea Surges as the 2026–27 Season Opens",
+   "date": "2026-11-17",
+   "link": "https://windward.ai/blog/unregulated-squid-fishing-in-the-arabian-sea-surges/",
+   "zones": [
+    "Z3"
+   ]
+  },
+  {
+   "num": 45,
+   "name": "IRIB News",
+   "title": "انهدام باند خریدوفروش سلاح جنگی در رودبار جنوب",
+   "date": "2026-12-08",
+   "link": "https://www.irib-news.ir/fa/news/5988100/انهدام-باند-خریدوفروش-سلاح-جنگی-در-رودبار-جنوب",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 45,
+   "name": "IRIB News",
+   "title": "۱۴ مصدوم براثر انفجار در معدن زغال‌سنگ در ترکیه",
+   "date": "2026-12-08",
+   "link": "https://www.irib-news.ir/fa/news/5988042/14-مصدوم-براثر-انفجار-در-معدن-زغال-سنگ-در-ترکیه",
+   "zones": [
+    "Z2"
+   ]
+  },
+  {
+   "num": 46,
+   "name": "ISNA",
+   "title": "درخشش دانشجوی امیرکبیر در جمع برگزیدگان دکتری اکتشاف معدن",
+   "date": "2026-12-08",
+   "link": "https://www.isna.ir/news/1405091711751/%D8%AF%D8%B1%D8%AE%D8%B4%D8%B4-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C-%D8%A7%D9%85%DB%8C%D8%B1%DA%A9%D8%A8%DB%8C%D8%B1-%D8%AF%D8%B1-%D8%AC%D9%85%D8%B9-%D8%A8%D8%B1%DA%AF%D8%B2%DB%8C%D8%AF%DA%AF%D8%A7%D9%86-%D8%AF%DA%A9%D8%AA%D8%B1%DB%8C-%D8%A7%DA%A9%D8%AA%D8%B4%D8%A7%D9%81-%D9%85%D8%B9%D8%AF%D9%86",
+   "zones": [
+    "Z2"
+   ]
+  },
+  {
+   "num": 46,
+   "name": "ISNA",
+   "title": "Baghaei: Insecurity in Strait of Hormuz Is Direct Result of US-Israeli Military Aggression Against Iran",
+   "date": "2026-12-05",
+   "link": "https://en.isna.ir/news/1405091409886/Baghaei-Insecurity-in-Strait-of-Hormuz-Is-Direct-Result-of-US-Israeli",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 47,
+   "name": "Mehr — العربي",
+   "title": "حرس الثورة: احتراق 3 ناقلات نفط مخالفة غرب جزيرة غنم وشرقي مضيق هرمز",
+   "date": "2026-12-07",
+   "link": "https://ar.mehrnews.com/news/1976165/%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9-%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%82-3-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D9%86%D9%81%D8%B7-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A9-%D8%BA%D8%B1%D8%A8-%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D8%BA%D9%86%D9%85-%D9%88%D8%B4%D8%B1%D9%82%D9%8A-%D9%85%D8%B6%D9%8A%D9%82",
+   "zones": [
+    "Z1",
+    "Z2"
+   ]
+  },
+  {
+   "num": 47,
+   "name": "Mehr — العربي",
+   "title": "الجيش الإيراني: اندلاع حريق في ناقلة نفط مخالفة شرق مضيق هرمز",
+   "date": "2026-12-07",
+   "link": "https://ar.mehrnews.com/news/1976159/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D8%A7%D9%86%D8%AF%D9%84%D8%A7%D8%B9-%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A9-%D8%B4%D8%B1%D9%82-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
+   "zones": [
+    "Z1",
+    "Z2"
+   ]
+  },
+  {
+   "num": 47,
+   "name": "Mehr — العربي",
+   "title": "Iran ready to reopen Strait of Hormuz if US meets demands",
+   "date": "2026-12-07",
+   "link": "https://en.mehrnews.com/news/249956/Iran-ready-to-reopen-Strait-of-Hormuz-if-US-meets-demands",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 47,
+   "name": "Mehr — العربي",
+   "title": "Explosion hits oil tanker escorted by US in Strait of Hormuz",
+   "date": "2026-12-07",
+   "link": "https://en.mehrnews.com/news/249955/Explosion-hits-oil-tanker-escorted-by-US-in-Strait-of-Hormuz",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 49,
+   "name": "Sanaa Center",
+   "title": "Who Will Shape the New Order in the Red Sea?",
+   "date": "2026-09-09",
+   "link": "https://sanaacenter.org/publications/perspectives-and-analyses/28289",
+   "zones": [
+    "Z2"
+   ]
+  },
+  {
+   "num": 53,
+   "name": "New York Times — الشرق الأوسط",
+   "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
+   "date": "2026-12-05",
+   "link": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 53,
+   "name": "New York Times — الشرق الأوسط",
+   "title": "The U.S. Is Trying to Keep the Strait of Hormuz Open. China Is Benefiting.",
+   "date": "2026-12-02",
+   "link": "https://www.nytimes.com/2026/12/02/business/energy-environment/us-strait-of-hormuz-china.html",
+   "zones": [
+    "Z1"
+   ]
+  },
+  {
+   "num": 19,
+   "name": "حساب @US5thFleet على X",
+   "title": "U.S. Navy Assists Mariners Experiencing Engine Trouble in Arabian Sea",
+   "date": "2026-11-01",
+   "link": "https://www.dvidshub.net/news/578380/us-navy-assists-mariners-experiencing-engine-trouble-arabian-sea",
+   "zones": [
+    "Z3"
+   ]
+  },
+  {
+   "num": 59,
+   "name": "المتحدث العسكري للطرف المقابل (تلغرام)",
+   "title": "بيان القوات المسلحة اليمنية بشأن تنفيذ أربع عمليات عسكرية نوعية، الأولى استهدفت مطار خالد الدولي وهدفا حساسا في عاصمة العدو السعودي الرياض، والثانية استهدفت محط",
+   "date": "2026-12-03",
+   "link": "https://t.me/army21ye/4205",
+   "zones": [
+    "Z2"
+   ]
+  },
+  {
+   "num": 59,
+   "name": "المتحدث العسكري للطرف المقابل (تلغرام)",
+   "title": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 94 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج وصعدة وإب والحديدة وعمرا",
+   "date": "2026-12-03",
+   "link": "https://t.me/army21ye/4210",
+   "zones": [
+    "Z2"
+   ]
+  },
+  {
+   "num": 59,
+   "name": "المتحدث العسكري للطرف المقابل (تلغرام)",
+   "title": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 52 غارة جوية وصاروخا استهدف بها الأعيان المدنية في محافظات صعدة وتعز ولحج والجوف وحجة ومأرب والحديدة والبيضاء ",
+   "date": "2026-12-04",
+   "link": "https://t.me/army21ye/4211",
+   "zones": [
+    "Z2"
+   ]
+  },
+  {
+   "num": 59,
+   "name": "المتحدث العسكري للطرف المقابل (تلغرام)",
+   "title": "تمكنت قواتنا المسلحة بفضل الله من تنفيذ عملية عسكرية نوعية استهدفت عدداً من الأهداف المهمة والحساسة في جزيرة فرسان وكانت الإصابات دقيقة ومباشرة بفضل الله وخلفت ",
+   "date": "2026-12-05",
+   "link": "https://t.me/army21ye/4214",
+   "zones": [
+    "Z2"
+   ]
+  },
+  {
+   "num": 59,
+   "name": "المتحدث العسكري للطرف المقابل (تلغرام)",
+   "title": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية91 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز وصعدة ومأرب ولحج والبيض",
+   "date": "2026-12-05",
+   "link": "https://t.me/army21ye/4220",
+   "zones": [
+    "Z2"
+   ]
+  },
+  {
+   "num": 59,
+   "name": "المتحدث العسكري للطرف المقابل (تلغرام)",
+   "title": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 128 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز وصعدة ومأرب ولحج والب",
+   "date": "2026-12-06",
+   "link": "https://t.me/army21ye/4222",
+   "zones": [
+    "Z2"
+   ]
+  },
+  {
+   "num": 59,
+   "name": "المتحدث العسكري للطرف المقابل (تلغرام)",
+   "title": "شن الطيران الحربي السعودي خلال الـ24 ساعة الماضية 93 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز وصعدة ومأرب ولحج والبي",
+   "date": "2026-12-07",
+   "link": "https://t.me/army21ye/4223",
+   "zones": [
+    "Z2"
+   ]
+  }
+ ],
+ "zone_items_total": 91,
+ "per_source": {
+  "2": {
+   "items": 12,
+   "dated": 0,
+   "own_link": 12,
+   "ukmto": 1,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 0
+  },
+  "5": {
+   "items": 8,
+   "dated": 0,
+   "own_link": 0,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 0
+  },
+  "6": {
+   "items": 112,
+   "dated": 112,
+   "own_link": 112,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 1,
+   "zones": 38
+  },
+  "7": {
+   "items": 12,
+   "dated": 12,
+   "own_link": 12,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 1
+  },
+  "8": {
+   "items": 173,
+   "dated": 173,
+   "own_link": 173,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 10
+  },
+  "9": {
+   "items": 50,
+   "dated": 50,
+   "own_link": 50,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 2
+  },
+  "10": {
+   "items": 25,
+   "dated": 25,
+   "own_link": 25,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 1
+  },
+  "11": {
+   "items": 25,
+   "dated": 25,
+   "own_link": 25,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 0
+  },
+  "12": {
+   "items": 9,
+   "dated": 9,
+   "own_link": 9,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 0
+  },
+  "16": {
+   "items": 8,
+   "dated": 0,
+   "own_link": 0,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 0
+  },
+  "19": {
+   "items": 37,
+   "dated": 37,
+   "own_link": 37,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 1
+  },
+  "21": {
+   "items": 45,
+   "dated": 0,
+   "own_link": 0,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 1
+  },
+  "22": {
+   "items": 100,
+   "dated": 100,
+   "own_link": 100,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 4
+  },
+  "23": {
+   "items": 48,
+   "dated": 0,
+   "own_link": 0,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 0
+  },
+  "24": {
+   "items": 103,
+   "dated": 99,
+   "own_link": 99,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 0
+  },
+  "25": {
+   "items": 18,
+   "dated": 18,
+   "own_link": 18,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 0
+  },
+  "26": {
+   "items": 13,
+   "dated": 10,
+   "own_link": 10,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 1
+  },
+  "30": {
+   "items": 31,
+   "dated": 31,
+   "own_link": 31,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 5
+  },
+  "31": {
+   "items": 15,
+   "dated": 15,
+   "own_link": 15,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 3
+  },
+  "32": {
+   "items": 10,
+   "dated": 10,
+   "own_link": 10,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 0
+  },
+  "35": {
+   "items": 10,
+   "dated": 10,
+   "own_link": 10,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 0
+  },
+  "36": {
+   "items": 24,
+   "dated": 20,
+   "own_link": 20,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 2
+  },
+  "37": {
+   "items": 20,
+   "dated": 20,
+   "own_link": 20,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 0
+  },
+  "38": {
+   "items": 30,
+   "dated": 30,
+   "own_link": 30,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 0
+  },
+  "40": {
+   "items": 18,
+   "dated": 0,
+   "own_link": 0,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 1
+  },
+  "41": {
+   "items": 30,
+   "dated": 30,
+   "own_link": 30,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 1
+  },
+  "42": {
+   "items": 10,
+   "dated": 10,
+   "own_link": 10,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 0
+  },
+  "43": {
+   "items": 31,
+   "dated": 0,
+   "own_link": 0,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 0
+  },
+  "44": {
+   "items": 12,
+   "dated": 12,
+   "own_link": 12,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 2
+  },
+  "45": {
+   "items": 100,
+   "dated": 100,
+   "own_link": 100,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 2
+  },
+  "46": {
+   "items": 60,
+   "dated": 60,
+   "own_link": 60,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 2
+  },
+  "47": {
+   "items": 59,
+   "dated": 59,
+   "own_link": 59,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 4
+  },
+  "49": {
+   "items": 20,
+   "dated": 20,
+   "own_link": 20,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 1
+  },
+  "50": {
+   "items": 9,
+   "dated": 9,
+   "own_link": 9,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 0
+  },
+  "51": {
+   "items": 4,
+   "dated": 4,
+   "own_link": 4,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 0
+  },
+  "53": {
+   "items": 27,
+   "dated": 27,
+   "own_link": 27,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 2
+  },
+  "54": {
+   "items": 40,
+   "dated": 40,
+   "own_link": 40,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 0
+  },
+  "55": {
+   "items": 100,
+   "dated": 100,
+   "own_link": 100,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 0
+  },
+  "59": {
+   "items": 17,
+   "dated": 17,
+   "own_link": 17,
+   "ukmto": 0,
+   "jmic": 0,
+   "imo": 0,
+   "vessel": 0,
+   "zones": 7
+  }
+ }
+}

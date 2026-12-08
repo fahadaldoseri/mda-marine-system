@@ -7,16 +7,40 @@
     "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
     "retrieved": "2026-10-31",
     "list_updated": "2026-10-30",
-    "as_at": "3 December 2026",
-    "html_sha256": "d10a12360d7bc869f30914a45aaccebc27841abaa8ec50853f2a87554c47155b"
+    "as_at": "7 December 2026",
+    "html_sha256": "d3882170bc4d7190d99365bc753045b9d83862c60a81cd345f005f9a7057ff49"
   },
   "totals": {
-    "confirmed_incidents": 151,
+    "confirmed_incidents": 154,
     "confirmed_seafarer_deaths": 26
   },
   "definition": "واقعة مؤكدة على سفينة تجارية مدرجة في قائمة IMO الرسمية؛ القائمة مرجع الحوادث المؤكدة ولا تُرفع فيها الروايات.",
   "comparison_warning": "رقم قائمة IMO الرسمية معياره القائمة نفسها؛ لا يُقارن بعدد سجلات المشروع الداخلية لأن المعيارين مختلفان.",
   "incidents": [
+    {
+      "date": "6 December",
+      "date_iso": "2026-12-06",
+      "vessel": "FOGAS",
+      "imo_number": "9012886",
+      "location": "Gulf of Oman",
+      "description": "Damaged."
+    },
+    {
+      "date": "4 December",
+      "date_iso": "2026-12-04",
+      "vessel": "VISTA III",
+      "imo_number": "9056806",
+      "location": "9NM from the coast of Fujairah, UAE",
+      "description": "Damaged. Nine seafarers injured."
+    },
+    {
+      "date": "4 December",
+      "date_iso": "2026-12-04",
+      "vessel": "GAS ELIOT",
+      "imo_number": "9386304",
+      "location": "15NM east of Dibba, UAE",
+      "description": "Damaged."
+    },
     {
       "date": "2 December",
       "date_iso": "2026-12-02",
@@ -1226,14 +1250,14 @@
       "description": "Four seafarers injured. Two seafarer fatalities."
     }
   ],
-  "retrieved": "2026-12-05",
-  "retrieved_at": "2026-12-05T03:25:39+00:00",
+  "retrieved": "2026-12-08",
+  "retrieved_at": "2026-12-08T05:34:52+00:00",
   "previous": {
     "totals": {
-      "confirmed_incidents": 146,
-      "confirmed_seafarer_deaths": 25
+      "confirmed_incidents": 151,
+      "confirmed_seafarer_deaths": 26
     },
-    "retrieved": "2026-11-28",
-    "incidents_count": 146
+    "retrieved": "2026-12-05",
+    "incidents_count": 151
   }
 }
