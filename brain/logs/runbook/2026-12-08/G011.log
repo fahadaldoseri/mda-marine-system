@@ -1,0 +1,39 @@
+===== فحص ما قبل التشغيل — 2026-12-08 =====
+  ✔ كتل العرض المدعومة: 8
+  ✔ ملف الواجهة صالح (JSON)
+  ✔ watchlist/ofac-targets.txt موجود
+  ✔ watchlist/original-sources.txt موجود
+  ✔ tools/check_feeds.py موجود
+  ✔ tools/ofac_screen.py موجود
+  ✔ tools/archive_originals.py موجود
+  ✔ tools/daily_pipeline.sh موجود
+  ✔ tools/build_source_reliability.py موجود
+  ✔ tools/ensure_devserver.sh موجود
+  ✔ validators/check_language.py موجود
+  ✔ validators/validate_report.py موجود
+  ✔ المولّد: build_report.py
+  ✔ المولّد: blocks.py
+  ✔ المولّد: map_gulf.py
+  ✔ المولّد: verify.py
+  ✔ المولّد: build_site.py
+  ✔ المولّد: sync_from_brain.py
+  ✔ سجل موثوقية المصادر الأربعين موجود
+  ✔ sources/site.json موجود
+  ✔ base_url مضبوط: https://mda-bh.pages.dev
+  ✔ الدفتر الجامع موجود
+  ✔ خريطة رموز الأحداث موجودة
+  ✔ الدفتر الجامع يغطي أحدث واقعة مسجّلة (2026-12-08)
+  ✔ كل رموز التقرير مُحلّة (0)
+  ✔ لا خوادم معاينة قديمة معلّقة (8080/8090)
+  ✔ عدد عمليات المتصفح معقول (0)
+  ✔ تنبيه تشغيلي: مهام الخدمات (services) لا تنتهي بحكم تصميمها، وليست مهام عالقة
+  ✔ النسخة الاحتياطية على GitHub تضم تقرير اليوم بحجم مطابق
+  ✔ رقم الإصدار متسلسل وصحيح (قبل الكتابة) — ! إصدار مسجّل لتاريخ 2026-12-08 بالفعل — تحقق من منع التكرار
+  ! خادم المعاينة متوقف (3000) — شغّل tools/ensure_devserver.sh
+  ! لا مساعد اعتماد مضبوط لدفع نقطة الاستعادة
+  ! خادم المعاينة غير مستمع على 3000 — شغّل tools/ensure_devserver.sh 3000
+  ✘ حقول ناقصة في ملف الواجهة: ['hero_kpis']
+  ✘ الخط اليومي لم ينجح (failed): مصادر متعذرة ['UKMTO — الحوادث الأخيرة', 'قناة العربية', 'حساب @bna_en على X', 'Institute for the Study of War', 'حساب @UK_MTO على X', 'حساب @bahdiplomatic على X', 'حساب @YemenResistanc1 على X', 'حساب @spokespersonyem على X', 'حساب @CJFCSpox على X', 'حساب @ERYANIM على X'] · قيود معروفة ['حساب @bna_en على X'] · OFAC ok · الأصول ok
+----- النتيجة: نجح 30 · تحذير 3 · فشل 2 -----
+الحكم: ممنوع التسليم — أصلح الفشل أولًا
+elapsed_seconds=0.997279
