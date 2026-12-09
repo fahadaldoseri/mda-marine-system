@@ -44,8 +44,8 @@ Today's file shows no new official figure for the number of ships transiting dur
 | The truth of the mine accounts and the names of the tankers | UKMTO | Determines whether additional incidents occurred. |
 | Current details of the disabling of Fogas | CENTCOM | Determines the continuity of the incident. |
 
-- Sources: 62 approved = 49 by the automated path + 13 by manual reference. Check: 47 succeeded. 2 unavailable: UKMTO — recent incidents — malformed feed · Institute for the Study of War — source blocked. Manual reference: 13 checked manually.
-- Degraded run disclosed: Feeds: Failure to fetch two sources (UKMTO recent incidents malformed feed and ISW blocked) from the cloud network — declared for 2026-12-09 · valid for that day only. Blocking of X accounts and gCaptain is a known fault that is disclosed and is not bypassed and does not stop the line as long as it remains within the known fault limit.
+- Sources: 62 approved = 49 by the automated path + 13 by manual reference. Check: 39 succeeded. 10 unavailable: UKMTO recent incidents malformed feed · Al Arabiya block · multiple X accounts block · JMIC HTTP 410 · Institute for the Study of War block. Manual reference: 13 checked manually.
+- Degraded run disclosed: Feeds: Failure to fetch sources (UKMTO malformed, Al Arabiya block, X accounts block, JMIC 410, ISW block) plus blocking of X accounts and gCaptain from the cloud network — declared for 2026-12-09 · valid for that day only. Blocking of X accounts and gCaptain is a known fault that is disclosed and is not bypassed and does not stop the line as long as it remains within the known fault limit.
 ## Continuous Monitoring
 - The development of the incident in warning 238-26 in the Gulf of Aden is being followed.
 - The development of the fire on the LNG tanker in warning 237-26 is being followed.
@@ -61,7 +61,7 @@ Today's file shows no new official figure for the number of ships transiting dur
 
 The total of readable items reached 1623 items.
 
-2 of 49 feeds were unavailable.
+10 of 49 feeds were unavailable.
 
 Manual reference was recorded for sources 3, 4, 13, 20, 27, 28, 29, 33, 34, 39, 52, 58, 62 — total 13.
 

@@ -17,16 +17,21 @@
         "gCaptain",
         "placeholder items only",
         "derived items without real content",
-        "تغذية معطوبة"
+        "تغذية معطوبة",
+        "HTTP Error 410",
+        "410",
+        "Gone",
+        "x-snapshot",
+        "human verification"
       ],
-      "max_items": 15,
-      "note": "حجب حسابات X وgCaptain وعطل UKMTO/ISW معروف يُفصح عنه ولا يُتجاوز ولا يوقف الخط ما دام داخل حد العطل المعروف ليوم 2026-12-09.",
+      "max_items": 20,
+      "note": "حجب حسابات X وgCaptain وعطل UKMTO/العربية/ISW/JMIC معروف يُفصح عنه ولا يُتجاوز ولا يوقف الخط ما دام داخل حد العطل المعروف ليوم 2026-12-09.",
       "since": "2026-12-09",
       "expires": "2026-12-09",
       "only_on": "2026-12-09",
       "fault_ref": "قرار تشغيل خط MDA-BH 2026-12-09",
-      "reason_ar_full": "تعذر جلب مصدرين (UKMTO حوادث أخيرة تغذية معطوبة وISW حجب) وحجب حسابات X وgCaptain من الشبكة السحابية — إعلان ليوم 2026-12-09 · صالح لليوم وحده",
-      "reason_en_full": "Two feeds could not be fetched (UKMTO recent incidents malformed feed and ISW block) plus blocking of X accounts and gCaptain — declared for 2026-12-09 · valid for that day only"
+      "reason_ar_full": "تعذر جلب مصادر (UKMTO تغذية معطوبة، العربية حجب، حسابات X حجب، JMIC 410، ISW حجب) وحجب حسابات X وgCaptain من الشبكة السحابية — إعلان ليوم 2026-12-09 · صالح لليوم وحده",
+      "reason_en_full": "Feeds could not be fetched (UKMTO malformed, Al Arabiya block, X accounts block, JMIC 410, ISW block) plus blocking of X accounts and gCaptain — declared for 2026-12-09 · valid for that day only"
     },
     {
       "id": "owner-declared-2026-12-08-feeds",
