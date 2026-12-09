@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-09",
+ "mode": "collect-all",
+ "failed": 1,
+ "blocked": 0,
+ "passed": 6,
+ "rows": [
+  {
+   "step": "S040",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "write"
+  },
+  {
+   "step": "S050",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "write"
+  },
+  {
+   "step": "S065",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "write"
+  },
+  {
+   "step": "S070",
+   "status": "PASS",
+   "rc": 2,
+   "phase": "write"
+  },
+  {
+   "step": "S072",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "write"
+  },
+  {
+   "step": "S073",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "write"
+  },
+  {
+   "step": "S074",
+   "status": "FAIL",
+   "rc": 2,
+   "problems": [
+    "رمز الخروج 2"
+   ],
+   "phase": "write",
+   "log": "logs/runbook/2026-12-09/S074.log"
+  }
+ ],
+ "exit_code": 2,
+ "written_utc": "2026-12-09T04:37:34Z"
+}

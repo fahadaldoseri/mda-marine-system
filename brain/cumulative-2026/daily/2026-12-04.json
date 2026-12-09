@@ -1,31 +1,39 @@
 [
- {
-  "code": "NI-2026-12-04",
-  "date": "2026-12-04",
-  "sector": "خارج القطاعات",
-  "class": "no_incident",
-  "no_incident": true,
-  "title": "لا واقعة مسجّلة في المصادر الرسمية المفحوصة",
-  "description": "لا تحذير أمني جديد من UKMTO في فترة التقرير بحسب حساب UKMTO الرسمي المقروء عبر واجهة X الرسمية بأثر لاحق في 05/12/2026. لم يُنشر تقرير هذا اليوم، وفُحص حساب UKMTO وحده، فلا يُعدّ هذا السجل نفيًا لما لم يُفحص.",
-  "source": "حساب UKMTO الرسمي على X",
-  "confidence": "متوسطة",
-  "evidence_kind": "official_source",
-  "evidence_ref": "https://x.com/UK_MTO",
-  "source_url": "https://x.com/UK_MTO",
-  "retrieved_at": "2026-12-05T03:23:54Z",
-  "counted": false,
-  "sources_checked": [
-   {
-    "source_id": "ukmto_x",
+  {
+    "code": "NI-2026-12-04",
+    "date": "2026-12-04",
+    "sector": "خارج القطاعات",
+    "class": "no_incident",
+    "no_incident": true,
+    "title": "لا واقعة مسجّلة في المصادر الرسمية المفحوصة",
+    "description": "لا تحذير أمني جديد من UKMTO في فترة التقرير بحسب حساب UKMTO الرسمي المقروء عبر واجهة X الرسمية بأثر لاحق في 05/12/2026. لم يُنشر تقرير هذا اليوم، وفُحص حساب UKMTO وحده، فلا يُعدّ هذا السجل نفيًا لما لم يُفحص.",
     "source": "حساب UKMTO الرسمي على X",
-    "url": "https://x.com/UK_MTO",
-    "invoked": true,
-    "result": "قراءة X API الرسمية لمنشورات @UK_MTO بين 2026-11-29T04:00Z و2026-12-05T03:23Z: المنشور الوحيد في فترة التقرير 030400Z–040400Z DEC 26 هو UPDATE 119-JMIC ADVISORY NOTE (2026-12-03T15:26:26Z)، ولا تحذير أمني جديد.",
+    "confidence": "متوسطة",
+    "evidence_kind": "official_source",
+    "evidence_ref": "https://x.com/UK_MTO",
+    "source_url": "https://x.com/UK_MTO",
     "retrieved_at": "2026-12-05T03:23:54Z",
-    "http_status": 200,
-    "http_status_derived": true,
-    "http_status_basis": "مشتق من brain/feeds/x-api-snapshot-2026-12-05.json (schema x-api-snapshot/1، via official-api:x، fetched_utc=2026-12-05T03:08:12Z) — الحساب UK_MTO أعاد 5 منشورات بينها WARNING 229-26 في 2026-12-02T13:13:57Z وUPDATE 119-JMIC ADVISORY NOTE في 2026-12-03T15:26:26Z"
-   }
-  ]
- }
+    "counted": false,
+    "sources_checked": [
+      {
+        "source_id": "ukmto_x",
+        "source": "حساب UKMTO الرسمي على X",
+        "url": "https://x.com/UK_MTO",
+        "invoked": true,
+        "result": "قراءة X API الرسمية لمنشورات @UK_MTO بين 2026-11-29T04:00Z و2026-12-05T03:23Z: المنشور الوحيد في فترة التقرير 030400Z–040400Z DEC 26 هو UPDATE 119-JMIC ADVISORY NOTE (2026-12-03T15:26:26Z)، ولا تحذير أمني جديد.",
+        "retrieved_at": "2026-12-05T03:23:54Z",
+        "http_status": 200,
+        "http_status_derived": true,
+        "http_status_basis": "مشتق من brain/feeds/x-api-snapshot-2026-12-05.json (schema x-api-snapshot/1، via official-api:x، fetched_utc=2026-12-05T03:08:12Z) — الحساب UK_MTO أعاد 5 منشورات بينها WARNING 229-26 في 2026-12-02T13:13:57Z وUPDATE 119-JMIC ADVISORY NOTE في 2026-12-03T15:26:26Z"
+      }
+    ],
+    "update_of": null,
+    "parent_id": null,
+    "duplicate_of": "NI-2026-12-02",
+    "event_kind": "تكرار",
+    "link_basis": "source_url + title متطابقان مع NI-2026-12-02",
+    "link_evidence": "https://x.com/UK_MTO",
+    "link_status": "مرتبط",
+    "counts_as_new": false
+  }
 ]
