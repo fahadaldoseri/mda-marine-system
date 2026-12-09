@@ -1,0 +1,29 @@
+{"step": "S000", "status": "done", "rc": 0, "outputs": {}, "log": "logs/runbook/2026-12-09/S000.log", "attempt": 1, "elapsed_s": 6.352, "ts": "2026-12-09T04:36:20Z"}
+{"step": "S010", "status": "done", "rc": 0, "outputs": {}, "log": "logs/runbook/2026-12-09/S010.log", "attempt": 1, "elapsed_s": 14.774, "ts": "2026-12-09T04:36:35Z"}
+{"step": "S015", "status": "done", "rc": 0, "outputs": {}, "log": "logs/runbook/2026-12-09/S015.log", "attempt": 1, "elapsed_s": 2.177, "ts": "2026-12-09T04:36:37Z"}
+{"step": "S020", "status": "done_warn", "rc": 1, "outputs": {}, "log": "logs/runbook/2026-12-09/S020.log", "attempt": 1, "elapsed_s": 32.669, "ts": "2026-12-09T04:37:10Z"}
+{"step": "S030", "status": "done", "rc": 0, "outputs": {}, "log": "logs/runbook/2026-12-09/S030.log", "attempt": 1, "elapsed_s": 1.478, "ts": "2026-12-09T04:37:12Z"}
+{"step": "S032", "status": "done", "rc": 0, "outputs": {"feeds/feed-link-keys-2026-12-09.json": "274e32ee08a4760cc79496a8b8a7c3d7037ff9c1b918ee481bdcf9710592fac3"}, "log": "logs/runbook/2026-12-09/S032.log", "attempt": 1, "elapsed_s": 0.422, "ts": "2026-12-09T04:37:12Z"}
+{"step": "S060", "status": "done_warn", "rc": 1, "outputs": {}, "log": "logs/runbook/2026-12-09/S060.log", "attempt": 1, "elapsed_s": 1.293, "ts": "2026-12-09T04:37:14Z"}
+{"step": "S080", "status": "done_warn", "rc": 1, "outputs": {}, "log": "logs/runbook/2026-12-09/S080.log", "attempt": 1, "elapsed_s": 0.302, "ts": "2026-12-09T04:37:14Z"}
+{"step": "S090", "status": "done_warn", "rc": 1, "outputs": {}, "log": "logs/runbook/2026-12-09/S090.log", "attempt": 1, "elapsed_s": 0.313, "ts": "2026-12-09T04:37:15Z"}
+{"step": "W010", "status": "waiting_agent", "ts": "2026-12-09T04:37:15Z"}
+{"step": "W010", "status": "done", "outputs": {"reports/2026-12-09-sectioned.md": "185e3487a5dd74072a878dcbd8acc783d4ad790c20cc6ddbbbb58e12679d202b", "appendices/estimate-code-map.json": "cc0f06475731cea964e825715e8ed51979c66a2021050f6d84a3c3dbd6221e88"}, "ts": "2026-12-09T04:37:15Z"}
+{"step": "S040", "status": "done", "rc": 0, "outputs": {}, "log": "logs/runbook/2026-12-09/S040.log", "attempt": 1, "elapsed_s": 0.264, "ts": "2026-12-09T04:37:16Z"}
+{"step": "S050", "status": "done", "rc": 0, "outputs": {}, "log": "logs/runbook/2026-12-09/S050.log", "attempt": 1, "elapsed_s": 4.208, "ts": "2026-12-09T04:37:20Z"}
+{"step": "W030", "status": "waiting_agent", "ts": "2026-12-09T04:37:20Z"}
+{"step": "W030", "status": "done", "outputs": {"cumulative-2026/daily/2026-12-09.json": "ce333c261beb495899cc0705fd2c589db90dbc0110cb056726b4baedd7ec2a0b"}, "ts": "2026-12-09T04:37:21Z"}
+{"step": "S040", "status": "done", "rc": 0, "outputs": {}, "log": "logs/runbook/2026-12-09/S040.log", "attempt": 1, "elapsed_s": 0.266, "ts": "2026-12-09T04:37:21Z"}
+{"step": "S050", "status": "done", "rc": 0, "outputs": {}, "log": "logs/runbook/2026-12-09/S050.log", "attempt": 1, "elapsed_s": 3.928, "ts": "2026-12-09T04:37:25Z"}
+{"step": "S065", "status": "done", "rc": 0, "outputs": {"web/zones/2026-12-09.json": "d86ccf89caef171a1d755c77b8038b77a49c773e83bbaf138bc6f65a1aa6e220"}, "log": "logs/runbook/2026-12-09/S065.log", "attempt": 1, "elapsed_s": 0.283, "ts": "2026-12-09T04:37:26Z"}
+{"step": "W020", "status": "waiting_agent", "ts": "2026-12-09T04:37:26Z"}
+{"step": "W020", "status": "done", "outputs": {"web/meta/2026-12-09.json": "c8d8237433fed56f9267c7471f9a8b77c39525ef8a2db8b2d044e00099d3526d"}, "ts": "2026-12-09T04:37:26Z"}
+{"step": "S040", "status": "done", "rc": 0, "outputs": {}, "log": "logs/runbook/2026-12-09/S040.log", "attempt": 1, "elapsed_s": 0.255, "ts": "2026-12-09T04:37:27Z"}
+{"step": "S050", "status": "done", "rc": 0, "outputs": {}, "log": "logs/runbook/2026-12-09/S050.log", "attempt": 1, "elapsed_s": 3.915, "ts": "2026-12-09T04:37:31Z"}
+{"step": "S065", "status": "done", "rc": 0, "outputs": {"web/zones/2026-12-09.json": "d86ccf89caef171a1d755c77b8038b77a49c773e83bbaf138bc6f65a1aa6e220"}, "log": "logs/runbook/2026-12-09/S065.log", "attempt": 1, "elapsed_s": 0.369, "ts": "2026-12-09T04:37:31Z"}
+{"step": "S070", "status": "done_warn", "rc": 2, "outputs": {"web/zones/2026-12-09.json": "d86ccf89caef171a1d755c77b8038b77a49c773e83bbaf138bc6f65a1aa6e220", "web/meta/2026-12-09.json": "b04e3935d466b22c143ea4844fc362f10fbae841733d1d3ccb072b5313ec23d0"}, "log": "logs/runbook/2026-12-09/S070.log", "attempt": 1, "elapsed_s": 1.03, "ts": "2026-12-09T04:37:33Z"}
+{"step": "S071", "status": "failed", "rc": 2, "problems": ["فحص فشل (رمز 2): python3 validators/check_ledger_continuity.py --date 2026-12-09"], "log": "logs/runbook/2026-12-09/S071.log", "elapsed_s": 0.061, "ts": "2026-12-09T04:37:33Z"}
+{"step": "S071", "status": "done_warn", "rc": 2, "problems": ["فحص فشل (رمز 2): python3 validators/check_ledger_continuity.py --date 2026-12-09"], "log": "logs/runbook/2026-12-09/S071.log", "elapsed_s": 0.061, "continued": true, "ts": "2026-12-09T04:37:33Z"}
+{"step": "S072", "status": "done", "rc": 0, "outputs": {}, "log": "logs/runbook/2026-12-09/S072.log", "attempt": 1, "elapsed_s": 0.209, "ts": "2026-12-09T04:37:33Z"}
+{"step": "S073", "status": "done", "rc": 0, "outputs": {"appendices/incident-id-map.json": "02907e7afdc04e4aa1693f33ac80cdd8eb9ddd90a4afa37752afeba312f8d4b3"}, "log": "logs/runbook/2026-12-09/S073.log", "attempt": 1, "elapsed_s": 0.067, "ts": "2026-12-09T04:37:34Z"}
+{"step": "S074", "status": "failed", "rc": 2, "problems": ["رمز الخروج 2"], "log": "logs/runbook/2026-12-09/S074.log", "elapsed_s": 0.517, "ts": "2026-12-09T04:37:34Z"}
