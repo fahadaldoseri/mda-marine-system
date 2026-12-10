@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-10",
+ "mode": "collect-all",
+ "failed": 1,
+ "blocked": 0,
+ "passed": 3,
+ "rows": [
+  {
+   "step": "S000",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "verify"
+  },
+  {
+   "step": "S010",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "ingest"
+  },
+  {
+   "step": "S015",
+   "status": "PASS",
+   "rc": 0,
+   "phase": "ingest"
+  },
+  {
+   "step": "S020",
+   "status": "FAIL",
+   "rc": 2,
+   "problems": [
+    "رمز الخروج 2"
+   ],
+   "phase": "ingest",
+   "log": "logs/runbook/2026-12-10/S020.log"
+  }
+ ],
+ "exit_code": 2,
+ "written_utc": "2026-12-10T04:25:08Z"
+}

@@ -1,0 +1,24 @@
+  تغذيات مرصودة: 66
+  نجح: 38 مصدرًا (47 مسارًا) · فشل: 11 مصدرًا · يُفحص بالمتصفح: 0 · عناصر مقروءة: 1438
+  ◻ مرجعية تُراجع يدويًا: 13 مصدرًا · الأرقام: [3, 4, 13, 20, 27, 28, 29, 33, 34, 39, 52, 58, 62]
+   ✘ 14 قناة العربية: all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)
+   ✘ 17 حساب @bna_en على X: all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403) | official:bna-en-rss-local: حجب مصدر — human verification page (HTTP 405) | official:bna-en-rss: حجب مصدر — human verification page (HTTP 405)
+   ✘ 24 وكالة الأنباء القطرية (قنا): all routes failed: primary: The read operation timed out · curl رمز 28 | browser: مسار المتصفح فشل — TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://qna.org.qa/en/RSS-Feeds", waiting until "domcontentloaded"
+
+   ✘ 31 JMIC: all routes failed: primary: HTTP Error 410: Gone · HTTP Error 410 عبر curl
+   ✘ 48 Institute for the Study of War: all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403)
+   ✘ 15 حساب @UK_MTO على X: all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: أحدث لقطة أقدم من 24 ساعة
+   ✘ 18 حساب @bahdiplomatic على X: all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official:mofa-bh-news-ar: حجب مصدر — human verification page (HTTP 405) | official-api:x-snapshot: x-snapshot: أحدث لقطة أقدم من 24 ساعة
+   ✘ 56 حساب @YemenResistanc1 على X: all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: أحدث لقطة أقدم من 24 ساعة
+   ✘ 57 حساب @spokespersonyem على X: all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: أحدث لقطة أقدم من 24 ساعة
+   ✘ 60 حساب @CJFCSpox على X: all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: أحدث لقطة أقدم من 24 ساعة
+   ✘ 61 حساب @ERYANIM على X: all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403) | official-api:x-snapshot: x-snapshot: أحدث لقطة أقدم من 24 ساعة
+   ◐ 32 IMB/ICC — القرصنة: محتوى متقادم — عمر أحدث مادة 55 يومًا
+   ◐ 49 Sanaa Center: محتوى متقادم — عمر أحدث مادة 23 يومًا
+  ✔ حُفظ: feeds-2026-12-10.json / .md / .status.json — الحالة: failed
+   ملاحظة: تسخين الصفحة لم يكتمل — TimeoutError
+   ملاحظة: تسخين الصفحة لم يكتمل — TimeoutError
+   ملاحظة: تسخين الصفحة لم يكتمل — TimeoutError
+elapsed_seconds=430.375409
