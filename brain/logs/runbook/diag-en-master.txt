@@ -1,0 +1,24 @@
+rc=2
+✘ STRUCTURE_MISMATCH: nonempty_lines Arabic=69 English=64
+✘ NUMBER_MISMATCH: aligned_line=52 Arabic=['49', '49'] English=[]
+✘ NUMBER_MISMATCH: aligned_line=53 Arabic=['1560'] English=[]
+✘ STRUCTURE_MISMATCH: aligned_line=54 Arabic=text English=h2
+✘ NUMBER_MISMATCH: aligned_line=54 Arabic=['10', '49'] English=[]
+✘ NUMBER_MISMATCH: aligned_line=55 Arabic=['3', '4', '13', '20', '27', '28', '29', '33', '34', '39', '52', '58', '62', '13'] English=['1', '1']
+✘ STRUCTURE_MISMATCH: aligned_line=56 Arabic=text English=list
+✘ NUMBER_MISMATCH: aligned_line=56 Arabic=['14', '32', '1'] English=[]
+✘ STRUCTURE_MISMATCH: aligned_line=57 Arabic=text English=list
+✘ NUMBER_MISMATCH: aligned_line=57 Arabic=['14', '17', '31', '38', '48', '15', '18', '56', '57', '60', '61', '42'] English=[]
+✘ STRUCTURE_MISMATCH: aligned_line=58 Arabic=text English=list
+✘ STRUCTURE_MISMATCH: aligned_line=60 Arabic=text English=list
+✘ NUMBER_MISMATCH: aligned_line=60 Arabic=['1', '1'] English=['238', '26', '08', '12', '2026']
+✘ NUMBER_MISMATCH: aligned_line=61 Arabic=[] English=['237', '26', '07', '12', '2026']
+✘ NUMBER_MISMATCH: aligned_line=62 Arabic=[] English=['236', '26', '07', '12', '2026']
+✘ NUMBER_MISMATCH: aligned_line=63 Arabic=[] English=['9012886', '06', '12', '2026']
+✘ STRUCTURE_MISMATCH: aligned_line=64 Arabic=h2 English=list
+✘ NUMBER_MISMATCH: aligned_line=64 Arabic=[] English=['151', '03', '12', '2026', '146']
+EN_MASTER_MEASURE: bytes=5894 nonempty_lines=64 headings=13 table_rows=15 number_tokens=100 arabic_chars=0 sha256=e1deefbb0954bc21790d15cf1fe0a3b7c19969796eab569ef7ee8833cf1e56dc
+
+
+AR[52]=فُحصت 49 تغذية من 49 تغذية.
+EN[52]=Available feeds were checked. Blocking of X accounts and gCaptain is a known fault that is disclosed.
