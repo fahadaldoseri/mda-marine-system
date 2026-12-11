@@ -598,6 +598,7 @@
         "tests": [
           "tests/test_runbook_engine.sh",
           "tests/test_runbook_timings.py",
+          "tests/test_runbook_failure_excerpt.py",
           "tests/test_ofac.sh",
           "tests/test_language.sh",
           "tests/test_feed_counters.py",
