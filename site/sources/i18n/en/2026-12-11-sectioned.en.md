@@ -67,7 +67,7 @@ The source reviewed contains no operational directives issued by an official bod
 The latest UKMTO warning in the source is 238-26, dated 08/12/2026, and its full text is not confirmed in the file. No other active warning is confirmed in the source.
 
 ## IMO Record and Confirmed Incidents
-Approved sources 62; 49 feeds checked, 47 succeeded, 2 failed, and the total of readable items is 1428; manual reference 13. No absence of any incident can be inferred from this.
+Approved sources: 62; 49 feeds were checked, 47 succeeded, 2 failed, and 1428 items were read; 13 under manual review. No absence of any incident can be inferred from this.
 
 ## Situation Reading and Indicator Analysis
 The strongest indicators in the source (the report of the burning tanker, the report of the MQM-170 drone, and the threat to block ships linked to Israel) are all officially unconfirmed. The only confirmed item is CENTCOM's announcement on 06/12/2026 of the disabling of a tanker. The assessment does not rise to High unless an official report confirms the incident.
@@ -91,7 +91,7 @@ Manual reference was recorded for sources 3, 4, 13, 20, 27, 28, 29, 33, 34, 39, 
 
 Stale sources were flagged under the 14-day limit: 32 — count 1; they were not relied on alone to establish any new incident.
 
-Source paths 14, 17, 24, 31, 37, 38, 48 failed in sub-attempts, while the overall feed status remained successful through the approved alternative paths.
+Retrieval of source paths 14, 17, 24, 31, 37, 38 and 48 was unsuccessful in sub-attempts, while the overall feed status remained successful through the approved alternative paths.
 
 No feed was empty, and no limitation is hidden from the reader.
 
