@@ -29,10 +29,10 @@ Overall level: Medium — highest sector: Strait of Hormuz.
 | Strait of Hormuz | Medium | Report of a burning tanker and a drone shootdown; no confirmed official report on the day. |
 | Gulf of Oman | Medium | Tanker disabled on 06/12/2026, with no new official development since that date. |
 | Arabian Gulf | Medium | Threat to block ships linked to Israel, with no confirmed action. |
-| Bab el-Mandeb and Red Sea | Low | No new report in the source. |
-| Arabian Sea | Low | No new report in the source. |
-| Horn of Africa | Low | No new report in the source. |
-| Indian Ocean | Low | No new report in the source. |
+| Bab el-Mandeb and Red Sea | Low | The source contains no new incident for this sector. |
+| Arabian Sea | Low | No new indication was recorded in the source for this sector. |
+| Horn of Africa | Low | The source holds no new report on this sector. |
+| Indian Ocean | Low | Nothing new for this sector appears in the source. |
 
 Why it did not rise further: the source did not confirm a complete official report of a new incident on 11/12/2026, and the reports of the burning tanker and of retaliatory strikes are unconfirmed.
 What would raise or lower it: an official UKMTO or JMIC report confirming that a tanker in Hormuz was struck would raise the strait's rating to High; the absence of official confirmation within 24 hours keeps it at Medium.
