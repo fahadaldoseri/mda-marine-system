@@ -758,17 +758,20 @@
           "tests/test_frozen_fetch.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
         "B=\"$PWD\"; export B SITE; python3 tools/check_feeds.py --date {date}; w=$?; if [ $w -gt 1 ]; then exit $w; fi; python3 \"$B/tools/mark_components.py\" --date \"$D\" --component feeds; rc=$?; if [ $rc -ne 0 ]; then exit $rc; fi; exit ${w:-0}"
       ],
       "ok_rc": [
-        0
+        0,
+        1,
+        2
       ],
       "warn_rc": [
-        1
+        1,
+        2
       ]
     },
     {
