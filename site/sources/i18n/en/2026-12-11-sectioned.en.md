@@ -64,7 +64,11 @@ The source reviewed contains no operational directives issued by an official bod
 - MN-2026-12-11-04 · Windward · extension of tanker attacks to UAE anchorages (08/12/2026) · Arabian Gulf.
 
 ## Active warnings and advisories
-The latest UKMTO warning in the source is 238-26, dated 08/12/2026, and its full text is not confirmed in the file. No other active warning is confirmed in the source.
+| Source | Warning or advisory | What the source reports officially | Status |
+|---|---|---|---|
+| UKMTO | Warning 238-26 as an attack, dated 08/12/2026 | Latest UKMTO warning in the source; its full text is not confirmed in the file. | Not confirmed in the source |
+
+No other active warning is confirmed in the source.
 
 ## IMO Record and Confirmed Incidents
 Approved sources: 62; 49 feeds were checked, 47 succeeded, 2 failed, and 1428 items were read; 13 under manual review. No absence of any incident can be inferred from this.
