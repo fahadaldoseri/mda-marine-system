@@ -63,7 +63,7 @@ The source reviewed contains no operational directives issued by an official bod
 - MN-2026-12-11-03 · straits.live · report of the seizure of an MQM-170 drone over the strait (11/12/2026) · non-independent report.
 - MN-2026-12-11-04 · Windward · extension of tanker attacks to UAE anchorages (08/12/2026) · Arabian Gulf.
 
-## Active Warnings and Alerts
+## Active warnings and advisories
 The latest UKMTO warning in the source is 238-26, dated 08/12/2026, and its full text is not confirmed in the file. No other active warning is confirmed in the source.
 
 ## IMO Record and Confirmed Incidents
