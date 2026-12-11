@@ -1,165 +1,637 @@
 {
-  "title": "التقرير اليومي لأمن الملاحة",
-  "subtitle": "مركز الوعي بالمجال البحري — مملكة البحرين",
-  "date_label": "11/12/2026",
-  "headline": "أدرجت UKMTO التحذير 238-26 بصيغة هجوم في 08/12/2026، ونقلت مواقع بحرية رواية غير مؤكدة عن ناقلة نفط محترقة شرق مضيق هرمز في 11/12/2026.",
-  "lede": "المستوى العام متوسط. ويظل مضيق هرمز وخليج عُمان والخليج العربي أعلى القطاعات عند مستوى متوسط.",
-  "threat_level": "متوسط",
-  "footer_note": "لم يُجلب سجل المنظمة البحرية الدولية (IMO) في هذا الإصدار بسبب فشل الجلب، ولا يُستند إلى عدده في هذا التقرير.",
-  "threat_zone_levels": {
-    "Z1": "متوسط",
-    "Z2": "منخفض",
-    "Z3": "منخفض",
-    "Z4": "منخفض",
-    "Z5": "منخفض"
+ "title": "التقرير اليومي لأمن الملاحة",
+ "subtitle": "مركز الوعي بالمجال البحري — مملكة البحرين",
+ "date_label": "11/12/2026",
+ "headline": "أدرجت UKMTO التحذير 238-26 بصيغة هجوم في 08/12/2026، ونقلت مواقع بحرية رواية غير مؤكدة عن ناقلة نفط محترقة شرق مضيق هرمز في 11/12/2026.",
+ "lede": "المستوى العام متوسط. ويظل مضيق هرمز وخليج عُمان والخليج العربي أعلى القطاعات عند مستوى متوسط.",
+ "threat_level": "متوسط",
+ "footer_note": "لم يُجلب سجل المنظمة البحرية الدولية (IMO) في هذا الإصدار بسبب فشل الجلب، ولا يُستند إلى عدده في هذا التقرير.",
+ "threat_zone_levels": {
+  "Z1": "متوسط",
+  "Z2": "منخفض",
+  "Z3": "منخفض",
+  "Z4": "منخفض",
+  "Z5": "منخفض"
+ },
+ "threat_zones": {
+  "overall": "متوسط",
+  "rank": 2,
+  "top_zone": "مضيق هرمز وخليج عُمان والخليج العربي",
+  "window": "خلال 24 ساعة السابقة",
+  "counter": {
+   "total": 4,
+   "qualifying": 1,
+   "confirmed": 0,
+   "probable": 1,
+   "unconfirmed_qualifying": 0,
+   "unconfirmed_total": 3,
+   "excluded": 2,
+   "nonspatial": 1
   },
-  "threat_zones": {
-    "overall": "متوسط",
+  "zones": [
+   {
+    "id": "Z1",
+    "name": "مضيق هرمز وخليج عُمان والخليج العربي",
+    "level": "متوسط",
     "rank": 2,
-    "top_zone": "مضيق هرمز وخليج عُمان والخليج العربي",
-    "window": "خلال 24 ساعة السابقة",
-    "counter": {
-      "total": 4,
-      "qualifying": 1,
-      "confirmed": 0,
-      "probable": 1,
-      "unconfirmed_qualifying": 0,
-      "unconfirmed_total": 3,
-      "excluded": 2,
-      "nonspatial": 1
-    },
-    "zones": [
-      {
-        "id": "Z1",
-        "name": "مضيق هرمز وخليج عُمان والخليج العربي",
-        "level": "متوسط",
-        "rank": 2,
-        "confirmed": 0,
-        "probable": 1,
-        "qualifying": 1,
-        "carry_over": false
-      },
-      {
-        "id": "Z2",
-        "name": "باب المندب والبحر الأحمر",
-        "level": "منخفض",
-        "rank": 1,
-        "confirmed": 0,
-        "probable": 0,
-        "qualifying": 0,
-        "carry_over": false
-      },
-      {
-        "id": "Z3",
-        "name": "بحر العرب",
-        "level": "منخفض",
-        "rank": 1,
-        "confirmed": 0,
-        "probable": 0,
-        "qualifying": 0,
-        "carry_over": false
-      },
-      {
-        "id": "Z4",
-        "name": "القرن الأفريقي",
-        "level": "منخفض",
-        "rank": 1,
-        "confirmed": 0,
-        "probable": 0,
-        "qualifying": 0,
-        "carry_over": false
-      },
-      {
-        "id": "Z5",
-        "name": "المحيط الهندي",
-        "level": "منخفض",
-        "rank": 1,
-        "confirmed": 0,
-        "probable": 0,
-        "qualifying": 0,
-        "carry_over": false
-      }
-    ]
-  },
-  "decision_card": {
-    "risk": "متوسط",
-    "risk_kind": "med",
-    "risk_ref": "بطاقة الترويسة: مستوى التهديد"
-  },
-  "map": {
-    "points": [],
-    "points_note": "",
-    "points_stats": {
-      "events": 0,
-      "with_area": 0,
-      "drawn": 0,
-      "exact": 0,
-      "approximate": 0,
-      "off_map": 0,
-      "excluded": 0,
-      "confirmed": 0,
-      "probable": 0,
-      "unconfirmed": 0,
-      "not_qualifying": 0,
-      "status_unknown": 0
-    }
-  },
-  "sources_approved": 62,
-  "sources_checked": 49,
-  "sources_ok": 46,
-  "sources_failed": 3,
-  "sources_manual_reference": [
-    3,
-    4,
-    13,
-    20,
-    27,
-    28,
-    29,
-    33,
-    34,
-    39,
-    52,
-    58,
-    62
-  ],
-  "sources_manual_reference_count": 13,
-  "sources_line": "المصادر: 62 معتمدة = 49 بالمسار الآلي + 13 بالمرجعية اليدوية. الفحص: 46 ناجحة. 3 متعذّر: IMO — سجل الحوادث المؤكدة — حجب المصدر · JMIC — تغذية معطوبة · Institute for the Study of War — حجب المصدر. المرجعية اليدوية: 13 يُفحص يدويًا.",
-  "report_schema_version": "2.1",
-  "version": "و ب 11/12/26",
-  "generated_label": "2026-12-11T10:51:11Z",
-  "window": "خلال 24 ساعة السابقة (UTC)",
-  "classification": "عام",
-  "ledger_url": "/data/ledger/2026-12-11.json",
-  "report_path": "/reports/2026-12-11-sectioned.md",
-  "event_count": 4,
-  "sources_cited": 3,
-  "description": "مركز الوعي البحري — مملكة البحرين · 11/12/2026 · فترة التقرير: خلال 24 ساعة السابقة (UTC)",
-  "notice": "نسخة ويب من التقرير اليومي. المصادر المعتمدة 62 مصدرًا؛ 49 مرصودة آليًا، 46 ناجحة، 3 متعذّر، و13 يُفحص يدويًا.",
-  "changes": [
-    {
-      "kind": "new",
-      "code": "MN-2026-12-11-01",
-      "ref": "UKMTO",
-      "text": "تحذير UKMTO 238-26 بصيغة هجوم · 08/12/2026"
-    },
-    {
-      "kind": "new",
-      "code": "MN-2026-12-11-02",
-      "ref": "straits.live",
-      "text": "بلاغ غير مؤكد — رواية عن ناقلة نفط أصابها لغم بحري واشتعلت شرق مضيق هرمز · 11/12/2026"
-    },
-    {
-      "kind": "new",
-      "code": "MN-2026-12-11-03",
-      "ref": "straits.live",
-      "text": "رواية إيرانية عن الاستيلاء على مسيّرة MQM-170 فوق مضيق هرمز · 11/12/2026"
-    },
-    {
-      "kind": "new",
-      "code": "MN-2026-12-11-04",
-      "ref": "Windward",
-      "text": "هجمات على الناقلات تمتد من مضيق هرمز إلى مراسي الإمارات · 08/12/2026"
-    }
+    "confirmed": 0,
+    "probable": 1,
+    "qualifying": 1,
+    "carry_over": false
+   },
+   {
+    "id": "Z2",
+    "name": "باب المندب والبحر الأحمر",
+    "level": "منخفض",
+    "rank": 1,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": false
+   },
+   {
+    "id": "Z3",
+    "name": "بحر العرب",
+    "level": "منخفض",
+    "rank": 1,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": false
+   },
+   {
+    "id": "Z4",
+    "name": "القرن الأفريقي",
+    "level": "منخفض",
+    "rank": 1,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": false
+   },
+   {
+    "id": "Z5",
+    "name": "المحيط الهندي",
+    "level": "منخفض",
+    "rank": 1,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": false
+   }
   ]
+ },
+ "decision_card": {
+  "risk": "متوسط",
+  "risk_kind": "med",
+  "risk_ref": "بطاقة الترويسة: مستوى التهديد",
+  "changed": [
+   "نشرت UKMTO التحذير 238-26 بصيغة هجوم في 08/12/2026، ونُقلت رواية غير مؤكدة عن ناقلة محترقة شرق مضيق هرمز في 11/12/2026."
+  ],
+  "action": [
+   "لا توجيه تشغيلي صادر عن جهة رسمية في المادة المفحوصة."
+  ],
+  "watch": [
+   "بلاغ UKMTO أو JMIC عن الناقلة المحترقة شرق هرمز في 11/12/2026.",
+   "نص التحذير 238-26 الكامل.",
+   "بيان CENTCOM عن الضربات المزعومة أو عمليات الحصار."
+  ],
+  "basis": "التقدير متوسط وفق بطاقة القطاعات؛ الروايات غير المؤكدة لا ترفع المستوى دون بلاغ رسمي."
+ },
+ "map": {
+  "points": [
+   {
+    "code": "MN-2026-12-11-02",
+    "area": "مضيق هرمز",
+    "lat": 26.56,
+    "lon": 56.4,
+    "precision": "approximate",
+    "surface": "main",
+    "basis": "الموقع التقريبي لواقعة «بلاغ غير مؤكد — رواية عن ناقلة نفط أصابها لغم بحري واشتعلت شرق مضيق هرمز · 11/12/2026» داخل منطقة مضيق هرمز وفق المِرساة المعتمدة",
+    "source": "IMO — Strait of Hormuz TSS chart (Ships' Routeing) · audit-2026-10-30/imo-tss/imo-tss-derived.json",
+    "label": "بلاغ غير مؤكد — رواية عن ناقلة نفط أصابها لغم بحري واشتعلت شرق مضيق هرمز · 11/12/2026",
+    "confirmation": "unconfirmed",
+    "qualifying": false,
+    "zone": "Z1",
+    "class": "نقل إعلامي"
+   },
+   {
+    "code": "MN-2026-12-11-03",
+    "area": "مضيق هرمز",
+    "lat": 26.56,
+    "lon": 56.4,
+    "precision": "approximate",
+    "surface": "main",
+    "basis": "الموقع التقريبي لواقعة «رواية إيرانية عن الاستيلاء على مسيّرة MQM-170 فوق مضيق هرمز · 11/12/2026» داخل منطقة مضيق هرمز وفق المِرساة المعتمدة",
+    "source": "IMO — Strait of Hormuz TSS chart (Ships' Routeing) · audit-2026-10-30/imo-tss/imo-tss-derived.json",
+    "label": "رواية إيرانية عن الاستيلاء على مسيّرة MQM-170 فوق مضيق هرمز · 11/12/2026",
+    "confirmation": "unconfirmed",
+    "qualifying": false,
+    "zone": "Z1",
+    "class": "نقل إعلامي"
+   },
+   {
+    "code": "MN-2026-12-11-04",
+    "area": "الإمارات - الخليج العربي",
+    "lat": 25.2,
+    "lon": 54.6,
+    "precision": "approximate",
+    "surface": "main",
+    "basis": "الموقع التقريبي لواقعة «هجمات على الناقلات تمتد من مضيق هرمز إلى مراسي الإمارات · 08/12/2026» داخل منطقة الإمارات - الخليج العربي وفق المِرساة المعتمدة",
+    "source": "appendices/area-coordinates.json — مِرساة «مقابل السواحل الإماراتية»",
+    "label": "هجمات على الناقلات تمتد من مضيق هرمز إلى مراسي الإمارات · 08/12/2026",
+    "confirmation": "probable",
+    "qualifying": true,
+    "zone": "Z1",
+    "class": "نقل مهني"
+   }
+  ],
+  "points_note": "",
+  "points_stats": {
+   "events": 4,
+   "with_area": 3,
+   "drawn": 3,
+   "exact": 0,
+   "approximate": 3,
+   "off_map": 0,
+   "excluded": 0,
+   "confirmed": 0,
+   "probable": 1,
+   "unconfirmed": 0,
+   "not_qualifying": 2,
+   "status_unknown": 0
+  }
+ },
+ "sources_approved": 62,
+ "sources_checked": 49,
+ "sources_ok": 46,
+ "sources_failed": 3,
+ "sources_manual_reference": [
+  3,
+  4,
+  13,
+  20,
+  27,
+  28,
+  29,
+  33,
+  34,
+  39,
+  52,
+  58,
+  62
+ ],
+ "sources_manual_reference_count": 13,
+ "sources_line": "المصادر: 62 معتمدة = 49 بالمسار الآلي + 13 بالمرجعية اليدوية. الفحص: 46 ناجحة. 3 متعذّر: IMO — سجل الحوادث المؤكدة — حجب المصدر · JMIC — تغذية معطوبة · Institute for the Study of War — حجب المصدر. المرجعية اليدوية: 13 يُفحص يدويًا.",
+ "report_schema_version": "2.1",
+ "version": "و ب 11/12/26",
+ "generated_label": "2026-12-11T10:51:11Z",
+ "window": "خلال 24 ساعة السابقة (UTC)",
+ "classification": "عام",
+ "ledger_url": "/data/ledger/2026-12-11.json",
+ "report_path": "/reports/2026-12-11-sectioned.md",
+ "event_count": 4,
+ "sources_cited": 3,
+ "description": "مركز الوعي البحري — مملكة البحرين · 11/12/2026 · فترة التقرير: خلال 24 ساعة السابقة (UTC)",
+ "notice": "نسخة ويب من التقرير اليومي. المصادر المعتمدة 62 مصدرًا؛ 49 مرصودة آليًا، 46 ناجحة، 3 متعذّر، و13 يُفحص يدويًا.",
+ "changes": [
+  {
+   "kind": "new",
+   "code": "MN-2026-12-11-01",
+   "ref": "UKMTO",
+   "text": "تحذير UKMTO 238-26 بصيغة هجوم · 08/12/2026"
+  },
+  {
+   "kind": "new",
+   "code": "MN-2026-12-11-02",
+   "ref": "straits.live",
+   "text": "بلاغ غير مؤكد — رواية عن ناقلة نفط أصابها لغم بحري واشتعلت شرق مضيق هرمز · 11/12/2026"
+  },
+  {
+   "kind": "new",
+   "code": "MN-2026-12-11-03",
+   "ref": "straits.live",
+   "text": "رواية إيرانية عن الاستيلاء على مسيّرة MQM-170 فوق مضيق هرمز · 11/12/2026"
+  },
+  {
+   "kind": "new",
+   "code": "MN-2026-12-11-04",
+   "ref": "Windward",
+   "text": "هجمات على الناقلات تمتد من مضيق هرمز إلى مراسي الإمارات · 08/12/2026"
+  }
+ ],
+ "glossary": {
+  "UKMTO": "مركز التجارة البحرية البريطاني: يتلقى بلاغات الحوادث في المنطقة.",
+  "JMIC": "مركز المعلومات البحرية المشترك بالقوات البحرية المشتركة.",
+  "CENTCOM": "القيادة المركزية الأمريكية: تغطي الشرق الأوسط وآسيا الوسطى.",
+  "MN-": "رمز الواقعة الداخلي: MN-YYYY-MM-DD-NN.",
+  "الواقعة": "بلاغ أمني لم يثبت كونه هجومًا بعد.",
+  "IMO": "المنظمة البحرية الدولية: المرجع الرسمي لسجل الحوادث."
+ },
+ "distribution_rule": "لا تقدير احتمالي رقمي: المادة الرسمية لا تسمّي فاعلًا ولا تصرّح بوجود صلة",
+ "hypotheses": [
+  {
+   "statement": "رواية الاستيلاء على مسيّرة MQM-170 فوق مضيق هرمز صحيحة.",
+   "support": "إعلان الجيش الإيراني في 11/12/2026 كما نقله straits.live.",
+   "against": "لا يوجد تأكيد مستقل في المادة.",
+   "likelihood": "لا تقدير رقمي: المادة لا تحتوي تأكيدًا مستقلًا.",
+   "likelihood_kind": "unmeasurable"
+  },
+  {
+   "statement": "ضربات الرد الإيرانية المذكورة في 11/12/2026 وقعت فعلًا.",
+   "support": "تقرير TradeWinds في 11/12/2026.",
+   "against": "لم تُنسب الضربات إلى جهة بتأكيد رسمي، ولا يوجد بلاغ رسمي في المادة.",
+   "likelihood": "لا تقدير رقمي: المادة لا تثبت الواقعة من مصدر رسمي.",
+   "likelihood_kind": "unmeasurable"
+  },
+  {
+   "statement": "اشتعال ناقلة نفط شرق مضيق هرمز بعد إصابتها بلغم وقع فعلًا.",
+   "support": "رواية straits.live في 11/12/2026.",
+   "against": "لم يظهر هذا البلاغ في تحذيرات UKMTO أو نشرات JMIC المفحوصة في ملف اليوم.",
+   "likelihood": "لا تقدير رقمي: الرواية غير مؤكدة في المصادر الرسمية المفحوصة.",
+   "likelihood_kind": "unmeasurable"
+  }
+ ],
+ "hero_kpis": [
+  {
+   "id": "ukmto-reports",
+   "row": 1,
+   "title": "بلاغات UKMTO المرصودة",
+   "title_en": "Monitored UKMTO reports",
+   "tag": "Z1",
+   "tag_en": "Z1",
+   "source": "سجل الوقائع الرسمي UKMTO",
+   "value": "1",
+   "detail": "سجلات فريدة مصدرها UKMTO في سجل اليوم: 1",
+   "label": "بلاغات UKMTO المرصودة",
+   "note": "سجلات فريدة مصدرها UKMTO في سجل اليوم: 1؛ آخر تحديث المصدر: 11/12/2026.",
+   "accent": "warn",
+   "cumulative": "254",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "qualifying-incidents",
+   "row": 1,
+   "title": "وقائع مستوفية لمعيار الاحتساب",
+   "title_en": "Incidents meeting the counting criterion",
+   "tag": "",
+   "tag_en": "",
+   "source": "web/zones/{date}.json · counter",
+   "value": "1",
+   "detail": "0 مؤكدة + 1 مرجّحة + 0 غير مؤكدة مؤهلة",
+   "label": "وقائع مستوفية لمعيار الاحتساب",
+   "note": "0 مؤكدة + 1 مرجّحة + 0 غير مؤكدة مؤهلة؛ آخر تحديث المصدر: 11/12/2026.",
+   "accent": "warn"
+  },
+  {
+   "id": "unconfirmed-narratives",
+   "row": 1,
+   "title": "روايات لم تتأكد",
+   "title_en": "Unconfirmed accounts",
+   "tag": "التأهل للمعيار لا يعني الإثبات",
+   "tag_en": "Meeting the counting criterion does not establish confirmation",
+   "source": "سجل الوقائع الرسمي · روايات لم تثبت",
+   "value": "2",
+   "detail": "2 روايتان في سجل اليوم · لم تثبت أيٌّ منها",
+   "label": "روايات لم تتأكد",
+   "note": "2 روايتان في سجل اليوم · لم تثبت أيٌّ منها؛ آخر تحديث المصدر: 11/12/2026.",
+   "accent": "warn",
+   "cumulative": "47",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "proven-zones",
+   "row": 1,
+   "title": "وقائع مثبتة",
+   "title_en": "Confirmed incidents",
+   "tag": "Z2 · Z3 · Z4",
+   "tag_en": "Z2 · Z3 · Z4",
+   "source": "web/zones/{date}.json · Z2–Z4",
+   "value": "0",
+   "detail": "لا توجد وقائع مثبتة في هذه القطاعات خلال فترة التقرير",
+   "label": "وقائع مثبتة",
+   "note": "0 وقائع مثبتة في Z2 · Z3 · Z4 خلال فترة التقرير؛ آخر تحديث المصدر: 11/12/2026.",
+   "accent": "info"
+  },
+  {
+   "id": "imo-confirmed-incidents",
+   "row": 2,
+   "title": "سجل الحوادث المؤكدة من IMO",
+   "title_en": "IMO confirmed incidents log",
+   "tag": "بطاقة دائمة",
+   "tag_en": "Permanent card",
+   "source": "appendices/imo-incidents.json + https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+   "value": "0",
+   "detail": "لا زيادة بين التحديثين؛ الإجمالي 156 حادثة مؤكدة حتى 10/12/2026",
+   "label": "سجل الحوادث المؤكدة من IMO",
+   "note": "لا زيادة بين التحديثين؛ الإجمالي 156 حادثة مؤكدة حتى 10/12/2026؛ آخر تحديث المصدر: 10/12/2026.",
+   "accent": "info",
+   "cumulative": "156",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "imo-seafarer-deaths",
+   "row": 2,
+   "title": "أعداد الوفيات من IMO",
+   "title_en": "Seafarer deaths recorded by IMO",
+   "tag": "بطاقة دائمة",
+   "tag_en": "Permanent card",
+   "source": "appendices/imo-incidents.json + https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+   "value": "0",
+   "detail": "لا زيادة بين التحديثين؛ الإجمالي 26 وفاة بحّار مؤكدة حتى 10/12/2026",
+   "label": "أعداد الوفيات من IMO",
+   "note": "لا زيادة بين التحديثين؛ الإجمالي 26 وفاة بحّار مؤكدة حتى 10/12/2026؛ آخر تحديث المصدر: 10/12/2026.",
+   "accent": "info",
+   "cumulative": "26",
+   "updated": "2026-12-10"
+  }
+ ],
+ "hero_risk_patterns": [
+  "هجوم",
+  "حريق",
+  "ألغام"
+ ],
+ "official_cards": [
+  {
+   "id": "imo-seafarer-deaths",
+   "title": "أعداد الوفيات من IMO",
+   "title_en": "IMO seafarer fatalities",
+   "basis": "رسمي — قائمة IMO للوقائع المؤكدة",
+   "basis_en": "Official — IMO confirmed incidents list",
+   "source_label": "appendices/imo-incidents.json + https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+   "source_label_en": "IMO — confirmed incidents list",
+   "layers": {
+    "daily": {
+     "label": "عدد اليوم",
+     "label_en": "Today",
+     "state": "shown",
+     "value": "0",
+     "value_en": "0",
+     "source": "قائمة IMO الرسمية؛ الفرق بين القراءة الحالية والسابقة = 0",
+     "source_en": "Official IMO list; difference from the previous reading = 0"
+    },
+    "cumulative": {
+     "label": "المجموع منذ 28 فبراير 2026",
+     "label_en": "Total since 28 February 2026",
+     "value": "26",
+     "value_en": "26",
+     "source": "IMO — 26 وفاة بحّار مؤكدة حتى 10/12/2026",
+     "source_en": "IMO — 26 confirmed seafarer deaths as at 10/12/2026"
+    },
+    "updated": {
+     "label": "آخر تحديث للمصدر",
+     "label_en": "Source last updated",
+     "value": "10/12/2026",
+     "value_en": "10/12/2026",
+     "source": "القائمة الرسمية بتاريخ بيانات 10/12/2026",
+     "source_en": "Official list as at 10/12/2026"
+    }
+   },
+   "source_url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+  },
+  {
+   "id": "imo-transit-september-2026",
+   "title": "العبور اليومي عبر مضيق هرمز",
+   "title_en": "Daily transits through the Strait of Hormuz",
+   "basis": "رسمي — بيانات IMO الشهرية للعبور",
+   "basis_en": "Official — IMO monthly transit data",
+   "source_label": "IMO — بيانات العبور الرسمية",
+   "source_label_en": "IMO — official transit data",
+   "badges": [
+    "آخر تحديث سبتمبر 2026"
+   ],
+   "badges_en": [
+    "Last updated September 2026"
+   ],
+   "constraint": "أوقفت المنظمة تجميع بيانات العبور اليومية",
+   "constraint_en": "IMO no longer compiles data on daily ship transits",
+   "layers": {
+    "daily": {
+     "label": "عدد اليوم",
+     "label_en": "Today",
+     "state": "no_coverage",
+     "value": "لا تغطية",
+     "value_en": "No coverage",
+     "source": "لا قراءة رسمية ليوم 31 أكتوبر 2026",
+     "source_en": "No official reading for 31 October 2026"
+    },
+    "cumulative": {
+     "label": "المجموع منذ 28 فبراير 2026",
+     "label_en": "Total since 28 February 2026",
+     "state": "no_coverage",
+     "value": "لا تغطية",
+     "value_en": "No coverage",
+     "source": "المنظمة أوقفت تجميع البيانات اليومية؛ لا يُحسب مجموع تراكمي",
+     "source_en": "IMO stopped compiling daily data; no cumulative total is calculated"
+    },
+    "updated": {
+     "label": "آخر تحديث للمصدر",
+     "label_en": "Source last updated",
+     "value": "سبتمبر 2026",
+     "value_en": "September 2026",
+     "source": "الرسم الرسمي المتاح لشهر سبتمبر 2026",
+     "source_en": "Official chart available for September 2026"
+    }
+   },
+   "period": "سبتمبر 2026",
+   "period_en": "September 2026",
+   "average": "15.6",
+   "average_en": "15.6",
+   "high": "25.8 (23 سبتمبر)",
+   "high_en": "25.8 (23 September)",
+   "low": "8.0 (3 سبتمبر)",
+   "low_en": "8.0 (3 September)"
+  },
+  {
+   "id": "imo-confirmed-incidents",
+   "title": "سجل الحوادث المؤكدة من IMO",
+   "title_en": "IMO confirmed incidents log",
+   "basis": "رسمي — قائمة IMO للحوادث المؤكدة على سفن تجارية",
+   "basis_en": "Official — IMO confirmed incidents on commercial ships",
+   "source_label": "appendices/imo-incidents.json + https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+   "source_label_en": "IMO — confirmed incidents log",
+   "layers": {
+    "daily": {
+     "label": "عدد اليوم",
+     "value": "0",
+     "source": "قائمة IMO الرسمية؛ الفرق بين القراءة الحالية والسابقة = 0",
+     "state": "shown",
+     "value_en": "0",
+     "source_en": "Official IMO list; difference from the previous reading = 0"
+    },
+    "cumulative": {
+     "label": "المجموع منذ 28 فبراير 2026",
+     "value": "156",
+     "source": "IMO — 156 حادثة مؤكدة حتى 10/12/2026",
+     "value_en": "156",
+     "source_en": "IMO — 156 confirmed incidents as at 10/12/2026"
+    },
+    "updated": {
+     "label": "آخر تحديث للمصدر",
+     "value": "10/12/2026",
+     "source": "القائمة الرسمية بتاريخ بيانات 10/12/2026",
+     "value_en": "10/12/2026",
+     "source_en": "Official list as at 10/12/2026"
+    }
+   },
+   "source_url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+  }
+ ],
+ "indicators": [
+  {
+   "name": "تحذيرات UKMTO",
+   "current": "التحذير 238-26 بتاريخ 08/12/2026",
+   "previous": "236-26 و237-26 بتاريخ 07/12/2026",
+   "trend": "غير مثبت",
+   "delta": "غير مثبت",
+   "meaning": "نص 238-26 الكامل غير مثبت في الملف",
+   "baseline": "تحذيرات UKMTO المفحوصة"
+  },
+  {
+   "name": "نشرات JMIC",
+   "current": "الملاحظة الاستشارية رقم 121 بتاريخ 10/12/2026",
+   "previous": "غير مثبت",
+   "trend": "غير مثبت",
+   "delta": "غير مثبت",
+   "meaning": "النص الكامل غير مقروء في الملف",
+   "baseline": "نشرات JMIC المفحوصة"
+  },
+  {
+   "name": "روايات الناقلات المحترقة",
+   "current": "رواية واحدة في 11/12/2026",
+   "previous": "لا رواية مماثلة مؤكدة في المادة",
+   "trend": "غير مثبت",
+   "delta": "غير مثبت",
+   "meaning": "غير مؤكدة؛ مصدرها straits.live",
+   "baseline": "روايات المواقع المفحوصة"
+  },
+  {
+   "name": "عمليات التعطيل",
+   "current": "تعطيل ناقلة في 06/12/2026",
+   "previous": "غير مثبت",
+   "trend": "غير مثبت",
+   "delta": "غير مثبت",
+   "meaning": "بيان CENTCOM الرسمي؛ لا إصابات معلنة في المادة",
+   "baseline": "بيانات CENTCOM"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "اشتعال ناقلة نفط في هرمز بعد إصابتها بلغم في 11/12/2026",
+   "owner": "UKMTO",
+   "impact": "يحدد رفع تقدير مضيق هرمز إلى مرتفع."
+  },
+  {
+   "gap": "ضربات الرد الإيرانية المزعومة في 11/12/2026",
+   "owner": "UKMTO وCENTCOM",
+   "impact": "يحدد إن كانت هناك واقعة استهداف مثبتة."
+  },
+  {
+   "gap": "الاستيلاء على مسيّرة MQM-170 فوق المضيق",
+   "owner": "CENTCOM أو UKMTO",
+   "impact": "يحدد صحة الرواية."
+  },
+  {
+   "gap": "تطبيق تهديد منع السفن المرتبطة بإسرائيل من هرمز",
+   "owner": "الجهات المعنية بالملاحة في المضيق",
+   "impact": "يحدد احتمال تغيّر مسارات السفن المرتبطة."
+  }
+ ],
+ "event_keys": [
+  {
+   "code": "MN-2026-12-11-01",
+   "title": "تحذير UKMTO 238-26 بصيغة هجوم · 08/12/2026",
+   "area": "",
+   "status": "حقيقة",
+   "note": "تحذير UKMTO 238-26 بصيغة هجوم · 08/12/2026",
+   "area_basis": "لم يذكر عنوان التحذير موقعًا؛ الصفحة عرضت الرقم والصيغة فقط."
+  },
+  {
+   "code": "MN-2026-12-11-02",
+   "title": "بلاغ غير مؤكد — رواية عن ناقلة نفط أصابها لغم بحري واشتعلت شرق مضيق هرمز · 11/12/2026",
+   "area": "مضيق هرمز",
+   "status": "قيد الدليل",
+   "note": "بلاغ غير مؤكد — رواية عن ناقلة نفط أصابها لغم بحري واشتعلت شرق مضيق هرمز · 11/12/2026",
+   "area_basis": "شرق مضيق هرمز بحسب عنوان الخبر."
+  },
+  {
+   "code": "MN-2026-12-11-03",
+   "title": "رواية إيرانية عن الاستيلاء على مسيّرة MQM-170 فوق مضيق هرمز · 11/12/2026",
+   "area": "مضيق هرمز",
+   "status": "قيد الدليل",
+   "note": "رواية إيرانية عن الاستيلاء على مسيّرة MQM-170 فوق مضيق هرمز · 11/12/2026",
+   "area_basis": "فوق مضيق هرمز بحسب عنوان الخبر."
+  },
+  {
+   "code": "MN-2026-12-11-04",
+   "title": "هجمات على الناقلات تمتد من مضيق هرمز إلى مراسي الإمارات · 08/12/2026",
+   "area": "الإمارات - الخليج العربي",
+   "status": "قيد الدليل",
+   "note": "هجمات على الناقلات تمتد من مضيق هرمز إلى مراسي الإمارات · 08/12/2026",
+   "area_basis": "الدولة: الإمارات، وفق جدول الدولة في سجل المناطق؛ العنوان يذكر مراسي الإمارات."
+  }
+ ],
+ "timeline": [
+  {
+   "date": "04/12/2026",
+   "count": 1,
+   "kind": "incident",
+   "label": "CENTCOM تعلن تدمير ثاني زورق مسيّر لزرع الألغام تابع للحرس الثوري الإيراني.",
+   "source": "CENTCOM"
+  },
+  {
+   "date": "06/12/2026",
+   "count": 3,
+   "kind": "incident",
+   "label": "CENTCOM تعلن تعطيل ناقلة تجارية حاولت خرق الحصار المفروض على إيران.؛ UKMTO تصدر التحذير 234-26 والتنبيه 235-26.",
+   "source": "CENTCOM؛ UKMTO"
+  },
+  {
+   "date": "07/12/2026",
+   "count": 2,
+   "kind": "warning",
+   "label": "UKMTO تصدر التحذيرين 236-26 و237-26.",
+   "source": "UKMTO"
+  },
+  {
+   "date": "08/12/2026",
+   "count": 2,
+   "kind": "incident",
+   "label": "UKMTO تصدر التحذير 238-26 بصيغة هجوم.؛ Windward: هجمات على الناقلات تمتد إلى مراسي الإمارات.",
+   "source": "UKMTO؛ Windward"
+  },
+  {
+   "date": "11/12/2026",
+   "count": 2,
+   "kind": "incident",
+   "label": "رواية straits.live عن ناقلة محترقة شرق هرمز، ورواية عن مسيّرة MQM-170.",
+   "source": "straits.live"
+  }
+ ],
+ "blocks": {
+  "مؤشرات الموقف": "indicators",
+  "قراءة الموقف وتحليل المؤشرات": "intel_analysis",
+  "الاحتمالات ونسبة الحوادث إلى جهات": "hypotheses",
+  "الحركة الملاحية والتكدس": "timeline",
+  "ما لم يُحسم": "gaps",
+  "المصادر والمراجع": "source_reliability"
+ },
+ "intel_analysis": {
+  "method": "مقارنة الروايات بالتحذيرات الرسمية المفحوصة في الملف، مع فصل البيان الرسمي عن الرواية الإعلامية. ما لم يثبت من مصدر رسمي يُكتب بصيغة غير مؤكدة.",
+  "indicators": [
+   "صدور بلاغ UKMTO أو JMIC يؤكد إصابة ناقلة في مضيق هرمز؛ يرفع التقدير إلى مرتفع؛ الحالة: لم يصدر في الملف.",
+   "نص التحذير 238-26 الكامل؛ الحالة: غير مثبت في الملف.",
+   "بيان CENTCOM عن الضربات المزعومة؛ الحالة: لم يصدر في الملف."
+  ]
+ },
+ "source_reliability": {
+  "checked": 49,
+  "cited": 3,
+  "ok": 46,
+  "failed": 3,
+  "stale": 1,
+  "rows": [],
+  "approved": 62,
+  "stale_days_limit": 14
+ }
 }
