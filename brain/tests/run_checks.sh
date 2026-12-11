@@ -39,19 +39,6 @@ if [ -n "${LIVE_URL:-}" ]; then
   fi
 fi
 
-# بوابة تماثل النسخة الإنجليزية مع المتن (تفشل مغلقًا إن أُسقط رقم أو كود)
-ENMD="$SITE/sources/i18n/en/${SURFACE_DATE}-sectioned.en.md"
-# الإصلاح الذاتي (21 نوفمبر): نسخة إنجليزية معزولة لا تُبنى ولا تُنشر، فلا يُقاس تماثلها.
-if python3 "$B/tools/auto_heal.py" isolated --date "$SURFACE_DATE" --surface en >/dev/null 2>&1; then
-  ok "EN-parity-${SURFACE_DATE} — النسخة الإنجليزية معزولة لهذا اليوم (logs/auto-heal)"
-elif [ -f "$ENMD" ]; then
-  if python3 "$B/validators/check_en_parity.py" --date "$SURFACE_DATE" >/dev/null 2>&1; then
-    ok "EN-parity-${SURFACE_DATE}"
-  else
-    bad "EN-parity-${SURFACE_DATE} — الترجمة تفقد بنية أو رقمًا"
-  fi
-fi
-
 echo "===== اختبارات بوابات النظام — $(date -u +%FT%TZ) ====="
 
 echo "0) حاجز الألفاظ المانعة على الأسطح (المتن · الواجهة · الصفحة)"
@@ -323,7 +310,6 @@ python3 "$B/tests/test_sync_guard.py" || fail=1
 python3 tests/test_source_channels.py
 
 echo "21) سطح «إضافات» (ك-234): سطح قارئ جديد بلا حارس = خطر فقد أو تكرار"
-t "سطح إضافات: العناوين المنقولة في صفحتها وحدها" python3 validators/check_additions_surface.py --date "$SURFACE_DATE"
 t "أمانة المحتوى: أعمدة الجداول وأعداد المصادر من الدفتر" python3 validators/check_content_fidelity.py --date "$SURFACE_DATE"
 
 echo "22) اقتراحات البوابة (كانت بعد exit 0 = كود ميت)"

@@ -22,8 +22,25 @@ t() {  # t "الوصف" أمر...  — يمرّ إن كان رمز الخروج 
   if "$@" >"$TMP/t.out" 2>&1; then ok "$name"; else bad "$name"; sed 's/^/      /' "$TMP/t.out" | tail -6; fi
 }
 
+SURFACE_DATE="${D:-$(date -u +%F)}"
 cd "$B" || exit 1
+
 echo "ما بعد البناء) فحوص تقرأ الصفحة المبنية"
+# بوابة تماثل النسخة الإنجليزية (تقرأ الصفحة الإنجليزية المبنية): نُقلت من run_checks.sh بنصّها
+ENMD="$SITE/sources/i18n/en/${SURFACE_DATE}-sectioned.en.md"
+# الإصلاح الذاتي (21 نوفمبر): نسخة إنجليزية معزولة لا تُبنى ولا تُنشر، فلا يُقاس تماثلها.
+if python3 "$B/tools/auto_heal.py" isolated --date "$SURFACE_DATE" --surface en >/dev/null 2>&1; then
+  ok "EN-parity-${SURFACE_DATE} — النسخة الإنجليزية معزولة لهذا اليوم (logs/auto-heal)"
+elif [ -f "$ENMD" ]; then
+  if python3 "$B/validators/check_en_parity.py" --date "$SURFACE_DATE" >/dev/null 2>&1; then
+    ok "EN-parity-${SURFACE_DATE}"
+  else
+    bad "EN-parity-${SURFACE_DATE} — الترجمة تفقد بنية أو رقمًا"
+  fi
+fi
+
+
+t "سطح إضافات: العناوين المنقولة في صفحتها وحدها" python3 validators/check_additions_surface.py --date "$SURFACE_DATE"
 t "الفحص المسبق المبكر S015: موجب وسالبا G000 وG049" python3 tests/test_early_preflight.py
 t "وسمان منفصلان ومرساة دليل عميقة" python3 "$B/tests/test_reliability_and_evidence_anchor.py"
 t "موجب يمرّ وسالبان يُمنعان" python3 "$B/tests/test_en_parity_structure_scope.py"
