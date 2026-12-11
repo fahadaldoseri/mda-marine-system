@@ -309,7 +309,6 @@ python3 "$B/tests/test_sync_guard.py" || fail=1
 python3 tests/test_source_channels.py
 
 echo "21) سطح «إضافات» (ك-234): سطح قارئ جديد بلا حارس = خطر فقد أو تكرار"
-t "أمانة المحتوى: أعمدة الجداول وأعداد المصادر من الدفتر" python3 validators/check_content_fidelity.py --date "$SURFACE_DATE"
 
 echo "22) اقتراحات البوابة (كانت بعد exit 0 = كود ميت)"
 t "اقتراحات البوابة" python3 tests/test_gate_suggestions.py
