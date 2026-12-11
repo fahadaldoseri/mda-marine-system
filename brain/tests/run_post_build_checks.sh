@@ -44,6 +44,7 @@ t "سطح إضافات: العناوين المنقولة في صفحتها وح
 t "الفحص المسبق المبكر S015: موجب وسالبا G000 وG049" python3 tests/test_early_preflight.py
 t "وسمان منفصلان ومرساة دليل عميقة" python3 "$B/tests/test_reliability_and_evidence_anchor.py"
 t "موجب يمرّ وسالبان يُمنعان" python3 "$B/tests/test_en_parity_structure_scope.py"
+t "السجل الحاكم للمفردات: صلاحية · إنفاذ · سبب ومصدر · منع التعديل اليدوي · تغطية الأسطح" python3 tests/test_vocab_registry.py
 
 echo "----- الحصيلة (ما بعد البناء) -----"
 printf '  نجح: %s · فشل: %s\n' "$PASS" "$FAIL"
