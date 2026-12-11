@@ -4725,6 +4725,7 @@
           "ط15 — مدى بوابة الأسلوب"
         ],
         "files": [
+            "tests/run_post_build_checks.sh",
           "tools/final_gate.sh",
           "tools/audit_style_coverage.py",
           "validators/check_forbidden_surface_terms.py"
@@ -4752,7 +4753,7 @@
       "command": [
         "bash",
         "-lc",
-        "B=\"$PWD\"; export B SITE; python3 \"$B/tools/make_tg_digest.py\" --date \"$D\" >/dev/null 2>&1 || true; python3 \"$B/validators/check_forbidden_surface_terms.py\" --date \"$D\" --brain \"$B\" --site \"$SITE\"; rc=$?; if [ $rc -ne 0 ]; then exit $rc; fi; python3 \"$B/tools/audit_style_coverage.py\" --date \"$D\" && python3 \"$B/validators/check_surface_hygiene.py\"; rc=$?; exit $rc"
+        "B=\"$PWD\"; export B SITE; bash \"$B/tests/run_post_build_checks.sh\"; rc=$?; [ $rc -eq 0 ] || exit $rc; python3 \"$B/tools/make_tg_digest.py\" --date \"$D\" >/dev/null 2>&1 || true; python3 \"$B/validators/check_forbidden_surface_terms.py\" --date \"$D\" --brain \"$B\" --site \"$SITE\"; rc=$?; if [ $rc -ne 0 ]; then exit $rc; fi; python3 \"$B/tools/audit_style_coverage.py\" --date \"$D\" && python3 \"$B/validators/check_surface_hygiene.py\"; rc=$?; exit $rc"
       ],
       "ok_rc": [
         0

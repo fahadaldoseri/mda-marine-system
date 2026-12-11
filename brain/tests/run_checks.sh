@@ -278,7 +278,6 @@ t "final_gate.sh متسق مع المانيفست" python3 tests/test_final_gate
 t "أوامر المانيفست: سكربتات وخيارات موجودة" python3 tests/test_manifest_commands.py
 t "verify على المانيفست الحقيقي" python3 tools/runbook.py verify
 t "ذاكرة فحوص G001: لا نتيجة مخزّنة إلا بلا تغيّر أي مدخل (موجب + سوالب)" python3 tests/test_run_checks_cache.py
-t "الفحص المسبق المبكر S015: موجب وسالبا G000 وG049" python3 tests/test_early_preflight.py
 t "جدول أزمنة المراحل: elapsed_s لكل سطر وجدول تلقائي بعد كل run" python3 tests/test_runbook_timings.py
 t "قاعدة العدد في حالة المصادر: المعدود يوافق العدد والرقم باقٍ ولكل سطر مقابل إنجليزي" python3 tests/test_sources_state_counts.py
 t "فجوات الطلبات القديمة: قوس CSS الجوال · حاجزا المعجم · أسماء السفن ذات المقطع الواحد من الدفتر" python3 tests/test_old_repo_gaps.py
@@ -375,11 +374,7 @@ echo "30) عقد مهارة بوابة الانطلاق المحكوم"
 t "بنية وتماثل وأداتان موجب وسالب" python3 "$B/tests/test_owner_approval_launch_gate_skill_contract.py"
 echo "31) عقد مهارة فرز مسارات المصادر"
 t "بنية وتماثل وتصنيف موجب وسالب وبوابة حداثة" python3 tests/test_source_route_triage_skill_contract.py
-echo "32) فصل موثوقية المصدر عن الثقة التحليلية ومرساة الدليل"
-t "وسمان منفصلان ومرساة دليل عميقة" python3 "$B/tests/test_reliability_and_evidence_anchor.py"
 
-echo "33) نطاق قياس بنية التماثل: بنود القوائم في المتن لا في هيكل الصفحة (ك-617)"
-t "موجب يمرّ وسالبان يُمنعان" python3 "$B/tests/test_en_parity_structure_scope.py"
 
 echo "----- الحصيلة -----"
 printf '  نجح: %s · فشل: %s\n' "$PASS" "$FAIL"
