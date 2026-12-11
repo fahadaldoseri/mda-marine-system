@@ -213,6 +213,17 @@ def append(root, m, date, entry):
 
 
 # ───────────────────────── التحقق من الشروط (بالدليل) ─────────────────────────
+_FAIL_MARK = re.compile(r"✘|FAIL|Error|Traceback|خطأ|فشل|رفض|ممنوع")
+
+
+def failure_excerpt(output, limit=20, width=240):
+    """أسطر سبب الفشل من مخرج خطوة منقّح: الأسطر الموسومة بالفشل أولًا، وإلا آخر الأسطر."""
+    lines = [l.rstrip() for l in (output or "").splitlines() if l.strip()]
+    marked = [l for l in lines if _FAIL_MARK.search(l)]
+    picked = marked[-limit:] if marked else lines[-limit:]
+    return [l if len(l) <= width else l[:width] + "…" for l in picked]
+
+
 def check_asserts(root, step, date):
     problems = []
     for a in step.get("assert", []):
@@ -868,6 +879,11 @@ def run(root, date, only_phase=None, redo=None, only_steps=None, auto=None):
                     rows.append({"step": s["id"], "status": "PASS", "rc": r.returncode, "phase": s.get("phase")})
                 break
             print(f"  ✘ محاولة {n}: {'; '.join(probs)}")
+            # 2026-12-11 (موافقة فهد): سجل التشغيل كان يطبع رمز الخروج وحده، فبقي سبب 197 توقفًا
+            # في ملف الخطوة داخل artifact لا يظهر في سجل GitHub. يُطبع هنا سبب الفشل من المخرج
+            # المنقّح نفسه (بعد redact) وبحد أقصى، فلا يتغير الحكم ولا محتوى ملف الخطوة.
+            for line in failure_excerpt(output):
+                print(f"    │ {line}")
             if n == attempts:
                 # الإصلاح الذاتي (اعتماد فهد 21 نوفمبر): قاعدة ثابتة من الجدول، ثم إعادة هذه الخطوة وحدها.
                 heal = _heal("decide", root, date, s["id"], r.returncode, output, default={"then": "none"})
