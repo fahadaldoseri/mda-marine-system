@@ -23,6 +23,11 @@ No new confirmed vessel incident in the Arabian Sea, the Horn of Africa, or the 
 | Disabling operations | Disabling of a commercial tanker on 06/12/2026. | No new disabling in the source after 06/12/2026. | Official CENTCOM statement; no injuries reported in the source. |
 ## Threat Level
 Overall level: Medium — highest sector: Strait of Hormuz.
+Level in Strait of Hormuz, Gulf of Oman and the Arabian Gulf: Moderate.
+Level in Bab al-Mandab and the Red Sea: Low.
+Level in the Arabian Sea: Low.
+Level in the Horn of Africa: Low.
+Level in the Indian Ocean: Low.
 
 | Sector | Level | What justifies it, in a few words |
 |---|---|---|
