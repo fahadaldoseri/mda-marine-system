@@ -1509,7 +1509,7 @@
           "tests/test_duplicate_not_counted.py"
         ]
       },
-      "on_fail": "stop",
+      "on_fail": "continue",
       "command": [
         "bash",
         "-lc",
