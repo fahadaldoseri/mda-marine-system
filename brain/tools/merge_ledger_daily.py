@@ -163,6 +163,8 @@ for f in DAILY_FILES:
             'casualties', 'casualty_scope', 'target', 'outcome', 'backfilled',
             'evidence_kind', 'evidence_ref', 'retrieved_at', 'attribution_basis',
             'source_description',
+            # ك-ح (12/12/2026): كان الدمج يُسقط نوع الحادث والسحب فيتعذّر احتساب الصف المُعلن.
+            'incident_kind', 'withdrawn',
         ):
             if _key in ev:
                 rec[_key] = ev[_key]
