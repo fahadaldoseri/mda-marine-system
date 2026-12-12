@@ -41,7 +41,10 @@ class BackupPushSafetyTests(unittest.TestCase):
         self.assertNotRegex(text, r"git\s+push\b[^\n#]*\bmain\b")
         self.assertIn("check_backup_push_safety.py", text)
         self.assertIn('git push -q -u origin "$BACKUP_BRANCH"', text)
-        self.assertIn('gh pr create --base main --head "$BACKUP_BRANCH"', text)
+        # الطلب يُفتح عبر REST (gh pr create ممنوع في جلسات Claude Code البعيدة)، والشرط ثابت:
+        # الهدف main والمصدر فرع النسخ، دون دفع مباشر إلى main.
+        self.assertIn('repos/$REPO_SLUG/pulls', text)
+        self.assertIn('-f base=main -f head="$BACKUP_BRANCH"', text)
         self.assertIn("فشل مغلق", text)
 
     def test_unknown_arguments_fail_before_side_effects(self):

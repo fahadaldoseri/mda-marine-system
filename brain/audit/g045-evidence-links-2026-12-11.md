@@ -118,3 +118,4 @@ G045 لم يجتز. لم يُنشر شيء. القرار مطلوب من الم�
 - **D005 بعد الدمج:** الحارس عدّ الملفات الحاكمة المُعادة توليدها تعديلًا، فالتُزمت (ملف `site/sources/ledger.json` وغيره) ثم أُعيد التشغيل.
 - **فشل النسخ الاحتياطي:** `gh pr create` يستعمل GraphQL، وجلسات Claude Code البعيدة تمنعه (HTTP 403). عُدّل `tools/github_backup.sh` ليفتح الطلب عبر REST (`gh api repos/<owner>/<repo>/pulls`) بنفس العنوان والفرع والهدف. فحص `check_backup_push_safety` ينجح بعد التعديل (رمز 0).
 - **لم يُنشر شيء، ولم تُرسل تلغرام.**
+- **G001 بعد تعديل النسخ الاحتياطي:** اختبار `test_backup_push_safety` كان يثبّت النص الحرفي `gh pr create --base main --head "$BACKUP_BRANCH"`. الشرط الذي يحميه ثابت: فرع نسخ يُدفع، ثم طلب دمج إلى main، دون دفع مباشر إلى main. عُدّل السطر ليطلب `repos/$REPO_SLUG/pulls` و`-f base=main -f head="$BACKUP_BRANCH"`، ولم يُحذف شرط. الاختبار ينجح (3 اختبارات، رمز 0).
