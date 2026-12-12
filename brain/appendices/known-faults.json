@@ -3,6 +3,36 @@
   "decision": "قرار صاحب القرار 2026-10-23 (البند ح-4): التشغيل المنقوص قاعدة آلية لا حكمًا. كل عطل معروف في هذه القائمة يُفصح عنه آليًا في متن التقرير ويمضي التسليم؛ وكل ما ليس فيها يمنع.",
   "allowed": [
     {
+      "id": "owner-declared-2026-12-12-feeds",
+      "reason_ar": "حجب حسابات X وgCaptain وعطل العربية وJMIC وISW معروف يُفصح عنه",
+      "applies_to": [
+        "feeds"
+      ],
+      "reason_patterns": [
+        "حجب مصدر",
+        "blocked page",
+        "Just a moment",
+        "HTTP 403",
+        "x-snapshot",
+        "gCaptain",
+        "placeholder items only",
+        "derived items without real content",
+        "HTTP Error 410",
+        "410",
+        "Gone",
+        "human verification",
+        "قناة العربية"
+      ],
+      "max_items": 20,
+      "note": "حجب حسابات X وgCaptain وعطل العربية/JMIC/ISW معروف يُفصح عنه ولا يُتجاوز ولا يوقف الخط ما دام داخل حد العطل المعروف ليوم 2026-12-12.",
+      "since": "2026-12-12",
+      "expires": "2026-12-12",
+      "only_on": "2026-12-12",
+      "fault_ref": "قرار تشغيل خط MDA-BH 2026-12-12",
+      "reason_ar_full": "تعذر جلب مصادر (العربية حجب، حسابات X حجب، JMIC 410، ISW حجب) وحجب حسابات X وgCaptain من الشبكة السحابية — إعلان ليوم 2026-12-12 · صالح لليوم وحده",
+      "reason_en_full": "Feeds could not be fetched (Al Arabiya block, X accounts block, JMIC 410, ISW block) plus blocking of X accounts and gCaptain — declared for 2026-12-12 · valid for that day only"
+    },
+    {
       "id": "owner-declared-2026-12-11-feeds",
       "reason_ar": "حجب حسابات X وgCaptain وعطل العربية وJMIC وISW معروف يُفصح عنه",
       "applies_to": [
