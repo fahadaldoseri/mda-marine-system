@@ -1,0 +1,159 @@
+{
+ "title": "التقرير اليومي لأمن الملاحة",
+ "subtitle": "مركز الوعي بالمجال البحري — مملكة البحرين",
+ "date_label": "12/12/2026",
+ "headline": "لا تقرير رسمي جديد من UKMTO اليوم 12/12/2026. تستمر مراقبة التحذيرات 236-26 و237-26 و238-26.",
+ "lede": "المستوى العام متوسط. ويظل مضيق هرمز وخليج عُمان والخليج العربي أعلى القطاعات عند مستوى متوسط.",
+ "window": "خلال 24 ساعة السابقة (UTC)",
+ "version": "و ب 12/12/26",
+ "generated_label": "2026-12-12T04:00:00Z",
+ "threat_level": "متوسط",
+ "sources_checked": 49,
+ "sources_cited": 0,
+ "description": "مركز الوعي البحري — مملكة البحرين · 12/12/2026 · فترة التقرير: 110400Z–120400Z DEC 26",
+ "notice": "نسخة ويب من التقرير اليومي. المصادر المعتمدة 62 مصدرًا؛ 49 مرصودة آليًا، 39 ناجحة، 10 متعذّر، و13 يُفحص يدويًا.",
+ "footer_note": "يعرض سجل المنظمة البحرية الدولية (IMO) 151 حادثة مؤكدة حتى 03/12/2026.",
+ "classification": "عام",
+ "ledger_url": "/data/ledger/2026-12-12.json",
+ "report_schema_version": "2.1",
+ "event_count": 0,
+ "report_path": "/reports/2026-12-12",
+ "sections": [
+  "الخلاصة",
+  "التوزيع الجغرافي للوقائع",
+  "مؤشرات الوضع",
+  "مستوى التهديد",
+  "الاحتمالات ونسبة الحوادث إلى جهات",
+  "الحركة الملاحية والتكدس",
+  "ما لم يُحسم",
+  "المراقبة المستمرة",
+  "الخلفية",
+  "حالة المصادر والإفصاح",
+  "المصادر والمراجع"
+ ],
+ "threat_zone_levels": {
+  "Z1": "متوسط",
+  "Z2": "منخفض",
+  "Z3": "منخفض",
+  "Z4": "منخفض",
+  "Z5": "منخفض"
+ },
+ "threat_zones": {
+  "overall": "متوسط",
+  "rank": 2,
+  "top_zone": "مضيق هرمز وخليج عُمان والخليج العربي",
+  "window": "خلال 24 ساعة السابقة",
+  "counter": {
+   "total": 1,
+   "qualifying": 0,
+   "confirmed": 0,
+   "probable": 0,
+   "unconfirmed_qualifying": 0,
+   "unconfirmed_total": 1,
+   "excluded": 0,
+   "nonspatial": 1
+  },
+  "zones": [
+   {
+    "id": "Z1",
+    "name": "مضيق هرمز وخليج عُمان والخليج العربي",
+    "level": "متوسط",
+    "rank": 2,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": true
+   },
+   {
+    "id": "Z2",
+    "name": "باب المندب والبحر الأحمر",
+    "level": "منخفض",
+    "rank": 1,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": false
+   },
+   {
+    "id": "Z3",
+    "name": "بحر العرب",
+    "level": "منخفض",
+    "rank": 1,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": false
+   },
+   {
+    "id": "Z4",
+    "name": "القرن الأفريقي",
+    "level": "منخفض",
+    "rank": 1,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": false
+   },
+   {
+    "id": "Z5",
+    "name": "المحيط الهندي",
+    "level": "منخفض",
+    "rank": 1,
+    "confirmed": 0,
+    "probable": 0,
+    "qualifying": 0,
+    "carry_over": false
+   }
+  ]
+ },
+ "decision_card": {
+  "risk": "متوسط",
+  "risk_kind": "med",
+  "risk_ref": "بطاقة الترويسة: مستوى التهديد"
+ },
+ "map": {
+  "points": [],
+  "points_note": "",
+  "points_stats": {
+   "events": 0,
+   "with_area": 0,
+   "drawn": 0,
+   "exact": 0,
+   "approximate": 0,
+   "off_map": 0,
+   "excluded": 0,
+   "confirmed": 0,
+   "probable": 0,
+   "unconfirmed": 0,
+   "not_qualifying": 0,
+   "status_unknown": 0
+  }
+ },
+ "sources_approved": 62,
+ "sources_ok": 39,
+ "sources_failed": 10,
+ "sources_manual_reference": [
+  3,
+  4,
+  13,
+  20,
+  27,
+  28,
+  29,
+  33,
+  34,
+  39,
+  52,
+  58,
+  62
+ ],
+ "sources_manual_reference_count": 13,
+ "sources_line": "المصادر: 62 معتمدة = 49 بالمسار الآلي + 13 بالمرجعية اليدوية. الفحص: 39 ناجحة. 10 متعذّر: قناة العربية — حجب المصدر · @bna_en — حجب المصدر · JMIC — تغذية معطوبة · Institute for the Study of War — حجب المصدر · @UK_MTO — حجب المصدر · @YemenResistanc1 — حجب المصدر · @spokespersonyem — حجب المصدر · @CJFCSpox — حجب المصدر · @ERYANIM — حجب المصدر · @bahdiplomatic — حجب المصدر. المرجعية اليدوية: 13 يُفحص يدويًا.",
+ "glossary": {
+  "UKMTO": "عمليات التجارة البحرية البريطانية (United Kingdom Maritime Trade Operations): قدرة تابعة للبحرية الملكية تتلقى بلاغات السفن وتصدر التحذيرات والتنبيهات في المنطقة.",
+  "JMIC": "مركز المعلومات البحرية المشترك بالقوات البحرية المشتركة.",
+  "CENTCOM": "القيادة المركزية الأمريكية: تغطي الشرق الأوسط وآسيا الوسطى.",
+  "الواقعة": "بلاغ أمني لم يثبت كونه هجومًا بعد.",
+  "IMO": "المنظمة البحرية الدولية: المرجع الرسمي لسجل الحوادث."
+ }
+}
