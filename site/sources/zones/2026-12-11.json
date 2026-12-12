@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-11",
+  "window": "خلال 24 ساعة السابقة",
+  "scale_version": 1,
+  "registry_version": 1,
+  "scale_levels": [
+    {
+      "ar": "حرج",
+      "rank": 5,
+      "token": "critical",
+      "color": "#FFA3A3",
+      "marker": "■ ■ ■ ■ ■"
+    },
+    {
+      "ar": "مرتفع جدًا",
+      "rank": 4,
+      "token": "severe",
+      "color": "#FFA96B",
+      "marker": "▲ ▲ ▲ ▲"
+    },
+    {
+      "ar": "مرتفع",
+      "rank": 3,
+      "token": "high",
+      "color": "#FFC24D",
+      "marker": "▲ ▲ ▲"
+    },
+    {
+      "ar": "متوسط",
+      "rank": 2,
+      "token": "med",
+      "color": "#d29119",
+      "marker": "▲ ▲"
+    },
+    {
+      "ar": "منخفض",
+      "rank": 1,
+      "token": "low",
+      "color": "#28b45a",
+      "marker": "▲"
+    }
+  ],
+  "overall": {
+    "level": "متوسط",
+    "rank": 2,
+    "top_zone": "مضيق هرمز وخليج عُمان والخليج العربي",
+    "top_zone_id": "Z1",
+    "basis": "أعلى نطاق: مضيق هرمز وخليج عُمان والخليج العربي — وقائع مؤهّلة: هجمات على الناقلات تمتد من مضيق هرمز إلى مراسي الإمارات · 08/12/2026"
+  },
+  "zones": [
+    {
+      "id": "Z1",
+      "name": "مضيق هرمز وخليج عُمان والخليج العربي",
+      "level": "متوسط",
+      "rank": 2,
+      "confirmed": 0,
+      "probable": 1,
+      "excluded": 2,
+      "events": 3,
+      "qualifying_codes": [
+        "MN-2026-12-11-04"
+      ],
+      "categories": [],
+      "basis": "وقائع مؤهّلة: هجمات على الناقلات تمتد من مضيق هرمز إلى مراسي الإمارات · 08/12/2026",
+      "flags": {
+        "attack_with_damage": false,
+        "full_disruption": false,
+        "casualties": false,
+        "sinking": false
+      },
+      "carry_over": false,
+      "last_change": "2026-12-11"
+    },
+    {
+      "id": "Z2",
+      "name": "باب المندب والبحر الأحمر",
+      "level": "منخفض",
+      "rank": 1,
+      "confirmed": 0,
+      "probable": 0,
+      "excluded": 0,
+      "events": 0,
+      "qualifying_codes": [],
+      "categories": [],
+      "basis": "لا واقعة مؤهّلة داخل الفترة.",
+      "flags": {
+        "attack_with_damage": false,
+        "full_disruption": false,
+        "casualties": false,
+        "sinking": false
+      },
+      "carry_over": false,
+      "last_change": "2026-12-11"
+    },
+    {
+      "id": "Z3",
+      "name": "بحر العرب",
+      "level": "منخفض",
+      "rank": 1,
+      "confirmed": 0,
+      "probable": 0,
+      "excluded": 0,
+      "events": 0,
+      "qualifying_codes": [],
+      "categories": [],
+      "basis": "لا واقعة مؤهّلة داخل الفترة.",
+      "flags": {
+        "attack_with_damage": false,
+        "full_disruption": false,
+        "casualties": false,
+        "sinking": false
+      },
+      "carry_over": false,
+      "last_change": "2026-12-11"
+    },
+    {
+      "id": "Z4",
+      "name": "القرن الأفريقي",
+      "level": "منخفض",
+      "rank": 1,
+      "confirmed": 0,
+      "probable": 0,
+      "excluded": 0,
+      "events": 0,
+      "qualifying_codes": [],
+      "categories": [],
+      "basis": "لا واقعة مؤهّلة داخل الفترة.",
+      "flags": {
+        "attack_with_damage": false,
+        "full_disruption": false,
+        "casualties": false,
+        "sinking": false
+      },
+      "carry_over": false,
+      "last_change": "2026-12-11"
+    },
+    {
+      "id": "Z5",
+      "name": "المحيط الهندي",
+      "level": "منخفض",
+      "rank": 1,
+      "confirmed": 0,
+      "probable": 0,
+      "excluded": 0,
+      "events": 0,
+      "qualifying_codes": [],
+      "categories": [],
+      "basis": "لا واقعة مؤهّلة داخل الفترة.",
+      "flags": {
+        "attack_with_damage": false,
+        "full_disruption": false,
+        "casualties": false,
+        "sinking": false
+      },
+      "carry_over": false,
+      "last_change": "2026-12-11"
+    }
+  ],
+  "counter": {
+    "total": 4,
+    "qualifying": 1,
+    "confirmed": 0,
+    "probable": 1,
+    "unconfirmed_qualifying": 0,
+    "unconfirmed_total": 3,
+    "excluded": 2,
+    "nonspatial": 1
+  },
+  "generated_from": "cumulative-2026/daily/2026-12-11.json",
+  "events": [
+    {
+      "code": "MN-2026-12-11-01",
+      "title": "تحذير UKMTO 238-26 بصيغة هجوم · 08/12/2026",
+      "area": "",
+      "class": "تحذير رسمي",
+      "zone": null,
+      "nonspatial": true,
+      "zone_reason": "بلا موقع بحري",
+      "qualifying": false,
+      "confirmation": "unconfirmed",
+      "qualify_reason": "نوع مؤهّل: «هجوم» وهدف بحري/ملاحي: «سفينة»",
+      "incident_group": "MN-2026-12-11-01",
+      "source_excerpt": "Warning 8th December 2026 Attack Reference 238",
+      "category": "هجوم على سفينة"
+    },
+    {
+      "code": "MN-2026-12-11-02",
+      "title": "بلاغ غير مؤكد — رواية عن ناقلة نفط أصابها لغم بحري واشتعلت شرق مضيق هرمز · 11/12/2026",
+      "area": "مضيق هرمز",
+      "class": "نقل إعلامي",
+      "zone": "Z1",
+      "nonspatial": false,
+      "zone_reason": "كلمة الموقع «مضيق هرمز»",
+      "qualifying": false,
+      "confirmation": "unconfirmed",
+      "qualify_reason": "لا نوع مؤهّل في العنوان",
+      "incident_group": "MN-2026-12-11-02",
+      "source_excerpt": "Yet another tanker hits naval mine, catches fire in Hormuz",
+      "category": ""
+    },
+    {
+      "code": "MN-2026-12-11-03",
+      "title": "رواية إيرانية عن الاستيلاء على مسيّرة MQM-170 فوق مضيق هرمز · 11/12/2026",
+      "area": "مضيق هرمز",
+      "class": "نقل إعلامي",
+      "zone": "Z1",
+      "nonspatial": false,
+      "zone_reason": "كلمة الموقع «مضيق هرمز»",
+      "qualifying": false,
+      "confirmation": "unconfirmed",
+      "qualify_reason": "لا نوع مؤهّل في العنوان",
+      "incident_group": "MN-2026-12-11-03",
+      "source_excerpt": "Iran Army captures yet another MQM-170 drone over Hormuz",
+      "category": "استيلاء على سفينة"
+    },
+    {
+      "code": "MN-2026-12-11-04",
+      "title": "هجمات على الناقلات تمتد من مضيق هرمز إلى مراسي الإمارات · 08/12/2026",
+      "area": "الإمارات - الخليج العربي",
+      "class": "نقل مهني",
+      "zone": "Z1",
+      "nonspatial": false,
+      "zone_reason": "كلمة الموقع «Strait of Hormuz»",
+      "qualifying": true,
+      "confirmation": "probable",
+      "qualify_reason": "نوع مؤهّل: «هجوم» وهدف بحري/ملاحي: «ناقلات»",
+      "incident_group": "MN-2026-12-11-04",
+      "source_excerpt": "Tanker Attacks Spread Beyond the Strait of Hormuz to UAE Anchorages",
+      "category": ""
+    }
+  ]
+}
