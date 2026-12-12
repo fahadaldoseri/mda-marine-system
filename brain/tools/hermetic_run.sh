@@ -181,8 +181,11 @@ import sys
 root = os.path.abspath(sys.argv[1])
 result = {"root": root, "exists": os.path.isdir(root), "files": {}}
 if result["exists"]:
+    # جذر سريع: لا نُجزّئ الشجرة المستثناة من المقارنة نفسها (evidence/hermetic، مخرجات الأداة).
+    # مقارنة الصندوق تستثني هذا المسار تمامًا، فحذفه من اللقطة لا يغيّر نتيجة أي مقارنة.
+    excluded = os.path.join(root, "evidence", "hermetic")
     for directory, dirnames, filenames in os.walk(root, followlinks=False):
-        dirnames.sort()
+        dirnames[:] = sorted(d for d in dirnames if os.path.join(directory, d) != excluded)
         filenames.sort()
         for name in filenames:
             path = os.path.join(directory, name)

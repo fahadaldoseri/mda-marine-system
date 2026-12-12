@@ -17,10 +17,9 @@ RUNNER = ROOT / "tools" / "hermetic_run.sh"
 EVIDENCE_DIR = ROOT / "evidence" / "hermetic"
 
 
-# المهلة الخارجية: 60 ثانية (كانت 20). القياس: الأمر المنفرد 5.8s ×3، والتشغيل الكامل بلغ 62.8s وفيه
-# احتجاز خط الإخراج تجاوز 20s. المهلة الصلبة داخل hermetic_run.sh (--timeout 10) لم تتغيّر، فالتعليق الحقيقي يُكشف.
-# السبب الجذري للاحتجاز لم يُثبت بعد: بند مفتوح في brain/audit/g045-evidence-links-2026-12-11.md.
-def run_runner(*args: str, timeout: int = 60) -> subprocess.CompletedProcess[str]:
+# المهلة الخارجية 20 ثانية (القيمة الأصلية). بعد تقليل حجم لقطة الشجرة (استثناء evidence/hermetic المستثنى أصلًا من المقارنة)
+# صار أطول استدعاء نحو 4.5s، والتشغيل الكامل للملف نحو 15s. لم يُثبت سبب الاحتجاز المُشاهد سابقًا؛ بند مفتوح في التدقيق.
+def run_runner(*args: str, timeout: int = 20) -> subprocess.CompletedProcess[str]:
     return subprocess.run(
         [str(RUNNER), *args],
         cwd=ROOT,
