@@ -6,3 +6,4 @@
 /home/ubuntu/mda-marine-system/brain/tests/run_checks.sh | نُقل فحص السجل الحاكم (سطر واحد، تغطية الأسطح تقرأ الصفحة المبنية) إلى tests/run_post_build_checks.sh بعد B010 دون تخفيف
 # 2026-12-11 — قرار رابع: نقل وليس حذف. نُقل فحص «أمانة المحتوى: أعمدة الجداول وأعداد المصادر» (check_content_fidelity.py) من G001 إلى run_post_build_checks.sh بعد B010. السبب: الفحص يقرأ dist/additions.html المبنية، وG001 يقرأ بناءً سابقًا قبل تغيير جدول التحذيرات النشطة (1 صف). نص الفحص لم يُعدَّل.
 /home/ubuntu/mda-marine-system/brain/tests/run_checks.sh | نُقل فحص أمانة المحتوى (سطر واحد يقرأ الصفحة المبنية) إلى tests/run_post_build_checks.sh بعد B010 دون تخفيف
+/home/ubuntu/mda-marine-system/brain/tests/test_hermetic_run.py | تقليص سطر تعليق واحد وتعليق المهلة بعد إصلاح كلفة G000C (لقطة الشجرة تستثني evidence/hermetic كما تستثنيه المقارنة). لم تُحذف أي حالة اختبار؛ المهلة أُعيدت إلى 20s والاختبارات السبعة تمر (`7 passed`). الأسطر 175→174 · البايت 6019→5956.

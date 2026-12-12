@@ -1,6 +1,6 @@
 {
-  "url": "file:///home/ubuntu/mda-marine-system/site/dist/reports/en/2026-11-28.html",
-  "at": "2026-11-28T10:41:22+00:00",
+  "url": "file:///home/ubuntu/mda-marine-system/site/dist/reports/en/2026-12-11.html",
+  "at": "2026-12-12T19:14:49+00:00",
   "widths": {
     "1440": {
       "compat": "CSS1Compat",
@@ -15,34 +15,18 @@
         {
           "id": "ev-01",
           "w": 354,
-          "h": 599,
+          "h": 543,
           "clip_loss": 0,
           "clips": [],
-          "top": 3529
+          "top": 3438
         },
         {
           "id": "ev-02",
           "w": 354,
-          "h": 599,
+          "h": 543,
           "clip_loss": 0,
           "clips": [],
-          "top": 3529
-        },
-        {
-          "id": "ev-03",
-          "w": 354,
-          "h": 599,
-          "clip_loss": 0,
-          "clips": [],
-          "top": 3529
-        },
-        {
-          "id": "ev-04",
-          "w": 354,
-          "h": 571,
-          "clip_loss": 0,
-          "clips": [],
-          "top": 4139
+          "top": 3438
         }
       ],
       "decision": {
@@ -54,10 +38,10 @@
       },
       "map_decision": {
         "sel": ".hmap-decide",
-        "top": 2138,
+        "top": 2088,
         "in_first_screen": false,
-        "height": 139,
-        "lines": 4
+        "height": 99,
+        "lines": 3
       },
       "anchor": {
         "exists": false,
@@ -94,7 +78,7 @@
         },
         {
           "q": "Watch",
-          "found": true
+          "found": false
         },
         {
           "q": "past 24 hours",
@@ -125,13 +109,6 @@
           "page": "/",
           "hash": "archive",
           "text": "Archive",
-          "same_page_exists": false
-        },
-        {
-          "href": "/reports/en/additions.html#sec-00",
-          "page": "/reports/en/additions.html",
-          "hash": "sec-00",
-          "text": "What changed",
           "same_page_exists": false
         },
         {
@@ -196,50 +173,17 @@
           "hash": "sec-03",
           "text": "Situation Indicators",
           "same_page_exists": true
-        },
-        {
-          "href": "https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran#:~:text=precision%20munitions%20that%20struck%20the%20stern",
-          "page": "https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran",
-          "hash": ":~:text=precision%20munitions%20that%20struck%20the%20stern",
-          "text": "US Central Command (CENTCOM)",
-          "same_page_exists": false
-        },
-        {
-          "href": "https://www.ukmto.org/recent-incidents#:~:text=UKMTO%20has%20received%20a%20report%20of%20an%20incident%20involving%20a%20cargo%20vessel",
-          "page": "https://www.ukmto.org/recent-incidents",
-          "hash": ":~:text=UKMTO%20has%20received%20a%20report%20of%20an%20incident%20involving%20a%20cargo%20vessel",
-          "text": "UKMTO — Warnings 2026",
-          "same_page_exists": false
-        },
-        {
-          "href": "https://en.mehrnews.com/news/249728/Oil-tanker-strikes-mine-in-south-of-Strait-of-Hormuz#:~:text=Oil%20tanker%20strikes%20mine%20in%20south%20of%20Strait%20of%20Hormuz",
-          "page": "https://en.mehrnews.com/news/249728/Oil-tanker-strikes-mine-in-south-of-Strait-of-Hormuz",
-          "hash": ":~:text=Oil%20tanker%20strikes%20mine%20in%20south%20of%20Strait%20of%20Hormuz",
-          "text": "Mehr — Arabic",
-          "same_page_exists": false
-        },
-        {
-          "href": "https://www.tradewindsnews.com/tankers/tanker-linked-to-first-middle-east-war-seafarer-deaths-struck-for-second-time-/2-1-2081106#:~:text=struck%20for%20second%20time",
-          "page": "https://www.tradewindsnews.com/tankers/tanker-linked-to-first-middle-east-war-seafarer-deaths-struck-for-second-time-/2-1-2081106",
-          "hash": ":~:text=struck%20for%20second%20time",
-          "text": "TradeWinds",
-          "same_page_exists": false
         }
       ],
       "anchor_targets": {
         "#sn-main": true,
         "/#archive": true,
-        "/reports/en/additions.html#sec-00": true,
         "#sec-official": true,
         "#sec-01": true,
         "#sec-02": true,
         "#sec-03": true,
         "#sec-map": true,
-        "/reports/en/additions.html#news-card": true,
-        "https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran#:~:text=precision%20munitions%20that%20struck%20the%20stern": true,
-        "https://www.ukmto.org/recent-incidents#:~:text=UKMTO%20has%20received%20a%20report%20of%20an%20incident%20involving%20a%20cargo%20vessel": true,
-        "https://en.mehrnews.com/news/249728/Oil-tanker-strikes-mine-in-south-of-Strait-of-Hormuz#:~:text=Oil%20tanker%20strikes%20mine%20in%20south%20of%20Strait%20of%20Hormuz": true,
-        "https://www.tradewindsnews.com/tankers/tanker-linked-to-first-middle-east-war-seafarer-deaths-struck-for-second-time-/2-1-2081106#:~:text=struck%20for%20second%20time": true
+        "/reports/en/additions.html#news-card": true
       },
       "anchor_target_details": {
         "#sn-main": {
@@ -248,11 +192,6 @@
           "exists": true
         },
         "/#archive": {
-          "http_status": 200,
-          "dom_wait_ms": 15000,
-          "exists": true
-        },
-        "/reports/en/additions.html#sec-00": {
           "http_status": 200,
           "dom_wait_ms": 15000,
           "exists": true
@@ -283,29 +222,6 @@
           "exists": true
         },
         "/reports/en/additions.html#news-card": {
-          "http_status": 200,
-          "dom_wait_ms": 15000,
-          "exists": true
-        },
-        "https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran#:~:text=precision%20munitions%20that%20struck%20the%20stern": {
-          "http_status": 200,
-          "dom_wait_ms": 15000,
-          "exists": true
-        },
-        "https://www.ukmto.org/recent-incidents#:~:text=UKMTO%20has%20received%20a%20report%20of%20an%20incident%20involving%20a%20cargo%20vessel": {
-          "http_status": 200,
-          "dom_wait_ms": 15000,
-          "exists": true
-        },
-        "https://en.mehrnews.com/news/249728/Oil-tanker-strikes-mine-in-south-of-Strait-of-Hormuz#:~:text=Oil%20tanker%20strikes%20mine%20in%20south%20of%20Strait%20of%20Hormuz": {
-          "method": "owner_waiver",
-          "exists": true,
-          "waiver_reason": "الموقع يردّ من شبكة السحابة بخطأ 502 وانقطاع الاتصال، ولا نسخة محفوظة وقت الجمع (التغذية عبر وسيط)",
-          "waiver_approved_by": "فهد الدوسري، بطاقة قرار 2026-11-28",
-          "http_status": 502,
-          "live_error": "anchor target HTTP 502; DOM target absent"
-        },
-        "https://www.tradewindsnews.com/tankers/tanker-linked-to-first-middle-east-war-seafarer-deaths-struck-for-second-time-/2-1-2081106#:~:text=struck%20for%20second%20time": {
           "http_status": 200,
           "dom_wait_ms": 15000,
           "exists": true
@@ -325,34 +241,18 @@
         {
           "id": "ev-01",
           "w": 354,
-          "h": 599,
+          "h": 543,
           "clip_loss": 0,
           "clips": [],
-          "top": 3529
+          "top": 3438
         },
         {
           "id": "ev-02",
           "w": 354,
-          "h": 599,
+          "h": 543,
           "clip_loss": 0,
           "clips": [],
-          "top": 3529
-        },
-        {
-          "id": "ev-03",
-          "w": 354,
-          "h": 599,
-          "clip_loss": 0,
-          "clips": [],
-          "top": 3529
-        },
-        {
-          "id": "ev-04",
-          "w": 354,
-          "h": 571,
-          "clip_loss": 0,
-          "clips": [],
-          "top": 4139
+          "top": 3438
         }
       ],
       "decision": {
@@ -364,10 +264,10 @@
       },
       "map_decision": {
         "sel": ".hmap-decide",
-        "top": 2138,
+        "top": 2088,
         "in_first_screen": false,
-        "height": 139,
-        "lines": 4
+        "height": 99,
+        "lines": 3
       },
       "anchor": {
         "exists": false,
@@ -404,7 +304,7 @@
         },
         {
           "q": "Watch",
-          "found": true
+          "found": false
         },
         {
           "q": "past 24 hours",
@@ -435,13 +335,6 @@
           "page": "/",
           "hash": "archive",
           "text": "Archive",
-          "same_page_exists": false
-        },
-        {
-          "href": "/reports/en/additions.html#sec-00",
-          "page": "/reports/en/additions.html",
-          "hash": "sec-00",
-          "text": "What changed",
           "same_page_exists": false
         },
         {
@@ -506,50 +399,17 @@
           "hash": "sec-03",
           "text": "Situation Indicators",
           "same_page_exists": true
-        },
-        {
-          "href": "https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran#:~:text=precision%20munitions%20that%20struck%20the%20stern",
-          "page": "https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran",
-          "hash": ":~:text=precision%20munitions%20that%20struck%20the%20stern",
-          "text": "US Central Command (CENTCOM)",
-          "same_page_exists": false
-        },
-        {
-          "href": "https://www.ukmto.org/recent-incidents#:~:text=UKMTO%20has%20received%20a%20report%20of%20an%20incident%20involving%20a%20cargo%20vessel",
-          "page": "https://www.ukmto.org/recent-incidents",
-          "hash": ":~:text=UKMTO%20has%20received%20a%20report%20of%20an%20incident%20involving%20a%20cargo%20vessel",
-          "text": "UKMTO — Warnings 2026",
-          "same_page_exists": false
-        },
-        {
-          "href": "https://en.mehrnews.com/news/249728/Oil-tanker-strikes-mine-in-south-of-Strait-of-Hormuz#:~:text=Oil%20tanker%20strikes%20mine%20in%20south%20of%20Strait%20of%20Hormuz",
-          "page": "https://en.mehrnews.com/news/249728/Oil-tanker-strikes-mine-in-south-of-Strait-of-Hormuz",
-          "hash": ":~:text=Oil%20tanker%20strikes%20mine%20in%20south%20of%20Strait%20of%20Hormuz",
-          "text": "Mehr — Arabic",
-          "same_page_exists": false
-        },
-        {
-          "href": "https://www.tradewindsnews.com/tankers/tanker-linked-to-first-middle-east-war-seafarer-deaths-struck-for-second-time-/2-1-2081106#:~:text=struck%20for%20second%20time",
-          "page": "https://www.tradewindsnews.com/tankers/tanker-linked-to-first-middle-east-war-seafarer-deaths-struck-for-second-time-/2-1-2081106",
-          "hash": ":~:text=struck%20for%20second%20time",
-          "text": "TradeWinds",
-          "same_page_exists": false
         }
       ],
       "anchor_targets": {
         "#sn-main": true,
         "/#archive": true,
-        "/reports/en/additions.html#sec-00": true,
         "#sec-official": true,
         "#sec-01": true,
         "#sec-02": true,
         "#sec-03": true,
         "#sec-map": true,
-        "/reports/en/additions.html#news-card": true,
-        "https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran#:~:text=precision%20munitions%20that%20struck%20the%20stern": true,
-        "https://www.ukmto.org/recent-incidents#:~:text=UKMTO%20has%20received%20a%20report%20of%20an%20incident%20involving%20a%20cargo%20vessel": true,
-        "https://en.mehrnews.com/news/249728/Oil-tanker-strikes-mine-in-south-of-Strait-of-Hormuz#:~:text=Oil%20tanker%20strikes%20mine%20in%20south%20of%20Strait%20of%20Hormuz": true,
-        "https://www.tradewindsnews.com/tankers/tanker-linked-to-first-middle-east-war-seafarer-deaths-struck-for-second-time-/2-1-2081106#:~:text=struck%20for%20second%20time": true
+        "/reports/en/additions.html#news-card": true
       },
       "anchor_target_details": {
         "#sn-main": {
@@ -558,11 +418,6 @@
           "exists": true
         },
         "/#archive": {
-          "http_status": 200,
-          "dom_wait_ms": 15000,
-          "exists": true
-        },
-        "/reports/en/additions.html#sec-00": {
           "http_status": 200,
           "dom_wait_ms": 15000,
           "exists": true
@@ -596,34 +451,11 @@
           "http_status": 200,
           "dom_wait_ms": 15000,
           "exists": true
-        },
-        "https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran#:~:text=precision%20munitions%20that%20struck%20the%20stern": {
-          "http_status": 200,
-          "dom_wait_ms": 15000,
-          "exists": true
-        },
-        "https://www.ukmto.org/recent-incidents#:~:text=UKMTO%20has%20received%20a%20report%20of%20an%20incident%20involving%20a%20cargo%20vessel": {
-          "http_status": 200,
-          "dom_wait_ms": 15000,
-          "exists": true
-        },
-        "https://en.mehrnews.com/news/249728/Oil-tanker-strikes-mine-in-south-of-Strait-of-Hormuz#:~:text=Oil%20tanker%20strikes%20mine%20in%20south%20of%20Strait%20of%20Hormuz": {
-          "method": "owner_waiver",
-          "exists": true,
-          "waiver_reason": "الموقع يردّ من شبكة السحابة بخطأ 502 وانقطاع الاتصال، ولا نسخة محفوظة وقت الجمع (التغذية عبر وسيط)",
-          "waiver_approved_by": "فهد الدوسري، بطاقة قرار 2026-11-28",
-          "http_status": 502,
-          "live_error": "anchor target HTTP 502; DOM target absent"
-        },
-        "https://www.tradewindsnews.com/tankers/tanker-linked-to-first-middle-east-war-seafarer-deaths-struck-for-second-time-/2-1-2081106#:~:text=struck%20for%20second%20time": {
-          "http_status": 200,
-          "dom_wait_ms": 15000,
-          "exists": true
         }
       }
     }
   },
-  "dist_fingerprint": "770e9670074551be93ecdbc281ef2c739ff27795151510c530b96b095495c3e8",
+  "dist_fingerprint": "9c6f5f3d20711bc0eda894daa00bd21ad7393d4272f17da934b8f2202f1133b2",
   "checks": [
     "overflow"
   ],
