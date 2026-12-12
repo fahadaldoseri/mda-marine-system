@@ -128,8 +128,11 @@ def copy_sources(date_iso: str, brain: Path) -> list:
             log.append(f"خطأ: دفتر اليوم غير صالح ({e}) — لم يُنسخ")
             return log
         daily_dst.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(daily_src, daily_dst)
-        log.append(f"حُدّث دفتر اليوم للفترة: {daily_dst.name}")
+        # الواقعة المسحوبة (withdrawn: true) تبقى في دفتر البريك برقمها، ولا تُنسخ إلى الموقع.
+        published = [r for r in daily_data if r.get("withdrawn") is not True]
+        withdrawn_n = len(daily_data) - len(published)
+        daily_dst.write_text(json.dumps(published, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        log.append(f"حُدّث دفتر اليوم للفترة: {daily_dst.name} (مسحوبة مستثناة: {withdrawn_n})")
     else:
         log.append(f"تحذير: دفتر اليوم غير موجود: {daily_src}")
 

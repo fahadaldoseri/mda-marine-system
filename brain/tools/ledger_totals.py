@@ -297,6 +297,9 @@ def event_text(event: dict[str, Any]) -> str:
         "outcome",
         "source_description",
         "source_excerpt",
+        # نوع الحادث المُعلن في الصف (ك-ح، 12/12/2026): كان يُتجاهل فتسقط الوقائع
+        # التي تُصنَّف هجومًا في صفها دون أن تحوي المفردة في النص.
+        "incident_kind",
     )
     return " ".join(str(event.get(field, "")) for field in fields).strip()
 
@@ -317,6 +320,9 @@ def has_maritime_target(event: dict[str, Any]) -> bool:
 
 
 def qualifying(event: dict[str, Any]) -> bool:
+    # الصف المسحوب (قرار المالك، 12/12/2026) يبقى بسجله ورقمه ولا يُحتسب.
+    if event.get("withdrawn") is True:
+        return False
     if is_negative_event(event):
         return False
     text = event_text(event).lower()

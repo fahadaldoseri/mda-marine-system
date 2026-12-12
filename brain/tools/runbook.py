@@ -268,9 +268,6 @@ def prior_ok(m, ledger, idx):
         if s.get("optional"):
             continue
         e = ledger.get(s["id"])
-        # on_fail=continue steps are allowed to be incomplete for dependents
-        if s.get("on_fail") == "continue":
-            continue
         if not entry_allows_progress(s, e):
             return s["id"]
     return None
@@ -690,7 +687,7 @@ def blocked_by(s: dict, date: str, root, poisoned: dict) -> str | None:
 
 def prior_ok_collect(m, ledger, idx, recorded: set[str]):
     for s in m["steps"][:idx]:
-        if s.get("optional") or s["id"] in recorded or s.get("on_fail") == "continue":
+        if s.get("optional") or s["id"] in recorded:
             continue
         if not entry_allows_progress(s, ledger.get(s["id"])):
             return s["id"]
@@ -888,10 +885,7 @@ def run(root, date, only_phase=None, redo=None, only_steps=None, auto=None):
             append(root, m, date, {"step": s["id"], "status": "failed", "rc": r.returncode, "problems": probs, "log": os.path.relpath(logf, root),
                                    "elapsed_s": round(elapsed_seconds, 3)})
             if s.get("on_fail") == "continue":
-                # Record as done_warn so prior_ok allows subsequent steps to run.
-                append(root, m, date, {"step": s["id"], "status": "done_warn", "rc": r.returncode, "problems": probs, "log": os.path.relpath(logf, root),
-                                       "elapsed_s": round(elapsed_seconds, 3), "continued": True})
-                print("  ⚠ فشل مع المتابعة (مسموح في المانيفست) — يُسجَّل done_warn")
+                print("  ⚠ فشل مع المتابعة (مسموح في المانيفست)")
                 continue
             if collect and s.get("phase") in COLLECT_PHASES:
                 failed[s["id"]] = probs

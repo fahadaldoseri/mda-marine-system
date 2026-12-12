@@ -241,6 +241,8 @@ def ledger_events_line(date: str) -> str:
         return ""
     raw = json.loads(p.read_text(encoding="utf-8"))
     rows = raw if isinstance(raw, list) else (raw.get("incidents") or [])
+    # الواقعة المسحوبة (withdrawn: true) محفوظة برقمها في الدفتر، ولا تُعدّ في إجمالي التقرير.
+    rows = [row for row in rows if row.get("withdrawn") is not True]
     counts: dict[str, int] = {}
     for row in rows:
         for name in re.split(r"[·,]", str(row.get("source", ""))):

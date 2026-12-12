@@ -781,7 +781,9 @@ def main():
         fail_items = [str(r.get('block_reason') or r.get('error') or r.get('name') or '') for r in failed]
         clf = classify_component('feeds', 'failed' if failed else 'ok', '', items=fail_items)
         known_covered = clf.get('allowed', False) and not clf.get('uncovered')
-    except Exception:
+    except (ImportError, OSError, ValueError, KeyError, TypeError):
+        # استثناءات متوقعة فقط: وحدة غير متاحة، أو ملف الإعفاءات غير مقروء/غير صالح، أو بنية ناقصة.
+        # أي خطأ آخر يبقى ظاهرًا ولا يُخفى بوصفه «غير مغطى».
         known_covered = False
     if not ok:
         status = 'failed'

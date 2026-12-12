@@ -1,36 +1,43 @@
 {
- "date": "2026-11-28",
+ "date": "2026-12-11",
  "status": "degraded",
- "checked": 60,
- "ok": 59,
- "failed": 1,
+ "checked": 49,
+ "ok": 47,
+ "failed": 2,
  "browser_only": [],
  "manual_reference": [
-  39,
-  52
- ],
- "stale": [
-  12,
+  3,
+  4,
   13,
   20,
-  31,
+  27,
+  28,
+  29,
+  33,
+  34,
+  39,
+  52,
+  58,
+  62
+ ],
+ "stale": [
   32
  ],
  "empty": [],
  "stale_days_limit": 14,
- "fail_ratio": 0.017,
+ "fail_ratio": 0.041,
  "fail_ratio_limit": 0.2,
- "items": 1701,
+ "items": 1428,
  "checked_feeds": [
   {
    "num": 1,
    "name": "UKMTO — الحوادث الأخيرة",
    "primary_url": "https://www.ukmto.org/recent-incidents",
    "ok": true,
-   "via": "primary",
-   "fetched_url": "https://www.ukmto.org/recent-incidents",
-   "items_count": 1,
-   "content_chars": 13808,
+   "via": "official-page:jina.ai/ukmto-incidents",
+   "fetched_url": "https://r.jina.ai/https://www.ukmto.org/recent-incidents",
+   "items_count": 10,
+   "content_chars": 1685,
    "latest_age_days": null,
    "tls_verification": "verified"
   },
@@ -41,32 +48,8 @@
    "ok": true,
    "via": "primary",
    "fetched_url": "https://r.jina.ai/https://www.ukmto.org/ukmto-products/warnings/2026",
-   "items_count": 8,
-   "content_chars": 1219,
-   "latest_age_days": null,
-   "tls_verification": "verified"
-  },
-  {
-   "num": 3,
-   "name": "UKMTO — التنبيهات الإرشادية 2026",
-   "primary_url": "https://r.jina.ai/https://www.ukmto.org/ukmto-products/advisories/2026",
-   "ok": true,
-   "via": "primary",
-   "fetched_url": "https://r.jina.ai/https://www.ukmto.org/ukmto-products/advisories/2026",
-   "items_count": 3,
-   "content_chars": 829,
-   "latest_age_days": null,
-   "tls_verification": "verified"
-  },
-  {
-   "num": 4,
-   "name": "UKMTO — التقارير الأسبوعية 2026",
-   "primary_url": "https://r.jina.ai/https://www.ukmto.org/ukmto-products/weekly-reports/2026",
-   "ok": true,
-   "via": "primary",
-   "fetched_url": "https://r.jina.ai/https://www.ukmto.org/ukmto-products/weekly-reports/2026",
-   "items_count": 3,
-   "content_chars": 984,
+   "items_count": 10,
+   "content_chars": 1698,
    "latest_age_days": null,
    "tls_verification": "verified"
   },
@@ -78,7 +61,7 @@
    "via": "official-page:jina.ai/imo-middle-east-incidents",
    "fetched_url": "https://r.jina.ai/https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
    "items_count": 8,
-   "content_chars": 15403,
+   "content_chars": 16301,
    "latest_age_days": null,
    "tls_verification": "verified"
   },
@@ -89,8 +72,8 @@
    "ok": true,
    "via": "primary",
    "fetched_url": "https://straits.live/feed.xml",
-   "items_count": 48,
-   "content_chars": 19204,
+   "items_count": 57,
+   "content_chars": 25859,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -102,7 +85,7 @@
    "via": "primary",
    "fetched_url": "https://straits.live/briefs/feed.xml",
    "items_count": 60,
-   "content_chars": 108918,
+   "content_chars": 109559,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -114,7 +97,7 @@
    "via": "primary",
    "fetched_url": "https://gcaptain.com/feed/",
    "items_count": 12,
-   "content_chars": 2974,
+   "content_chars": 3094,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -125,8 +108,8 @@
    "ok": true,
    "via": "primary",
    "fetched_url": "https://services.tradewindsnews.com/api/feed/rss",
-   "items_count": 182,
-   "content_chars": 110953,
+   "items_count": 183,
+   "content_chars": 112462,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -138,8 +121,8 @@
    "via": "primary",
    "fetched_url": "https://www.seatrade-maritime.com/rss.xml",
    "items_count": 50,
-   "content_chars": 4276,
-   "latest_age_days": -322,
+   "content_chars": 4015,
+   "latest_age_days": 0,
    "tls_verification": "verified"
   },
   {
@@ -150,7 +133,7 @@
    "via": "primary",
    "fetched_url": "https://www.ajnet.me/rss",
    "items_count": 25,
-   "content_chars": 9912,
+   "content_chars": 10004,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -162,7 +145,7 @@
    "via": "primary",
    "fetched_url": "https://www.aljazeera.com/xml/rss/all.xml",
    "items_count": 25,
-   "content_chars": 7527,
+   "content_chars": 7499,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -171,60 +154,51 @@
    "name": "OFAC — الإجراءات الأخيرة",
    "primary_url": "https://ofac.treasury.gov/rss.xml",
    "ok": true,
-   "via": "primary",
-   "fetched_url": "https://ofac.treasury.gov/rss.xml",
+   "via": "official:ofac-recent-actions",
+   "fetched_url": "https://ofac.treasury.gov/recent-actions",
    "items_count": 10,
-   "content_chars": 206299,
-   "latest_age_days": 653,
-   "tls_verification": "verified"
-  },
-  {
-   "num": 13,
-   "name": "ShipNext — التحقق من السفن",
-   "primary_url": "https://shipnext.com/vessel/9315159-cameroon-prosperity",
-   "ok": true,
-   "via": "official-api:shipnext/vessel-9315159",
-   "fetched_url": "https://shipnext.com/api/v2/fleet/public/9315159",
-   "items_count": 1,
-   "content_chars": 3093,
-   "latest_age_days": 103,
+   "content_chars": 3777,
+   "latest_age_days": 1,
    "tls_verification": "verified"
   },
   {
    "num": 14,
    "name": "قناة العربية",
    "primary_url": "https://www.alarabiya.net/feed/rss2/ar.xml",
-   "ok": true,
-   "via": "fallback:jina.ai/alarabiya-rss",
-   "fetched_url": "https://r.jina.ai/http://www.alarabiya.net/feed/rss2/ar.xml",
-   "items_count": 7,
-   "content_chars": 106866,
+   "ok": false,
+   "via": null,
+   "fetched_url": null,
+   "items_count": 0,
+   "content_chars": 0,
    "latest_age_days": null,
-   "tls_verification": "verified"
+   "tls_verification": "verified",
+   "block_reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)"
   },
   {
    "num": 14,
    "name": "قناة العربية",
    "primary_url": "https://www.alarabiya.net/feed/rss2/ar/arab-and-world.xml",
-   "ok": true,
-   "via": "fallback:jina.ai/alarabiya-rss",
-   "fetched_url": "https://r.jina.ai/http://www.alarabiya.net/feed/rss2/ar.xml",
-   "items_count": 7,
-   "content_chars": 106866,
+   "ok": false,
+   "via": null,
+   "fetched_url": null,
+   "items_count": 0,
+   "content_chars": 0,
    "latest_age_days": null,
-   "tls_verification": "verified"
+   "tls_verification": "verified",
+   "block_reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)"
   },
   {
    "num": 14,
    "name": "قناة العربية",
    "primary_url": "https://www.alarabiya.net/feed/rss2/ar/aswaq.xml",
-   "ok": true,
-   "via": "fallback:jina.ai/alarabiya-rss",
-   "fetched_url": "https://r.jina.ai/http://www.alarabiya.net/feed/rss2/ar.xml",
-   "items_count": 7,
-   "content_chars": 106866,
+   "ok": false,
+   "via": null,
+   "fetched_url": null,
+   "items_count": 0,
+   "content_chars": 0,
    "latest_age_days": null,
-   "tls_verification": "verified"
+   "tls_verification": "verified",
+   "block_reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)"
   },
   {
    "num": 16,
@@ -234,7 +208,7 @@
    "via": "primary",
    "fetched_url": "https://www.bahrain.bh/wps/portal/en/BNP/RssFeedReader",
    "items_count": 8,
-   "content_chars": 3160,
+   "content_chars": 3110,
    "latest_age_days": null,
    "tls_verification": "verified"
   },
@@ -249,44 +223,7 @@
    "content_chars": 0,
    "latest_age_days": null,
    "tls_verification": "verified",
-   "block_reason": "all routes failed: primary: <urlopen error [Errno 104] Connection reset by peer> · curl رمز 35 | official:bna-en-rss: حجب مصدر — human verification page (HTTP 405)"
-  },
-  {
-   "num": 20,
-   "name": "جريدة الأيام",
-   "primary_url": "http://feeds.feedburner.com/alayam-news-list-all",
-   "ok": true,
-   "via": "primary",
-   "fetched_url": "http://feeds.feedburner.com/alayam-news-list-all",
-   "items_count": 15,
-   "content_chars": 7042,
-   "latest_age_days": 1049,
-   "tls_verification": "verified"
-  },
-  {
-   "num": 20,
-   "name": "جريدة الأيام",
-   "primary_url": "http://feeds.feedburner.com/alayam-online-international-news",
-   "ok": true,
-   "via": "primary",
-   "fetched_url": "http://feeds.feedburner.com/alayam-online-international-news",
-   "items_count": 8,
-   "content_chars": 3675,
-   "latest_age_days": 1049,
-   "tls_verification": "verified"
-  },
-  {
-   "num": 20,
-   "name": "جريدة الأيام",
-   "primary_url": "https://www.alayam.com/pages/rss",
-   "ok": false,
-   "via": null,
-   "fetched_url": null,
-   "items_count": 0,
-   "content_chars": 0,
-   "latest_age_days": null,
-   "tls_verification": "verified",
-   "block_reason": "all routes failed: primary: حجب مصدر — blocked page: Attention Required (HTTP 403) | fallback:jina.ai/alayam-home: blocked page: Attention Required · curl: blocked page: Attention Required · curl أعاد محتوى غير مقروء | fallback:jina.ai/alayam-rss: blocked page: Attention Required · curl: blocked page: Attention Required · curl أعاد محتوى غير مقروء | browser: مسار المتصفح: مرئي: HTTP 403 · 4339B — تحدي قائم | مرئي: HTTP 403 · 4339B — تحدي قائم | مرئي: HTTP 403 · 4339B — تحدي قائم | مجرَّد: HTTP 403 · 4338B — تحدي قائم"
+   "block_reason": "all routes failed: primary: <urlopen error [Errno 104] Connection reset by peer> · curl رمز 35 | official:bna-en-rss-local: حجب مصدر — human verification page (HTTP 405) | official:bna-en-rss: حجب مصدر — human verification page (HTTP 405)"
   },
   {
    "num": 21,
@@ -296,7 +233,7 @@
    "via": "primary",
    "fetched_url": "https://akhbar-alkhaleej.com/",
    "items_count": 47,
-   "content_chars": 6032,
+   "content_chars": 6446,
    "latest_age_days": null,
    "tls_verification": "verified"
   },
@@ -308,7 +245,7 @@
    "via": "primary",
    "fetched_url": "https://www.albiladpress.com/rss",
    "items_count": 100,
-   "content_chars": 17120,
+   "content_chars": 16741,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -319,8 +256,8 @@
    "ok": true,
    "via": "primary",
    "fetched_url": "https://www.gdnonline.com",
-   "items_count": 49,
-   "content_chars": 20084,
+   "items_count": 48,
+   "content_chars": 22065,
    "latest_age_days": null,
    "tls_verification": "verified"
   },
@@ -328,13 +265,14 @@
    "num": 24,
    "name": "وكالة الأنباء القطرية (قنا)",
    "primary_url": "https://qna.org.qa/en/RSS-Feeds",
-   "ok": true,
-   "via": "browser",
-   "fetched_url": "https://qna.org.qa/en/RSS-Feeds",
-   "items_count": 4,
-   "content_chars": 2858,
+   "ok": false,
+   "via": null,
+   "fetched_url": null,
+   "items_count": 0,
+   "content_chars": 0,
    "latest_age_days": null,
-   "tls_verification": "verified"
+   "tls_verification": "verified",
+   "block_reason": "all routes failed: primary: derived items without real content (2) · curl: derived items without real content (2) · curl أعاد محتوى غير مقروء | browser: مسار المتصفح فشل — TargetClosedError: BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n╔═════════════════════════════════════"
   },
   {
    "num": 24,
@@ -344,8 +282,8 @@
    "via": "primary",
    "fetched_url": "https://qna.org.qa/en/Pages/RSS-Feeds/Analysis-and-Reports",
    "items_count": 50,
-   "content_chars": 31354,
-   "latest_age_days": 2,
+   "content_chars": 31571,
+   "latest_age_days": 0,
    "tls_verification": "verified"
   },
   {
@@ -356,8 +294,8 @@
    "via": "primary",
    "fetched_url": "https://qna.org.qa/en/Pages/RSS-Feeds/Qatar",
    "items_count": 50,
-   "content_chars": 28039,
-   "latest_age_days": 0,
+   "content_chars": 27890,
+   "latest_age_days": -1,
    "tls_verification": "verified"
   },
   {
@@ -368,7 +306,7 @@
    "via": "official-telegram:wamnews_en",
    "fetched_url": "https://t.me/s/wamnews_en",
    "items_count": 19,
-   "content_chars": 3327,
+   "content_chars": 3688,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -380,7 +318,7 @@
    "via": "official-telegram:wamnews_en",
    "fetched_url": "https://t.me/s/wamnews_en",
    "items_count": 19,
-   "content_chars": 3327,
+   "content_chars": 3688,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -391,9 +329,9 @@
    "ok": true,
    "via": "primary",
    "fetched_url": "https://www.spa.gov.sa/rss.xml",
-   "items_count": 11,
-   "content_chars": 135274,
-   "latest_age_days": null,
+   "items_count": 13,
+   "content_chars": 136902,
+   "latest_age_days": 0,
    "tls_verification": "verified"
   },
   {
@@ -403,58 +341,9 @@
    "ok": true,
    "via": "primary",
    "fetched_url": "https://www.spa.gov.sa/feed",
-   "items_count": 11,
-   "content_chars": 135274,
-   "latest_age_days": null,
-   "tls_verification": "verified"
-  },
-  {
-   "num": 27,
-   "name": "وكالة الأنباء الكويتية (كونا)",
-   "primary_url": "https://www.kuna.net.kw",
-   "ok": false,
-   "via": null,
-   "fetched_url": null,
-   "items_count": 0,
-   "content_chars": 0,
-   "latest_age_days": null,
-   "tls_verification": "verified",
-   "block_reason": "all routes failed: primary: HTTP Error 503: Service Unavailable · curl: derived items without real content (1) · curl أعاد محتوى غير مقروء | official-page:jina.ai/kuna: derived items without real content (0) · curl: derived items without real content (0) · curl أعاد محتوى غير مقروء | browser: derived items without real content (1)"
-  },
-  {
-   "num": 28,
-   "name": "وكالة الأنباء العُمانية",
-   "primary_url": "https://omannews.gov.om/rss.ona",
-   "ok": true,
-   "via": "fallback:omannews-rssinfo",
-   "fetched_url": "https://omannews.gov.om/rssinfo/",
-   "items_count": 10,
-   "content_chars": 2822,
-   "latest_age_days": null,
-   "tls_verification": "disabled_source_28_only"
-  },
-  {
-   "num": 28,
-   "name": "وكالة الأنباء العُمانية",
-   "primary_url": "https://omannews.gov.om/rssinfo/",
-   "ok": true,
-   "via": "fallback:omannews-home",
-   "fetched_url": "https://omannews.gov.om/",
-   "items_count": 48,
-   "content_chars": 7995,
-   "latest_age_days": null,
-   "tls_verification": "disabled_source_28_only"
-  },
-  {
-   "num": 29,
-   "name": "البحرية الملكية البريطانية",
-   "primary_url": "https://www.royalnavy.mod.uk/news",
-   "ok": true,
-   "via": "primary",
-   "fetched_url": "https://www.royalnavy.mod.uk/news",
-   "items_count": 3,
-   "content_chars": 984,
-   "latest_age_days": null,
+   "items_count": 13,
+   "content_chars": 136902,
+   "latest_age_days": 0,
    "tls_verification": "verified"
   },
   {
@@ -465,7 +354,7 @@
    "via": "official:dvids-centcom-public-affairs",
    "fetched_url": "https://www.dvidshub.net/rss/unit/72",
    "items_count": 44,
-   "content_chars": 9694,
+   "content_chars": 9669,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -473,13 +362,14 @@
    "num": 31,
    "name": "JMIC",
    "primary_url": "https://combinedmaritimeforces.com/feed/",
-   "ok": true,
-   "via": "primary",
-   "fetched_url": "https://combinedmaritimeforces.com/feed/",
-   "items_count": 15,
-   "content_chars": 47682,
-   "latest_age_days": 15,
-   "tls_verification": "verified"
+   "ok": false,
+   "via": null,
+   "fetched_url": null,
+   "items_count": 0,
+   "content_chars": 0,
+   "latest_age_days": null,
+   "tls_verification": "verified",
+   "block_reason": "all routes failed: primary: HTTP Error 410: Gone · HTTP Error 410 عبر curl"
   },
   {
    "num": 32,
@@ -490,31 +380,7 @@
    "fetched_url": "https://icc-ccs.org/feed/",
    "items_count": 10,
    "content_chars": 50781,
-   "latest_age_days": 44,
-   "tls_verification": "verified"
-  },
-  {
-   "num": 33,
-   "name": "MARAD/MSCI",
-   "primary_url": "https://www.maritime.dot.gov/rss.xml",
-   "ok": true,
-   "via": "fallback:jina.ai/marad-rss",
-   "fetched_url": "https://r.jina.ai/http://www.maritime.dot.gov/rss.xml",
-   "items_count": 11,
-   "content_chars": 2021,
-   "latest_age_days": null,
-   "tls_verification": "verified"
-  },
-  {
-   "num": 34,
-   "name": "MSCIO",
-   "primary_url": "https://www.mscio.eu/alerts/",
-   "ok": true,
-   "via": "primary",
-   "fetched_url": "https://www.mscio.eu/alerts/",
-   "items_count": 3,
-   "content_chars": 1535,
-   "latest_age_days": null,
+   "latest_age_days": 57,
    "tls_verification": "verified"
   },
   {
@@ -525,7 +391,7 @@
    "via": "primary",
    "fetched_url": "https://splash247.com/feed/",
    "items_count": 10,
-   "content_chars": 7881,
+   "content_chars": 7562,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -537,7 +403,7 @@
    "via": "primary",
    "fetched_url": "https://splash247.com/feed/atom/",
    "items_count": 10,
-   "content_chars": 5322,
+   "content_chars": 5162,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -549,8 +415,8 @@
    "via": "official-podcast-rss:lloydslist",
    "fetched_url": "https://feeds.soundcloud.com/users/soundcloud:users:435085245/sounds.rss",
    "items_count": 20,
-   "content_chars": 1240800,
-   "latest_age_days": 0,
+   "content_chars": 1242593,
+   "latest_age_days": 2,
    "tls_verification": "verified"
   },
   {
@@ -561,21 +427,22 @@
    "via": "official-podcast-rss:lloydslist",
    "fetched_url": "https://feeds.soundcloud.com/users/soundcloud:users:435085245/sounds.rss",
    "items_count": 20,
-   "content_chars": 1240800,
-   "latest_age_days": 0,
+   "content_chars": 1242593,
+   "latest_age_days": 2,
    "tls_verification": "verified"
   },
   {
    "num": 37,
    "name": "MarineLink",
    "primary_url": "https://www.marinelink.com/news/rss",
-   "ok": true,
-   "via": "primary",
-   "fetched_url": "https://www.marinelink.com/news/rss",
-   "items_count": 10,
-   "content_chars": 4504,
-   "latest_age_days": 0,
-   "tls_verification": "verified"
+   "ok": false,
+   "via": null,
+   "fetched_url": null,
+   "items_count": 0,
+   "content_chars": 0,
+   "latest_age_days": null,
+   "tls_verification": "verified",
+   "block_reason": "all routes failed: primary: HTTP Error 500: Internal Server Error · HTTP Error 500 عبر curl"
   },
   {
    "num": 37,
@@ -585,21 +452,22 @@
    "via": "primary",
    "fetched_url": "https://www.marinelink.com/blogs/rss?type=video",
    "items_count": 10,
-   "content_chars": 7038,
-   "latest_age_days": 14,
+   "content_chars": 6661,
+   "latest_age_days": 1,
    "tls_verification": "verified"
   },
   {
    "num": 38,
    "name": "Jerusalem Post",
    "primary_url": "https://www.jpost.com/rss",
-   "ok": true,
-   "via": "primary",
-   "fetched_url": "https://www.jpost.com/rss",
-   "items_count": 3,
-   "content_chars": 9180,
+   "ok": false,
+   "via": null,
+   "fetched_url": null,
+   "items_count": 0,
+   "content_chars": 0,
    "latest_age_days": null,
-   "tls_verification": "verified"
+   "tls_verification": "verified",
+   "block_reason": "all routes failed: primary: placeholder items only (3 undated, self-linked) · curl: placeholder items only (3 undated, self-linked) · curl أعاد محتوى غير مقروء"
   },
   {
    "num": 38,
@@ -609,8 +477,8 @@
    "via": "primary",
    "fetched_url": "https://www.jpost.com/rss/rssfeedsmiddleeastnews.aspx",
    "items_count": 30,
-   "content_chars": 35966,
-   "latest_age_days": -1,
+   "content_chars": 34359,
+   "latest_age_days": 0,
    "tls_verification": "verified"
   },
   {
@@ -621,7 +489,7 @@
    "via": "official:marinetraffic-blog",
    "fetched_url": "https://www.marinetraffic.com/blog/",
    "items_count": 18,
-   "content_chars": 21221,
+   "content_chars": 21218,
    "latest_age_days": null,
    "tls_verification": "verified"
   },
@@ -633,7 +501,7 @@
    "via": "primary",
    "fetched_url": "https://news.usni.org/feed",
    "items_count": 30,
-   "content_chars": 149362,
+   "content_chars": 154915,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -645,7 +513,7 @@
    "via": "primary",
    "fetched_url": "https://www.navalnews.com/feed/",
    "items_count": 10,
-   "content_chars": 60742,
+   "content_chars": 55546,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -656,8 +524,8 @@
    "ok": true,
    "via": "primary",
    "fetched_url": "https://maritime-executive.com/",
-   "items_count": 31,
-   "content_chars": 19713,
+   "items_count": 30,
+   "content_chars": 19710,
    "latest_age_days": null,
    "tls_verification": "verified"
   },
@@ -669,8 +537,8 @@
    "via": "primary",
    "fetched_url": "https://windward.ai/feed/",
    "items_count": 12,
-   "content_chars": 89358,
-   "latest_age_days": 1,
+   "content_chars": 76978,
+   "latest_age_days": 0,
    "tls_verification": "verified"
   },
   {
@@ -680,8 +548,8 @@
    "ok": true,
    "via": "official-channel:telegram/iribnews",
    "fetched_url": "https://t.me/s/iribnews",
-   "items_count": 13,
-   "content_chars": 5156,
+   "items_count": 12,
+   "content_chars": 6760,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -692,8 +560,8 @@
    "ok": true,
    "via": "official-channel:telegram/isna94",
    "fetched_url": "https://t.me/s/isna94",
-   "items_count": 20,
-   "content_chars": 8780,
+   "items_count": 10,
+   "content_chars": 5459,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -704,8 +572,8 @@
    "ok": true,
    "via": "official-channel:telegram/isna94",
    "fetched_url": "https://t.me/s/isna94",
-   "items_count": 20,
-   "content_chars": 8780,
+   "items_count": 10,
+   "content_chars": 5459,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -717,7 +585,7 @@
    "via": "official-channel:telegram/mehrnews",
    "fetched_url": "https://t.me/s/mehrnews",
    "items_count": 20,
-   "content_chars": 7629,
+   "content_chars": 8157,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -729,7 +597,7 @@
    "via": "official-channel:telegram/mehrnews",
    "fetched_url": "https://t.me/s/mehrnews",
    "items_count": 20,
-   "content_chars": 7629,
+   "content_chars": 8157,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -737,13 +605,14 @@
    "num": 48,
    "name": "Institute for the Study of War",
    "primary_url": "https://www.understandingwar.org/wp-json/wp/v2/posts?per_page=10",
-   "ok": true,
-   "via": "primary",
-   "fetched_url": "https://www.understandingwar.org/wp-json/wp/v2/posts?per_page=10",
-   "items_count": 10,
-   "content_chars": 352526,
-   "latest_age_days": 0,
-   "tls_verification": "verified"
+   "ok": false,
+   "via": null,
+   "fetched_url": null,
+   "items_count": 0,
+   "content_chars": 0,
+   "latest_age_days": null,
+   "tls_verification": "verified",
+   "block_reason": "all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403)"
   },
   {
    "num": 49,
@@ -753,8 +622,8 @@
    "via": "primary",
    "fetched_url": "https://sanaacenter.org/feed/",
    "items_count": 20,
-   "content_chars": 6158,
-   "latest_age_days": 11,
+   "content_chars": 6274,
+   "latest_age_days": 0,
    "tls_verification": "verified"
   },
   {
@@ -765,7 +634,7 @@
    "via": "primary",
    "fetched_url": "https://www.navytimes.com/feed/",
    "items_count": 10,
-   "content_chars": 29248,
+   "content_chars": 41909,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -774,11 +643,11 @@
    "name": "Baird Maritime",
    "primary_url": "https://www.bairdmaritime.com/feed/",
    "ok": true,
-   "via": "official-page:jina.ai/baird-maritime",
-   "fetched_url": "https://r.jina.ai/https://bairdmaritime.com/",
-   "items_count": 60,
-   "content_chars": 13023,
-   "latest_age_days": null,
+   "via": "primary",
+   "fetched_url": "https://www.bairdmaritime.com/feed/",
+   "items_count": 8,
+   "content_chars": 17771,
+   "latest_age_days": 0,
    "tls_verification": "verified"
   },
   {
@@ -788,8 +657,8 @@
    "ok": true,
    "via": "primary",
    "fetched_url": "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml",
-   "items_count": 20,
-   "content_chars": 15805,
+   "items_count": 43,
+   "content_chars": 33892,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -801,7 +670,7 @@
    "via": "primary",
    "fetched_url": "https://feeds.bloomberg.com/markets/news.rss",
    "items_count": 20,
-   "content_chars": 3357,
+   "content_chars": 3184,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -813,7 +682,7 @@
    "via": "primary",
    "fetched_url": "https://feeds.bloomberg.com/politics/news.rss",
    "items_count": 20,
-   "content_chars": 3368,
+   "content_chars": 3477,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -825,20 +694,8 @@
    "via": "primary",
    "fetched_url": "https://api.axios.com/feed/",
    "items_count": 100,
-   "content_chars": 840659,
+   "content_chars": 852228,
    "latest_age_days": 0,
-   "tls_verification": "verified"
-  },
-  {
-   "num": 58,
-   "name": "المركز الإعلامي للقوات المسلحة اليمنية",
-   "primary_url": "https://yafm.net/",
-   "ok": true,
-   "via": "primary",
-   "fetched_url": "https://yafm.net/",
-   "items_count": 47,
-   "content_chars": 7281,
-   "latest_age_days": null,
    "tls_verification": "verified"
   },
   {
@@ -849,7 +706,7 @@
    "via": "primary",
    "fetched_url": "https://x.com/UK_MTO",
    "items_count": 5,
-   "content_chars": 1655,
+   "content_chars": 1630,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -861,7 +718,7 @@
    "via": "primary",
    "fetched_url": "https://x.com/bna_en",
    "items_count": 5,
-   "content_chars": 1349,
+   "content_chars": 1440,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -873,8 +730,8 @@
    "via": "primary",
    "fetched_url": "https://x.com/bahdiplomatic",
    "items_count": 5,
-   "content_chars": 1599,
-   "latest_age_days": 1,
+   "content_chars": 1687,
+   "latest_age_days": 0,
    "tls_verification": "verified"
   },
   {
@@ -885,7 +742,7 @@
    "via": "primary",
    "fetched_url": "https://x.com/us5thfleet",
    "items_count": 5,
-   "content_chars": 2306,
+   "content_chars": 2498,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -897,7 +754,7 @@
    "via": "primary",
    "fetched_url": "https://x.com/YemenResistanc1",
    "items_count": 4,
-   "content_chars": 1899,
+   "content_chars": 2091,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -908,8 +765,8 @@
    "ok": true,
    "via": "primary",
    "fetched_url": "https://x.com/spokespersonyem",
-   "items_count": 5,
-   "content_chars": 2319,
+   "items_count": 4,
+   "content_chars": 2605,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -920,8 +777,8 @@
    "ok": true,
    "via": "primary",
    "fetched_url": "https://t.me/s/army21ye",
-   "items_count": 12,
-   "content_chars": 11053,
+   "items_count": 17,
+   "content_chars": 11942,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -933,7 +790,7 @@
    "via": "primary",
    "fetched_url": "https://x.com/CJFCSpox",
    "items_count": 5,
-   "content_chars": 1721,
+   "content_chars": 1582,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -944,21 +801,9 @@
    "ok": true,
    "via": "primary",
    "fetched_url": "https://x.com/ERYANIM",
-   "items_count": 5,
-   "content_chars": 1678,
-   "latest_age_days": 9,
-   "tls_verification": "verified"
-  },
-  {
-   "num": 62,
-   "name": "حساب @Yemenarmyeng على X",
-   "primary_url": "https://x.com/Yemenarmyeng",
-   "ok": true,
-   "via": "browser",
-   "fetched_url": "https://x.com/Yemenarmyeng",
    "items_count": 4,
-   "content_chars": 596,
-   "latest_age_days": null,
+   "content_chars": 2665,
+   "latest_age_days": 0,
    "tls_verification": "verified"
   },
   {
@@ -969,19 +814,7 @@
    "via": "primary",
    "fetched_url": "https://x.com/AlArabiya",
    "items_count": 5,
-   "content_chars": 1865,
-   "latest_age_days": 0,
-   "tls_verification": "verified"
-  },
-  {
-   "num": 41,
-   "name": "USNI News — تغذية عبر وسيط قراءة",
-   "primary_url": "https://r.jina.ai/https://news.usni.org/feed",
-   "ok": true,
-   "via": "browser",
-   "fetched_url": "https://news.usni.org/feed",
-   "items_count": 30,
-   "content_chars": 149362,
+   "content_chars": 1496,
    "latest_age_days": 0,
    "tls_verification": "verified"
   },
@@ -993,38 +826,40 @@
    "via": "primary",
    "fetched_url": "https://x.com/navalnewscom",
    "items_count": 5,
-   "content_chars": 2420,
+   "content_chars": 2548,
    "latest_age_days": 0,
    "tls_verification": "verified"
   }
  ],
  "failed_feeds": [
   {
-   "num": 27,
-   "name": "وكالة الأنباء الكويتية (كونا)",
-   "primary_url": "https://www.kuna.net.kw",
-   "error": "derived items without real content (1)",
-   "block_reason": "all routes failed: primary: HTTP Error 503: Service Unavailable · curl: derived items without real content (1) · curl أعاد محتوى غير مقروء | official-page:jina.ai/kuna: derived items without real content (0) · curl: derived items without real content (0) · curl أعاد محتوى غير مقروء | browser: derived items without real content (1)",
+   "num": 31,
+   "name": "JMIC",
+   "primary_url": "https://combinedmaritimeforces.com/feed/",
+   "error": "HTTP Error 410: Gone · HTTP Error 410 عبر curl",
+   "block_reason": "all routes failed: primary: HTTP Error 410: Gone · HTTP Error 410 عبر curl",
    "attempts": [
     {
-     "url": "https://www.kuna.net.kw",
+     "url": "https://combinedmaritimeforces.com/feed/",
      "via": "primary",
      "ok": false,
-     "error": "HTTP Error 503: Service Unavailable · curl: derived items without real content (1) · curl أعاد محتوى غير مقروء",
+     "error": "HTTP Error 410: Gone · HTTP Error 410 عبر curl",
      "tls_verification": "verified"
-    },
+    }
+   ]
+  },
+  {
+   "num": 48,
+   "name": "Institute for the Study of War",
+   "primary_url": "https://www.understandingwar.org/wp-json/wp/v2/posts?per_page=10",
+   "error": "حجب مصدر — blocked page: Just a moment (HTTP 403)",
+   "block_reason": "all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403)",
+   "attempts": [
     {
-     "url": "https://r.jina.ai/https://www.kuna.net.kw",
-     "via": "official-page:jina.ai/kuna",
+     "url": "https://www.understandingwar.org/wp-json/wp/v2/posts?per_page=10",
+     "via": "primary",
      "ok": false,
-     "error": "derived items without real content (0) · curl: derived items without real content (0) · curl أعاد محتوى غير مقروء",
-     "tls_verification": "verified"
-    },
-    {
-     "url": "https://www.kuna.net.kw",
-     "via": "browser",
-     "ok": false,
-     "error": "derived items without real content (1)",
+     "error": "حجب مصدر — blocked page: Just a moment (HTTP 403)",
      "tls_verification": "verified"
     }
    ]
@@ -1032,26 +867,68 @@
  ],
  "failed_attempts": [
   {
+   "num": 14,
+   "name": "قناة العربية",
+   "via": null,
+   "error": "حجب مصدر — رفض الخادم الطلب (HTTP 403)",
+   "block_reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)"
+  },
+  {
+   "num": 14,
+   "name": "قناة العربية",
+   "via": null,
+   "error": "حجب مصدر — رفض الخادم الطلب (HTTP 403)",
+   "block_reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)"
+  },
+  {
+   "num": 14,
+   "name": "قناة العربية",
+   "via": null,
+   "error": "حجب مصدر — رفض الخادم الطلب (HTTP 403)",
+   "block_reason": "all routes failed: primary: حجب مصدر — رفض الخادم الطلب (HTTP 403)"
+  },
+  {
    "num": 17,
    "name": "حساب @bna_en على X",
    "via": null,
    "error": "حجب مصدر — human verification page (HTTP 405)",
-   "block_reason": "all routes failed: primary: <urlopen error [Errno 104] Connection reset by peer> · curl رمز 35 | official:bna-en-rss: حجب مصدر — human verification page (HTTP 405)"
+   "block_reason": "all routes failed: primary: <urlopen error [Errno 104] Connection reset by peer> · curl رمز 35 | official:bna-en-rss-local: حجب مصدر — human verification page (HTTP 405) | official:bna-en-rss: حجب مصدر — human verification page (HTTP 405)"
   },
   {
-   "num": 20,
-   "name": "جريدة الأيام",
+   "num": 24,
+   "name": "وكالة الأنباء القطرية (قنا)",
    "via": null,
-   "error": "مسار المتصفح: مرئي: HTTP 403 · 4339B — تحدي قائم | مرئي: HTTP 403 · 4339B — تحدي قائم | مرئي: HTTP 403 · 4339B — تحدي قائم | مجرَّد: HTTP 403 · 4338B — تحدي قائم",
-   "block_reason": "all routes failed: primary: حجب مصدر — blocked page: Attention Required (HTTP 403) | fallback:jina.ai/alayam-home: blocked page: Attention Required · curl: blocked page: Attention Required · curl أعاد محتوى غير مقروء | fallback:jina.ai/alayam-rss: blocked page: Attention Required · curl: blocked page: Attention Required · curl أعاد محتوى غير مقروء | browser: مسار المتصفح: مرئي: HTTP 403 · 4339B — تحدي قائم | مرئي: HTTP 403 · 4339B — تحدي قائم | مرئي: HTTP 403 · 4339B — تحدي قائم | مجرَّد: HTTP 403 · 4338B — تحدي قائم"
+   "error": "مسار المتصفح فشل — TargetClosedError: BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n╔═════════════════════════════════════",
+   "block_reason": "all routes failed: primary: derived items without real content (2) · curl: derived items without real content (2) · curl أعاد محتوى غير مقروء | browser: مسار المتصفح فشل — TargetClosedError: BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n╔═════════════════════════════════════"
   },
   {
-   "num": 27,
-   "name": "وكالة الأنباء الكويتية (كونا)",
+   "num": 31,
+   "name": "JMIC",
    "via": null,
-   "error": "derived items without real content (1)",
-   "block_reason": "all routes failed: primary: HTTP Error 503: Service Unavailable · curl: derived items without real content (1) · curl أعاد محتوى غير مقروء | official-page:jina.ai/kuna: derived items without real content (0) · curl: derived items without real content (0) · curl أعاد محتوى غير مقروء | browser: derived items without real content (1)"
+   "error": "HTTP Error 410: Gone · HTTP Error 410 عبر curl",
+   "block_reason": "all routes failed: primary: HTTP Error 410: Gone · HTTP Error 410 عبر curl"
+  },
+  {
+   "num": 37,
+   "name": "MarineLink",
+   "via": null,
+   "error": "HTTP Error 500: Internal Server Error · HTTP Error 500 عبر curl",
+   "block_reason": "all routes failed: primary: HTTP Error 500: Internal Server Error · HTTP Error 500 عبر curl"
+  },
+  {
+   "num": 38,
+   "name": "Jerusalem Post",
+   "via": null,
+   "error": "placeholder items only (3 undated, self-linked) · curl: placeholder items only (3 undated, self-linked) · curl أعاد محتوى غير مقروء",
+   "block_reason": "all routes failed: primary: placeholder items only (3 undated, self-linked) · curl: placeholder items only (3 undated, self-linked) · curl أعاد محتوى غير مقروء"
+  },
+  {
+   "num": 48,
+   "name": "Institute for the Study of War",
+   "via": null,
+   "error": "حجب مصدر — blocked page: Just a moment (HTTP 403)",
+   "block_reason": "all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403)"
   }
  ],
- "written_utc": "2026-11-28T07:31:26Z"
+ "written_utc": "2026-12-11T12:28:56Z"
 }

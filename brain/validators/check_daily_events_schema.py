@@ -51,7 +51,7 @@ def _schema_enum(name: str, fallback: tuple) -> tuple:
 
 SECTOR_IDS = _schema_enum("sector_id", ("Z1", "Z2", "Z3", "Z4"))
 EVENT_KINDS = _schema_enum("event_kind", ("جديد", "legacy_projection", "incident"))
-EVIDENCE_KINDS = ("imo_confirmed_incidents", "official_source")
+EVIDENCE_KINDS = ("imo_confirmed_incidents", "official_source", "media")  # media: رواية إعلامية غير رسمية
 CLASSIFICATIONS = ("imo_confirmed_incidents",)
 CASUALTY_SCOPES = ("not_announced", "seafarer", "shipyard_worker", "عامل حوض سفن")
 TARGETS = ("سفينة",)

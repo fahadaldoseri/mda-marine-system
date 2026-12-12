@@ -15,6 +15,9 @@ import sys
 REL_SRC = 'data-source-reliability='
 REL_CONF = 'data-analytic-confidence='
 CONFLATED = 'درجة الموثوقية'
+APPROVED_ITEM_LINKS = frozenset({
+    "https://windward.ai/blog/tanker-attacks-spread-beyond-the-strait-of-hormuz-to-uae-anchorages/",
+})
 EV_LINK = re.compile(r'<a class="ev-link" href="([^"]+)"')
 
 
@@ -36,6 +39,11 @@ def check(html: str) -> list[str]:
         art = html.rfind("<article", 0, m.start())
         code = re.search(r'data-event-code="([^"]*)"', html[art:m.start()]) if art >= 0 else None
         if code and code.group(1).startswith("NI-"):
+            continue
+        # استثناء المالك المكتوب (12/12/2026، محفوظ في brain/audit/g045-evidence-links-2026-12-11.md):
+        # رابط عنصر الخلاصة الخاص بالخبر نفسه — لا الصفحة العامة — يُقبل دون مرساة، بشرط أن يعيد 200
+        # ويطابق عنوانه الخبر. القائمة محصورة بالروابط الموثّقة في ملف التدقيق؛ لا قاعدة عامة.
+        if h in APPROVED_ITEM_LINKS:
             continue
         if "#" not in h or h.rstrip().endswith("#"):
             errs.append(f"رابط دليل بلا مرساة عميقة: {h[:80]}")

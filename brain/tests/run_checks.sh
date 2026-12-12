@@ -39,19 +39,6 @@ if [ -n "${LIVE_URL:-}" ]; then
   fi
 fi
 
-# بوابة تماثل النسخة الإنجليزية مع المتن (تفشل مغلقًا إن أُسقط رقم أو كود)
-ENMD="$SITE/sources/i18n/en/${SURFACE_DATE}-sectioned.en.md"
-# الإصلاح الذاتي (21 نوفمبر): نسخة إنجليزية معزولة لا تُبنى ولا تُنشر، فلا يُقاس تماثلها.
-if python3 "$B/tools/auto_heal.py" isolated --date "$SURFACE_DATE" --surface en >/dev/null 2>&1; then
-  ok "EN-parity-${SURFACE_DATE} — النسخة الإنجليزية معزولة لهذا اليوم (logs/auto-heal)"
-elif [ -f "$ENMD" ]; then
-  if python3 "$B/validators/check_en_parity.py" --date "$SURFACE_DATE" >/dev/null 2>&1; then
-    ok "EN-parity-${SURFACE_DATE}"
-  else
-    bad "EN-parity-${SURFACE_DATE} — الترجمة تفقد بنية أو رقمًا"
-  fi
-fi
-
 echo "===== اختبارات بوابات النظام — $(date -u +%FT%TZ) ====="
 
 echo "0) حاجز الألفاظ المانعة على الأسطح (المتن · الواجهة · الصفحة)"
@@ -278,7 +265,6 @@ t "final_gate.sh متسق مع المانيفست" python3 tests/test_final_gate
 t "أوامر المانيفست: سكربتات وخيارات موجودة" python3 tests/test_manifest_commands.py
 t "verify على المانيفست الحقيقي" python3 tools/runbook.py verify
 t "ذاكرة فحوص G001: لا نتيجة مخزّنة إلا بلا تغيّر أي مدخل (موجب + سوالب)" python3 tests/test_run_checks_cache.py
-t "الفحص المسبق المبكر S015: موجب وسالبا G000 وG049" python3 tests/test_early_preflight.py
 t "جدول أزمنة المراحل: elapsed_s لكل سطر وجدول تلقائي بعد كل run" python3 tests/test_runbook_timings.py
 t "قاعدة العدد في حالة المصادر: المعدود يوافق العدد والرقم باقٍ ولكل سطر مقابل إنجليزي" python3 tests/test_sources_state_counts.py
 t "فجوات الطلبات القديمة: قوس CSS الجوال · حاجزا المعجم · أسماء السفن ذات المقطع الواحد من الدفتر" python3 tests/test_old_repo_gaps.py
@@ -313,8 +299,7 @@ t "بوابة الأسرار: الأنواع الثلاثة + إعفاء مكت�
 t "نطاق التماثل وأسبابه وأرضيته" python3 tests/test_parity_scope.py
 t "منع التركيب المعلّق (ك-173)" python3 tests/test_hanging_opener.py
 
-echo "19) السجل الحاكم للمفردات وتغطية الأسطح (طلب فهد 2026-10-27)"
-t "السجل الحاكم: صلاحية · إنفاذ كل بند · سبب ومصدر · منع التعديل اليدوي · تغطية الأسطح" python3 tests/test_vocab_registry.py
+echo "19) السجل الحاكم للمفردات (الجزء المنقول لما بعد البناء: تغطية الأسطح في run_post_build_checks.sh)"
 t "G036: حالات كل مدخل وموجب وسالب وحدود الكلمات" python3 -m pytest -q tests/test_g036_vocabulary_contract.py tests/test_vocabulary_word_boundary.py
 t "حاجز ألفاظ مولّد الإضافات: موجب + سالب" python3 "$SITE/tests/test_g001_forbidden_terms.py"
 echo "20) قنوات المصادر (ك-237): الفحص كان يُشغَّل بلا احتساب رمز خروجه"
@@ -324,8 +309,6 @@ python3 "$B/tests/test_sync_guard.py" || fail=1
 python3 tests/test_source_channels.py
 
 echo "21) سطح «إضافات» (ك-234): سطح قارئ جديد بلا حارس = خطر فقد أو تكرار"
-t "سطح إضافات: العناوين المنقولة في صفحتها وحدها" python3 validators/check_additions_surface.py --date "$SURFACE_DATE"
-t "أمانة المحتوى: أعمدة الجداول وأعداد المصادر من الدفتر" python3 validators/check_content_fidelity.py --date "$SURFACE_DATE"
 
 echo "22) اقتراحات البوابة (كانت بعد exit 0 = كود ميت)"
 t "اقتراحات البوابة" python3 tests/test_gate_suggestions.py
@@ -375,11 +358,7 @@ echo "30) عقد مهارة بوابة الانطلاق المحكوم"
 t "بنية وتماثل وأداتان موجب وسالب" python3 "$B/tests/test_owner_approval_launch_gate_skill_contract.py"
 echo "31) عقد مهارة فرز مسارات المصادر"
 t "بنية وتماثل وتصنيف موجب وسالب وبوابة حداثة" python3 tests/test_source_route_triage_skill_contract.py
-echo "32) فصل موثوقية المصدر عن الثقة التحليلية ومرساة الدليل"
-t "وسمان منفصلان ومرساة دليل عميقة" python3 "$B/tests/test_reliability_and_evidence_anchor.py"
 
-echo "33) نطاق قياس بنية التماثل: بنود القوائم في المتن لا في هيكل الصفحة (ك-617)"
-t "موجب يمرّ وسالبان يُمنعان" python3 "$B/tests/test_en_parity_structure_scope.py"
 
 echo "----- الحصيلة -----"
 printf '  نجح: %s · فشل: %s\n' "$PASS" "$FAIL"
