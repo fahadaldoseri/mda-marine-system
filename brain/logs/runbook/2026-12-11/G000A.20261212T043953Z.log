@@ -1,0 +1,34 @@
+=== سلامة المهارات — 16 شاهدًا ===
+  ✔ كل القواعد المعتمدة مثبتة
+=== حاجز أرضية الأصول الحاكمة ===
+   الملفات في النطاق: 3211 · مدخلات الأرضية: 3210 · نموّ مسجَّل: 0
+   النتيجة: سليم
+حارس مفردات الموقع — أسماء المناطق الحاكمة وقاعدة غياب الموقع
+✔ قيم الموقع سليمة، واللفظان غير مكاني/غير مكانية غير موجودين على الأسطح
+  ملفات المستودع: 3379 · نُزّل: 0 · رُفع: 0 · مطابق: 295
+  ✔ التماثل سليم: المحلي = المستودع
+=== سلامة المهارات — 16 شاهدًا ===
+  ✔ كل القواعد المعتمدة مثبتة
+verify: OK · entries 104
+{
+  "status": "PASS",
+  "checked_at": "2026-12-12T04:39:53.578436+00:00",
+  "date": null,
+  "current_root": "ba925a306acb0c22a0993539d39e5d57ba5f7999f945780c21d159bd19868330",
+  "current_files": 2703,
+  "ledger": "/home/ubuntu/mda-marine-system/brain/evidence/merkle/ledger.jsonl",
+  "ledger_verified": true,
+  "snapshot_entry": {
+    "seq": 104,
+    "ts": "2026-12-12T04:39:47.559590+00:00",
+    "kind": "snapshot",
+    "root": "ba925a306acb0c22a0993539d39e5d57ba5f7999f945780c21d159bd19868330",
+    "files": 2703,
+    "prev_hash": "1718840a72285cf240e8b1e906de3746ce413a320106cc7af22b33462e65caf7",
+    "hash": "2378dc73766969c0ce06c88c07ab55e48a7eb904c92cc2abd21d84c4f8b80e93"
+  },
+  "snapshot_file": "/home/ubuntu/mda-marine-system/brain/evidence/merkle/snapshot.json",
+  "mirror": "/home/ubuntu/mda-marine-system/skills",
+  "violations": []
+}
+elapsed_seconds=5.973267
