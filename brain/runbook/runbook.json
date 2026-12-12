@@ -1278,6 +1278,8 @@
         ],
         "files": [
           "tools/merge_ledger_daily.py",
+          "tools/stable_json.py",
+          "tests/test_stable_generated_utc.py",
           "tools/ledger_link_fields.py",
           "sections/90-automation.md",
           "tools/daily_pipeline.sh",
