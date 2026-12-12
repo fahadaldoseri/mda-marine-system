@@ -16,6 +16,7 @@
         "brain/decisions/",
         "brain/design/",
         "brain/docs/",
+        "brain/fallback-answers/",
         "brain/feeds/",
         "brain/historical/",
         "brain/memory/",
@@ -27,8 +28,8 @@
         "brain/schemas/",
         "brain/secrets/",
         "brain/sections/",
-        "brain/special-reports/",
         "brain/skills/",
+        "brain/special-reports/",
         "brain/templates/",
         "brain/tests/",
         "brain/tools/",
@@ -186,7 +187,8 @@
       "AGENTS.md",
       ".github/",
       ".devcontainer/",
-      "README.md"
+      "README.md",
+      "fallback-answers/"
     ],
     "extra_allow": [
       "skills/.skill_versions.json"

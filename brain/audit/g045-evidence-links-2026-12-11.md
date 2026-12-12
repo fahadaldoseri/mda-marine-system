@@ -119,3 +119,14 @@ G045 لم يجتز. لم يُنشر شيء. القرار مطلوب من الم�
 - **فشل النسخ الاحتياطي:** `gh pr create` يستعمل GraphQL، وجلسات Claude Code البعيدة تمنعه (HTTP 403). عُدّل `tools/github_backup.sh` ليفتح الطلب عبر REST (`gh api repos/<owner>/<repo>/pulls`) بنفس العنوان والفرع والهدف. فحص `check_backup_push_safety` ينجح بعد التعديل (رمز 0).
 - **لم يُنشر شيء، ولم تُرسل تلغرام.**
 - **G001 بعد تعديل النسخ الاحتياطي:** اختبار `test_backup_push_safety` كان يثبّت النص الحرفي `gh pr create --base main --head "$BACKUP_BRANCH"`. الشرط الذي يحميه ثابت: فرع نسخ يُدفع، ثم طلب دمج إلى main، دون دفع مباشر إلى main. عُدّل السطر ليطلب `repos/$REPO_SLUG/pulls` و`-f base=main -f head="$BACKUP_BRANCH"`، ولم يُحذف شرط. الاختبار ينجح (3 اختبارات، رمز 0).
+
+## قرار D005: تصنيف مسارات fallback-answers (12 ديسمبر 2026)
+
+- **العطل:** D005 (`check_backup_parity.py --mode strict`) أوقف التشغيل بـ«مسار غير مصنّف: brain/fallback-answers/2026-12-11/W010.answer.txt» (رمز 2).
+- **السبب الجذري (ثلاث طبقات):**
+  1. `brain/fallback-answers/` لا يطابق أي فئة في `brain/runbook/parity-scope.json` مع أنه بيانات مُلتزمة في كل تشغيل → أُضيف إلى فئة `governing` (الفئة نفسها لبقية البيانات الحاكمة).
+  2. يوجد جذر ثانٍ مُلتزم في Git على `origin/main` باسم `fallback-answers/` (60 ملفًا على main) خارج الجذور التي تقارنها البوابة (brain وsite وskills). محتواه يختلف عن نسخة `brain/fallback-answers/` (ملفات متطابقة الاسم ومختلفة البايتات) ويبدو أثر كتابة في مسار خاطئ. أُضيف إلى `repo.only_prefixes`، وهو الآلية المعتمدة في الملف نفسه لمسارات المستودع خارج الشجرة المحلية (`docs/`، `AGENTS.md`، `README.md`). **لم يُحذف شيء ولم يُعدَّل منطق الفاحص.**
+  3. تشغيل يدوي بلا `SITE_DIR` يقرأ `seawatch/` غير الموجود فيُبلغ عن كل ملفات site زائدة كذبًا؛ التشغيل الرسمي يضبط `SITE_DIR` (خطأ في استدعائي، لا في النظام).
+- **القرار:** الاستثناء بالمسارات الخاصة بالمستودع (طريقة موجودة) بدل حذف البيانات أو تعديل الفاحص.
+- **ما يبقى مفتوحًا لقرار المالك:** هل يُحذف الجذر `fallback-answers/` المكرر من Git؟ (حذف يحتاج أمره؛ لم يُحذف.)
+- **الأمر والمخرج:** `SITE_DIR=/home/ubuntu/mda-marine-system/site python3 brain/validators/check_backup_parity.py --mode strict` → رمز 0، «النتيجة: مطابق — المستودع يعكس الشجرة المحلية كاملة».
