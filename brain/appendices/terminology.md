@@ -294,3 +294,7 @@ CRITICAL · SEVERE · SUBSTANTIAL · MODERATE · LOW هي **مستويات سل�
 | سفينة شبه غاطسة | سفينة تعمل بغمر جزئي لهيكلها | semi-submersible |
 | غارقة جزئيًا | غمر جزئي مع بقاء جزء ظاهر | partially submerged |
 | فترة التقرير | آخر 24 ساعة حتى 0340Z | reporting window |
+
+## رموز المصادر المفتوحة
+
+- **ISW** — معهد دراسة الحرب (Institute for the Study of War)، مؤسسة بحثية غير حزبية وغير ربحية تنشر تحليلات الصراعات العسكرية. المصدر الرسمي: https://understandingwar.org/about-isw/ (اطّلع عليه في 12 ديسمبر 2026: الاسم الكامل مذكور في صفحة «About ISW»).
