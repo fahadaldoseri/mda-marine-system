@@ -115,9 +115,13 @@ trap print_backup_log_on_exit EXIT
       || abort "لم تثبت مرجعية فرع النسخ على origin"
 
     PR_URL=""
-    if ! PR_URL="$(cd "$WORKTREE" && gh pr create --base main --head "$BACKUP_BRANCH" \
-      --title "نسخة احتياطية $(date -u +%F)" \
-      --body "نسخة بيانات آلية من github_backup.sh. تُراجع وتُدمج عبر طلب دمج؛ لا دفع مباشر إلى main." 2>&1)"; then
+    # gh pr create يستعمل GraphQL، وجلسات Claude Code البعيدة تمنعه (HTTP 403)؛ فيُفتح الطلب عبر REST.
+    REPO_SLUG="$(git -C "$WORKTREE" remote get-url origin | sed -E 's#.*github\.com[:/]([^/]+/[^/.]+)(\.git)?$#\1#')"
+    if ! PR_URL="$(cd "$WORKTREE" && gh api "repos/$REPO_SLUG/pulls" \
+      -f base=main -f head="$BACKUP_BRANCH" \
+      -f title="نسخة احتياطية $(date -u +%F)" \
+      -f body="نسخة بيانات آلية من github_backup.sh. تُراجع وتُدمج عبر طلب دمج؛ لا دفع مباشر إلى main." \
+      --jq .html_url 2>&1)"; then
       echo "$PR_URL"
       abort "تعذر إنشاء طلب الدمج للفرع $BACKUP_BRANCH"
     fi
