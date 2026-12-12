@@ -22,8 +22,9 @@ def main() -> int:
     elif send < 0 or live > send:
         fails.append("فحص الرابط الحي يأتي بعد الإرسال")
     steps = {s["id"]: s for s in json.loads((B / "runbook" / "runbook.json").read_text(encoding="utf-8"))["steps"]}
-    if steps["D030"].get("disabled"):
-        fails.append("D030 ما زالت معطلة")
+    # قرار 12 ديسمبر 2026 (موافقة المالك): D030 تبقى معطلة («لا تلغرام») ويحل ذلك محل قرار 19 نوفمبر.
+    if not steps["D030"].get("disabled"):
+        fails.append("D030 مفعّلة رغم قرار 12 ديسمبر (لا تلغرام)")
     for sid in ("D031", "D033"):
         if not steps[sid].get("disabled"):
             fails.append(f"{sid} فُعّلت بلا أمر من المالك")
