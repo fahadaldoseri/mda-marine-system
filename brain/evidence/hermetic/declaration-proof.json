@@ -10,8 +10,8 @@
   ],
   "changed_files_outside_isolation": 0,
   "changed_paths_outside_isolation": [],
-  "duration_ms": 192,
-  "duration_seconds": 0.192,
+  "duration_ms": 203,
+  "duration_seconds": 0.203,
   "evidence_files": {
     "impact_summary": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/raw/declaration-proof/impact-summary.json",
     "project_compare": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/raw/declaration-proof/project-compare.json",
@@ -34,7 +34,7 @@
   "impact_summary": {
     "connect_attempts": 1,
     "connect_lines": [
-      "610   connect(3, {sa_family=AF_INET, sin_port=htons(80), sin_addr=inet_addr(\"1.1.1.1\")}, 16) = -1 ENETUNREACH (Network is unreachable)"
+      "5737  connect(3, {sa_family=AF_INET, sin_port=htons(80), sin_addr=inet_addr(\"1.1.1.1\")}, 16) = -1 ENETUNREACH (Network is unreachable)"
     ],
     "execve": [
       "/bin/sh",
@@ -43,23 +43,23 @@
       "/usr/local/bin/python3"
     ],
     "files_opened_for_write": [
-      "606   creat(\"/newroot/dev/full\", 0444)  = 5",
-      "606   creat(\"/newroot/dev/null\", 0444)  = 5",
-      "606   creat(\"/newroot/dev/random\", 0444) = 5",
-      "606   creat(\"/newroot/dev/tty\", 0444)   = 5",
-      "606   creat(\"/newroot/dev/urandom\", 0444) = 5",
-      "606   creat(\"/newroot/dev/zero\", 0444)  = 5",
-      "606   openat(5, \"gid_map\", O_RDWR|O_CLOEXEC) = 6",
-      "606   openat(5, \"setgroups\", O_RDWR|O_CLOEXEC) = 6",
-      "606   openat(5, \"uid_map\", O_RDWR|O_CLOEXEC) = 6",
-      "607   openat(AT_FDCWD, \"/var/tmp/hermetic-work.zBBU05/.hermetic-net-20261121T023632Z-565.probe.after\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
-      "607   openat(AT_FDCWD, \"/var/tmp/hermetic-work.zBBU05/.hermetic-net-20261121T023632Z-565.probe.before\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
-      "607   openat(AT_FDCWD, \"/var/tmp/hermetic-work.zBBU05/.hermetic-net-20261121T023632Z-565.probe.out\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
-      "607   openat(AT_FDCWD, \"/var/tmp/hermetic-work.zBBU05/.hermetic-net-20261121T023632Z-565.probe.rc\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
-      "607   openat(AT_FDCWD, \"/var/tmp/hermetic-work.zBBU05/.hermetic-net-20261121T023632Z-565.run.after\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
-      "608   openat(AT_FDCWD, \"/dev/null\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
-      "611   openat(AT_FDCWD, \"/dev/null\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
-      "614   openat(AT_FDCWD, \"/dev/null\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3"
+      "5733  creat(\"/newroot/dev/full\", 0444)  = 5",
+      "5733  creat(\"/newroot/dev/null\", 0444)  = 5",
+      "5733  creat(\"/newroot/dev/random\", 0444) = 5",
+      "5733  creat(\"/newroot/dev/tty\", 0444)   = 5",
+      "5733  creat(\"/newroot/dev/urandom\", 0444) = 5",
+      "5733  creat(\"/newroot/dev/zero\", 0444)  = 5",
+      "5733  openat(5, \"gid_map\", O_RDWR|O_CLOEXEC) = 6",
+      "5733  openat(5, \"setgroups\", O_RDWR|O_CLOEXEC) = 6",
+      "5733  openat(5, \"uid_map\", O_RDWR|O_CLOEXEC) = 6",
+      "5734  openat(AT_FDCWD, \"/var/tmp/hermetic-work.TLMLYG/.hermetic-net-20261212T064108Z-5692.probe.after\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
+      "5734  openat(AT_FDCWD, \"/var/tmp/hermetic-work.TLMLYG/.hermetic-net-20261212T064108Z-5692.probe.before\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
+      "5734  openat(AT_FDCWD, \"/var/tmp/hermetic-work.TLMLYG/.hermetic-net-20261212T064108Z-5692.probe.out\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
+      "5734  openat(AT_FDCWD, \"/var/tmp/hermetic-work.TLMLYG/.hermetic-net-20261212T064108Z-5692.probe.rc\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
+      "5734  openat(AT_FDCWD, \"/var/tmp/hermetic-work.TLMLYG/.hermetic-net-20261212T064108Z-5692.run.after\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
+      "5735  openat(AT_FDCWD, \"/dev/null\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
+      "5738  openat(AT_FDCWD, \"/dev/null\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
+      "5741  openat(AT_FDCWD, \"/dev/null\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3"
     ]
   },
   "isolation": {
@@ -89,7 +89,7 @@
   "schema": "hermetic-run/v1",
   "timeout_enforced": false,
   "timeout_seconds": 10,
-  "timestamp_utc": "20261121T023632Z",
+  "timestamp_utc": "20261212T064108Z",
   "tool": "/usr/local/bin/python3",
   "tool_name": "declaration-proof",
   "trace": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/traces/declaration-proof.strace",

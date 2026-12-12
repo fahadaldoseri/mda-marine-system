@@ -1,40 +1,40 @@
 {
   "arguments": [
     "-c",
-    "while True: pass"
+    "print('second-unique')"
   ],
   "argv": [
     "/usr/local/bin/python3",
     "-c",
-    "while True: pass"
+    "print('second-unique')"
   ],
   "changed_files_outside_isolation": 0,
   "changed_paths_outside_isolation": [],
-  "duration_ms": 1025,
-  "duration_seconds": 1.025,
+  "duration_ms": 203,
+  "duration_seconds": 0.203,
   "evidence_files": {
-    "impact_summary": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/raw/python3/impact-summary.json",
-    "project_compare": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/raw/python3/project-compare.json",
-    "raw_stderr": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/raw/python3/stderr.log",
-    "raw_stdout": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/raw/python3/stdout.log",
-    "seawatch_compare": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/raw/python3/seawatch-compare.json"
+    "impact_summary": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/raw/python3-20261212T064131Z-6041/impact-summary.json",
+    "project_compare": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/raw/python3-20261212T064131Z-6041/project-compare.json",
+    "raw_stderr": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/raw/python3-20261212T064131Z-6041/stderr.log",
+    "raw_stdout": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/raw/python3-20261212T064131Z-6041/stdout.log",
+    "seawatch_compare": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/raw/python3-20261212T064131Z-6041/seawatch-compare.json"
   },
-  "exit_code": 124,
+  "exit_code": 0,
   "fingerprints": {
     "comparison_excludes": [
       "evidence/hermetic/** (harness-owned evidence, traces, and fingerprints)"
     ],
-    "project_after": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/fingerprints/python3/project-after.json",
-    "project_before": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/fingerprints/python3/project-before.json",
+    "project_after": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/fingerprints/python3-20261212T064131Z-6041/project-after.json",
+    "project_before": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/fingerprints/python3-20261212T064131Z-6041/project-before.json",
     "project_root": "/home/ubuntu/mda-marine-system/brain",
-    "seawatch_after": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/fingerprints/python3/seawatch-after.json",
-    "seawatch_before": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/fingerprints/python3/seawatch-before.json",
+    "seawatch_after": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/fingerprints/python3-20261212T064131Z-6041/seawatch-after.json",
+    "seawatch_before": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/fingerprints/python3-20261212T064131Z-6041/seawatch-before.json",
     "seawatch_root": "/home/ubuntu/mda-marine-system/site"
   },
   "impact_summary": {
     "connect_attempts": 1,
     "connect_lines": [
-      "818   connect(3, {sa_family=AF_INET, sin_port=htons(80), sin_addr=inet_addr(\"1.1.1.1\")}, 16) = -1 ENETUNREACH (Network is unreachable)"
+      "6088  connect(3, {sa_family=AF_INET, sin_port=htons(80), sin_addr=inet_addr(\"1.1.1.1\")}, 16) = -1 ENETUNREACH (Network is unreachable)"
     ],
     "execve": [
       "/bin/sh",
@@ -43,21 +43,23 @@
       "/usr/local/bin/python3"
     ],
     "files_opened_for_write": [
-      "814   creat(\"/newroot/dev/full\", 0444)  = 5",
-      "814   creat(\"/newroot/dev/null\", 0444)  = 5",
-      "814   creat(\"/newroot/dev/random\", 0444) = 5",
-      "814   creat(\"/newroot/dev/tty\", 0444)   = 5",
-      "814   creat(\"/newroot/dev/urandom\", 0444) = 5",
-      "814   creat(\"/newroot/dev/zero\", 0444)  = 5",
-      "814   openat(5, \"gid_map\", O_RDWR|O_CLOEXEC) = 6",
-      "814   openat(5, \"setgroups\", O_RDWR|O_CLOEXEC) = 6",
-      "814   openat(5, \"uid_map\", O_RDWR|O_CLOEXEC) = 6",
-      "815   openat(AT_FDCWD, \"/var/tmp/hermetic-work.yByo3t/.hermetic-net-20261121T023641Z-773.probe.after\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
-      "815   openat(AT_FDCWD, \"/var/tmp/hermetic-work.yByo3t/.hermetic-net-20261121T023641Z-773.probe.before\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
-      "815   openat(AT_FDCWD, \"/var/tmp/hermetic-work.yByo3t/.hermetic-net-20261121T023641Z-773.probe.out\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
-      "815   openat(AT_FDCWD, \"/var/tmp/hermetic-work.yByo3t/.hermetic-net-20261121T023641Z-773.probe.rc\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
-      "816   openat(AT_FDCWD, \"/dev/null\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
-      "819   openat(AT_FDCWD, \"/dev/null\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3"
+      "6084  creat(\"/newroot/dev/full\", 0444)  = 5",
+      "6084  creat(\"/newroot/dev/null\", 0444)  = 5",
+      "6084  creat(\"/newroot/dev/random\", 0444) = 5",
+      "6084  creat(\"/newroot/dev/tty\", 0444)   = 5",
+      "6084  creat(\"/newroot/dev/urandom\", 0444) = 5",
+      "6084  creat(\"/newroot/dev/zero\", 0444)  = 5",
+      "6084  openat(5, \"gid_map\", O_RDWR|O_CLOEXEC) = 6",
+      "6084  openat(5, \"setgroups\", O_RDWR|O_CLOEXEC) = 6",
+      "6084  openat(5, \"uid_map\", O_RDWR|O_CLOEXEC) = 6",
+      "6085  openat(AT_FDCWD, \"/var/tmp/hermetic-work.cYYlR8/.hermetic-net-20261212T064131Z-6041.probe.after\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
+      "6085  openat(AT_FDCWD, \"/var/tmp/hermetic-work.cYYlR8/.hermetic-net-20261212T064131Z-6041.probe.before\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
+      "6085  openat(AT_FDCWD, \"/var/tmp/hermetic-work.cYYlR8/.hermetic-net-20261212T064131Z-6041.probe.out\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
+      "6085  openat(AT_FDCWD, \"/var/tmp/hermetic-work.cYYlR8/.hermetic-net-20261212T064131Z-6041.probe.rc\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
+      "6085  openat(AT_FDCWD, \"/var/tmp/hermetic-work.cYYlR8/.hermetic-net-20261212T064131Z-6041.run.after\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
+      "6086  openat(AT_FDCWD, \"/dev/null\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
+      "6089  openat(AT_FDCWD, \"/dev/null\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3",
+      "6092  openat(AT_FDCWD, \"/dev/null\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3"
     ]
   },
   "isolation": {
@@ -77,7 +79,7 @@
     "packets_after_probe": 0,
     "packets_before": 0
   },
-  "raw_trace": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/traces/python3.strace",
+  "raw_trace": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/traces/python3-20261212T064131Z-6041.strace",
   "resource_limits": {
     "cpu_quota": "50%",
     "memory_mb": 512,
@@ -85,12 +87,12 @@
     "tasks_max": 64
   },
   "schema": "hermetic-run/v1",
-  "timeout_enforced": true,
-  "timeout_seconds": 1,
-  "timestamp_utc": "20261121T023641Z",
+  "timeout_enforced": false,
+  "timeout_seconds": 10,
+  "timestamp_utc": "20261212T064131Z",
   "tool": "/usr/local/bin/python3",
   "tool_name": "python3",
-  "trace": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/traces/python3.strace",
+  "trace": "/home/ubuntu/mda-marine-system/brain/evidence/hermetic/traces/python3-20261212T064131Z-6041.strace",
   "versions": {
     "bubblewrap": "bubblewrap 0.9.0",
     "strace": "strace -- version 6.8",
