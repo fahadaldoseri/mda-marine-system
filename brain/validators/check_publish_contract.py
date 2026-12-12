@@ -48,6 +48,7 @@ ALLOWED = {
     "brain/tools/telegram_send.py",
     "brain/tools/rotate_webhook_secret.py",
     "brain/tools/build_and_push.sh",
+    "brain/tools/cloud_deliver.py",  # قناة النشر المعتمدة الوحيدة بأمر المالك، لا نشر إلا بحكم 0 أو 3
 }
 
 SKIP_NAME = re.compile(r"(^test_|_test\.|/tests?/|check_|validate_)")
