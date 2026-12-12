@@ -125,6 +125,8 @@ def check_source_counts(brain, site, date):
         print("  ↷ دفتر الوقائع غير متاح — تُجاوَز مطابقة الأعداد")
         return True
     rows = json.loads(ledger.read_text(encoding='utf-8'))
+    # الواقعة المسحوبة (withdrawn: true) محفوظة في الدفتر برقمها، ولا تُعدّ في عدد المتن (قرار فهد 12/12/2026).
+    rows = [r for r in rows if r.get('withdrawn') is not True]
     counts = {}
     for r in rows:
         for p in re.split(r'[·,]', str(r.get('source', ''))):

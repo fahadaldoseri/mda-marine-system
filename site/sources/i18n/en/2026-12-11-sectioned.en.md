@@ -33,16 +33,15 @@ Level in the Indian Ocean: Low.
 
 | Sector | Level | What justifies it, in a few words |
 |---|---|---|
-| Strait of Hormuz | Medium | Windward report of tanker attacks extending from the strait to UAE anchorages; no official confirmation of it in the source. |
-| Gulf of Oman | Medium | Tanker disabled on 06/12/2026, with no new official development since that date. |
-| Arabian Gulf | Medium | Threat to block ships linked to Israel, with no confirmed action. |
-| Bab el-Mandeb and Red Sea | Low | The source contains no new incident for this sector. |
-| Arabian Sea | Low | No new indication was recorded in the source for this sector. |
-| Horn of Africa | Low | The source holds no new report on this sector. |
-| Indian Ocean | Low | Nothing new for this sector appears in the source. |
+| Strait of Hormuz | Medium | Windward report, not officially confirmed. |
+| Gulf of Oman | Medium | Tanker disabled on 06/12/2026. |
+| Arabian Gulf | Medium | Threat, with no confirmed action. |
+| Bab el-Mandeb and Red Sea | Low | No new incident reported. |
+| Arabian Sea | Low | No new indication reported. |
+| Horn of Africa | Low | No new report. |
+| Indian Ocean | Low | Nothing new reported. |
 
-Why it did not rise further: the source did not confirm a complete official report of a new incident on 11/12/2026, and the alleged retaliatory strikes are unconfirmed.
-What would raise or lower it: an official UKMTO or JMIC report confirming that a tanker in Hormuz was struck would raise the strait's rating to High; the absence of official confirmation within 24 hours keeps it at Medium.
+Why it did not rise: no confirmed official report. An official UKMTO or JMIC report would raise it.
 ## Possibilities and Attribution of Incidents
 - [Evidence-limited] TradeWinds reported on 11/12/2026 that Iran responded with new strikes to a US call for more ship transits through Hormuz; the strikes were not attributed to a specific party by official confirmation.
 - [Fact] CENTCOM announced on 06/12/2026 the disabling of a commercial tanker for violating the blockade imposed on Iran.
@@ -73,6 +72,7 @@ The source reviewed contains no operational directives issued by an official bod
 No other active warning is confirmed in the source.
 
 ## IMO Record and Confirmed Incidents
+Cumulative IMO-confirmed attacks: 156 incidents; confirmed seafarer deaths: 26, as of 10/12/2026.
 Approved sources: 62; 49 feeds were checked, 47 succeeded, 2 failed, and 1428 items were read; 13 under manual review. No absence of any incident can be inferred from this.
 
 ## Situation Reading and Indicator Analysis

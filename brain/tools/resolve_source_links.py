@@ -106,6 +106,9 @@ def enrich(path: Path, cache: dict[str, str]) -> tuple[int, int, bool]:
             official += int(row.get("source_url_kind") == "official-product")
             account += int(row.get("source_url_kind") == "account")
             continue
+        # قرار فهد (12/12/2026): الرابط المُعلَن «غير مثبت» لا يُملأ برابط الجهة الرئيسي.
+        if str(row.get("evidence_ref") or "").strip() == "غير مثبت":
+            continue
         short = SHORT_RE.search(str(row.get("source_excerpt") or ""))
         target = kind = ""
         if short:
