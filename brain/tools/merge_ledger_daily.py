@@ -26,6 +26,7 @@ import hashlib
 import json
 from collections import Counter
 from pathlib import Path
+from stable_json import write_json_stable
 
 B = Path(f'{BRAIN}')
 FROZEN = B / 'cumulative-2026' / 'event-ledger-sectioned-2026-02-28-to-2026-10-11.json'
@@ -269,7 +270,7 @@ code_map = {'generated_utc': utcnow(),
             'codes': codes, 'aliases': ALIASES, 'unmapped': unmapped,
             'code_conflicts': code_conflicts,
             'rule': 'الرمز يُمنح مرة واحدة، ومعناه ثابت، ويُسجَّل في هذه الخريطة عند أول ظهور؛ ويُدمج ملف اليوم في الدفتر كل صباح.'}
-CODEMAP.write_text(json.dumps(code_map, ensure_ascii=False, indent=2), encoding='utf-8')
+write_json_stable(CODEMAP, code_map)  # يُبقي generated_utc إن لم يتغير المحتوى (منع حلقة إعادة التنفيذ)
 
 print(f"  ✔ الدفتر الجامع: {MASTER.relative_to(B)} — {len(records)} سجلًا (نطاق {master['period_start']} → {master['period_end']})")
 print(f"  ✔ قائمة سجلات واحدة (`events`) — أُزيل المفتاح المكرر `records`")
