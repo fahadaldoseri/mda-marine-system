@@ -1,0 +1,8 @@
+{"ts": "2026-12-11T11:09:50Z", "rule": "AH-T1", "class": "technical", "action": "remove_empty_dated_page", "step": "G040", "rc": 1, "then": "retry", "note": "حُذفت صفحة فارغة: dist/reports/2026-12-11.html"}
+{"ts": "2026-12-11T12:34:50Z", "rule": "AH-T1", "class": "technical", "action": "remove_empty_dated_page", "step": "G001", "rc": 1, "then": "retry", "note": "حُذفت صفحة فارغة: dist/reports/2026-12-11.html"}
+{"ts": "2026-12-11T12:37:23Z", "rule": "AH-T1", "class": "technical", "action": "remove_empty_dated_page", "step": "G060", "rc": 2, "then": "retry", "note": "حُذفت صفحة فارغة: dist/reports/2026-12-11.html"}
+{"ts": "2026-12-11T15:33:27Z", "rule": "AH-T1", "class": "technical", "action": "remove_empty_dated_page", "step": "G000", "rc": 2, "then": "retry", "note": "حُذفت صفحة فارغة: dist/reports/2026-12-11.html"}
+{"ts": "2026-12-11T15:33:27Z", "rule": "AH-T2", "class": "technical", "action": "accept_merged_shrinks", "step": "G000", "rc": 2, "then": "none", "note": "الملف يخالف origin/main: brain/tests/run_checks.sh — نقص لم يأتِ من دمج"}
+{"ts": "2026-12-12T05:38:14Z", "rule": "AH-C2", "class": "content", "action": "hold", "step": "G054", "rc": 2, "then": "stop", "note": "احتجاز: رقم منشور بلا مصدر مربوط"}
+{"ts": "2026-12-12T06:04:50Z", "step": "G054", "rule": "-", "then": "resolved", "note": "نجحت الخطوة بعد التصحيح"}
+{"ts": "2026-12-12T10:30:57Z", "rule": "AH-T2", "class": "technical", "action": "accept_merged_shrinks", "step": "G000", "rc": 2, "then": "none", "note": "الملف يخالف origin/main: brain/tests/test_hermetic_run.py — نقص لم يأتِ من دمج"}

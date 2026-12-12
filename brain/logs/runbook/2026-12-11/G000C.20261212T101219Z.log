@@ -1,0 +1,51 @@
+..F.....                                                                 [100%]
+=================================== FAILURES ===================================
+________________ test_read_only_command_runs_and_emits_evidence ________________
+
+    def test_read_only_command_runs_and_emits_evidence() -> None:
+        before = set(EVIDENCE_DIR.glob("*.json"))
+        claude_md = str(ROOT / "CLAUDE.md")
+>       result = run_runner(
+            "--timeout",
+            "10",
+            "--",
+            sys.executable,
+            "-c",
+            f"from pathlib import Path; print(Path({claude_md!r}).read_text().splitlines()[0])",
+        )
+
+tests/test_hermetic_run.py:56: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_hermetic_run.py:21: in run_runner
+    return subprocess.run(
+/usr/local/lib/python3.13/subprocess.py:557: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/subprocess.py:1223: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/subprocess.py:2156: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['/home/ubuntu/mda-marine-system/brain/tools/he...>
+endtime = 243.073550059, orig_timeout = 20, stdout_seq = [], stderr_seq = []
+skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['/home/ubuntu/mda-marine-system/brain/tools/hermetic_run.sh', '--timeout', '10', '--', '/usr/local/bin/python3', '-c', "from pathlib import Path; print(Path('/home/ubuntu/mda-marine-system/brain/CLAUDE.md').read_text().splitlines()[0])"]' timed out after 20 seconds
+
+/usr/local/lib/python3.13/subprocess.py:1270: TimeoutExpired
+=========================== short test summary info ============================
+FAILED tests/test_hermetic_run.py::test_read_only_command_runs_and_emits_evidence
+1 failed, 7 passed in 62.79s (0:01:02)
+elapsed_seconds=63.247528

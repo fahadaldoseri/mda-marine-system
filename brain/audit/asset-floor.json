@@ -57,9 +57,9 @@
    ],
    "first_seen": "2026-11-08",
    "last_seen": "2026-12-12",
-   "lines": 6829,
-   "sha256": "002f94c91906979b6eb765b2c300903ae59c68fa67d18886fd35b9a7e5ec3df3",
-   "size": 227291
+   "lines": 6831,
+   "sha256": "0296f686cd9e7fb0b4b1a6bab08ac045476baee0abc9c91ba7dad4e4086a28e3",
+   "size": 227447
   },
   "/home/ubuntu/mda-marine-system/brain/sections/00-identity.md": {
    "accepted_reductions": [],
@@ -489,9 +489,9 @@
    "accepted_reductions": [],
    "first_seen": "2026-11-08",
    "last_seen": "2026-12-12",
-   "lines": 68,
-   "sha256": "1099c3c3a63c9b95fd49223337ac8eedbaaa26c6d445d459bea7e4d0809c676a",
-   "size": 2912
+   "lines": 71,
+   "sha256": "583886f2861157100c8e6ee7737991b544efcf622cb3362ca800e1da5b0756ad",
+   "size": 3192
   },
   "/home/ubuntu/mda-marine-system/brain/tests/test_backup_skills.py": {
    "accepted_reductions": [],
@@ -966,12 +966,22 @@
    "size": 1496
   },
   "/home/ubuntu/mda-marine-system/brain/tests/test_hermetic_run.py": {
-   "accepted_reductions": [],
+   "accepted_reductions": [
+    {
+     "date": "2026-12-12",
+     "from_lines": 175,
+     "from_size": 6019,
+     "note": "تقليص سطر تعليق واحد وتعليق المهلة بعد إصلاح كلفة G000C (لقطة الشجرة تستثني evidence/hermetic كما تستثنيه المقارنة). لم تُحذف أي حالة اختبار؛ المهلة أُعيدت إلى 20s والاختبارات السبعة تمر (`7 passed`). الأسطر 175→174 · البايت 6019→5956.",
+     "reason": "تقليص مُقرّ لملف اختبار حاكم بعد إصلاح كلفة G000C، بتعليل مكتوب في ملف القرارات",
+     "to_lines": 174,
+     "to_size": 5956
+    }
+   ],
    "first_seen": "2026-11-08",
    "last_seen": "2026-12-12",
-   "lines": 172,
-   "sha256": "fb24922f4e16f4aca4a23111c9379759983d40e4f1c3ef22be54d791a71a18d8",
-   "size": 5536
+   "lines": 174,
+   "sha256": "e52574350073aade32c596c618edfcd97c7403035adde292d58295fd118a0fe3",
+   "size": 5956
   },
   "/home/ubuntu/mda-marine-system/brain/tests/test_hermetic_unique_evidence.py": {
    "accepted_reductions": [],
@@ -1841,6 +1851,14 @@
    "sha256": "139b8e5d23857557c09c4ecac5d9a7371335c64c61f9afc6a781d185f1f6def9",
    "size": 3226
   },
+  "/home/ubuntu/mda-marine-system/brain/tests/test_stable_generated_utc.py": {
+   "accepted_reductions": [],
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "lines": 58,
+   "sha256": "ef1b60bfd4a4e73e14a1bf9209ef60a04e1bc05bd2c86b3d9bbe3911d7bd4f81",
+   "size": 2585
+  },
   "/home/ubuntu/mda-marine-system/brain/tests/test_style_chain_no_self_ban.py": {
    "accepted_reductions": [],
    "first_seen": "2026-11-08",
@@ -1901,9 +1919,9 @@
    "accepted_reductions": [],
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-12",
-   "lines": 38,
-   "sha256": "7aba58a3901ec10700a2fec68b65d9b8983bb61f2079dc7ce3501fe809a607b8",
-   "size": 1635
+   "lines": 39,
+   "sha256": "f4726671aa77af21a3456e9360dc11576cd10eeb10e048febdb5a9a3f9889750",
+   "size": 1842
   },
   "/home/ubuntu/mda-marine-system/brain/tests/test_tg_digest_layout.py": {
    "accepted_reductions": [],
@@ -2697,9 +2715,9 @@
    "accepted_reductions": [],
    "first_seen": "2026-11-08",
    "last_seen": "2026-12-12",
-   "lines": 128,
-   "sha256": "4fee5634113bf2760b69189d7f19eec82eeb06135c9935cf4e5c19559332429e",
-   "size": 6526
+   "lines": 132,
+   "sha256": "b1e7613339ddce8f23988a24228f668e9e60c5b0ae1c5e13e6d6bdc133565e7a",
+   "size": 6841
   },
   "/home/ubuntu/mda-marine-system/brain/tools/governing-assets.txt": {
    "accepted_reductions": [],
@@ -2729,9 +2747,9 @@
    "accepted_reductions": [],
    "first_seen": "2026-11-08",
    "last_seen": "2026-12-12",
-   "lines": 575,
-   "sha256": "63b41231039149e391b4a6ee214e79c62a53e81d67ba3af91643d3814b3a107c",
-   "size": 21016
+   "lines": 578,
+   "sha256": "a23f553d0d2e611e7236ec7674d54069496c48211fbea350ec777e6e080a4a8f",
+   "size": 21454
   },
   "/home/ubuntu/mda-marine-system/brain/tools/hypothesis_distribution.py": {
    "accepted_reductions": [],
@@ -2996,9 +3014,9 @@
    "accepted_reductions": [],
    "first_seen": "2026-11-08",
    "last_seen": "2026-12-12",
-   "lines": 286,
-   "sha256": "c111871d794b4b53fc961f7045f544b62d2e22cb8315239fd5426e0d065147bb",
-   "size": 17299
+   "lines": 287,
+   "sha256": "9e599b44ccbdbcfe6ee55fbb26e226d5aaddaf7c66e616ace2bb9cb0f0c7b3a9",
+   "size": 17397
   },
   "/home/ubuntu/mda-marine-system/brain/tools/migrate_daily_events_schema.py": {
    "accepted_reductions": [],
@@ -3462,6 +3480,14 @@
    "lines": 133,
    "sha256": "2f36f12b1dc040af37fa2c5b341389c93dbacc6744e27aa6936b587756251cd9",
    "size": 5593
+  },
+  "/home/ubuntu/mda-marine-system/brain/tools/stable_json.py": {
+   "accepted_reductions": [],
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "lines": 33,
+   "sha256": "f6f8f98f13d4b7c626acbbff6e399611979f1204957c6db8a463d24bbda4583d",
+   "size": 1452
   },
   "/home/ubuntu/mda-marine-system/brain/tools/style_learn.py": {
    "accepted_reductions": [],
@@ -4115,9 +4141,9 @@
    "accepted_reductions": [],
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-12",
-   "lines": 130,
-   "sha256": "4a6a1d38554a8894e391994b6e0a2800c3cb02270b55afe5a3eed21f93777d9d",
-   "size": 4900
+   "lines": 131,
+   "sha256": "b4828dfb04bb94ff54e4dcb1b6c2636ad490fdd141d441595db780b391828ee7",
+   "size": 5052
   },
   "/home/ubuntu/mda-marine-system/brain/validators/check_published_counters.py": {
    "accepted_reductions": [],
@@ -31890,6 +31916,6 @@
    "sha256": "9fa6f61bbde1dc76a8936ff50aa8cad0de9568d5ba4c224a4964c3a63bb47307"
   }
  ],
- "updated_at": "2026-12-12T06:10:02.432782+00:00",
+ "updated_at": "2026-12-12T19:06:31.806250+00:00",
  "version": 1
 }

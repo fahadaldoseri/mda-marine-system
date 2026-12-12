@@ -1,0 +1,466 @@
+{
+  "url": "file:///home/ubuntu/mda-marine-system/site/dist/reports/en/2026-12-11.html",
+  "at": "2026-12-12T19:14:49+00:00",
+  "widths": {
+    "1440": {
+      "compat": "CSS1Compat",
+      "console": {
+        "errors": 0,
+        "warnings": 0,
+        "samples": []
+      },
+      "pageerrors": [],
+      "horizontal_scroll": 0,
+      "events": [
+        {
+          "id": "ev-01",
+          "w": 354,
+          "h": 543,
+          "clip_loss": 0,
+          "clips": [],
+          "top": 3438
+        },
+        {
+          "id": "ev-02",
+          "w": 354,
+          "h": 543,
+          "clip_loss": 0,
+          "clips": [],
+          "top": 3438
+        }
+      ],
+      "decision": {
+        "sel": ".decision",
+        "top": 0,
+        "in_first_screen": true,
+        "height": 0,
+        "lines": 0
+      },
+      "map_decision": {
+        "sel": ".hmap-decide",
+        "top": 2088,
+        "in_first_screen": false,
+        "height": 99,
+        "lines": 3
+      },
+      "anchor": {
+        "exists": false,
+        "reached": false
+      },
+      "readiness": [
+        {
+          "q": "Threat level",
+          "found": false
+        },
+        {
+          "q": "top sector",
+          "found": false
+        },
+        {
+          "q": "Action today",
+          "found": false
+        },
+        {
+          "q": "qualifying incidents",
+          "found": true
+        },
+        {
+          "q": "Sources",
+          "found": true
+        },
+        {
+          "q": "Last update",
+          "found": true
+        },
+        {
+          "q": "Warnings",
+          "found": true
+        },
+        {
+          "q": "Watch",
+          "found": false
+        },
+        {
+          "q": "past 24 hours",
+          "found": false
+        },
+        {
+          "q": "Official developments",
+          "found": false
+        }
+      ],
+      "phrases": [
+        {
+          "p": "هجمات مؤكدة",
+          "count": 0,
+          "context": null
+        }
+      ],
+      "anchor_links": [
+        {
+          "href": "#sn-main",
+          "page": "(نفس الصفحة)",
+          "hash": "sn-main",
+          "text": "Skip to content",
+          "same_page_exists": true
+        },
+        {
+          "href": "/#archive",
+          "page": "/",
+          "hash": "archive",
+          "text": "Archive",
+          "same_page_exists": false
+        },
+        {
+          "href": "#sec-official",
+          "page": "(نفس الصفحة)",
+          "hash": "sec-official",
+          "text": "Official updates",
+          "same_page_exists": true
+        },
+        {
+          "href": "#sec-01",
+          "page": "(نفس الصفحة)",
+          "hash": "sec-01",
+          "text": "Event Log",
+          "same_page_exists": true
+        },
+        {
+          "href": "#sec-02",
+          "page": "(نفس الصفحة)",
+          "hash": "sec-02",
+          "text": "Threat Level",
+          "same_page_exists": true
+        },
+        {
+          "href": "#sec-03",
+          "page": "(نفس الصفحة)",
+          "hash": "sec-03",
+          "text": "Situation Indicators",
+          "same_page_exists": true
+        },
+        {
+          "href": "#sec-map",
+          "page": "(نفس الصفحة)",
+          "hash": "sec-map",
+          "text": "Sector map",
+          "same_page_exists": true
+        },
+        {
+          "href": "/reports/en/additions.html#news-card",
+          "page": "/reports/en/additions.html",
+          "hash": "news-card",
+          "text": "Additions",
+          "same_page_exists": false
+        },
+        {
+          "href": "#sec-01",
+          "page": "(نفس الصفحة)",
+          "hash": "sec-01",
+          "text": "Event Log",
+          "same_page_exists": true
+        },
+        {
+          "href": "#sec-02",
+          "page": "(نفس الصفحة)",
+          "hash": "sec-02",
+          "text": "Threat Level",
+          "same_page_exists": true
+        },
+        {
+          "href": "#sec-03",
+          "page": "(نفس الصفحة)",
+          "hash": "sec-03",
+          "text": "Situation Indicators",
+          "same_page_exists": true
+        }
+      ],
+      "anchor_targets": {
+        "#sn-main": true,
+        "/#archive": true,
+        "#sec-official": true,
+        "#sec-01": true,
+        "#sec-02": true,
+        "#sec-03": true,
+        "#sec-map": true,
+        "/reports/en/additions.html#news-card": true
+      },
+      "anchor_target_details": {
+        "#sn-main": {
+          "http_status": null,
+          "dom_wait_ms": 0,
+          "exists": true
+        },
+        "/#archive": {
+          "http_status": 200,
+          "dom_wait_ms": 15000,
+          "exists": true
+        },
+        "#sec-official": {
+          "http_status": null,
+          "dom_wait_ms": 0,
+          "exists": true
+        },
+        "#sec-01": {
+          "http_status": null,
+          "dom_wait_ms": 0,
+          "exists": true
+        },
+        "#sec-02": {
+          "http_status": null,
+          "dom_wait_ms": 0,
+          "exists": true
+        },
+        "#sec-03": {
+          "http_status": null,
+          "dom_wait_ms": 0,
+          "exists": true
+        },
+        "#sec-map": {
+          "http_status": null,
+          "dom_wait_ms": 0,
+          "exists": true
+        },
+        "/reports/en/additions.html#news-card": {
+          "http_status": 200,
+          "dom_wait_ms": 15000,
+          "exists": true
+        }
+      }
+    },
+    "1920": {
+      "compat": "CSS1Compat",
+      "console": {
+        "errors": 0,
+        "warnings": 0,
+        "samples": []
+      },
+      "pageerrors": [],
+      "horizontal_scroll": 0,
+      "events": [
+        {
+          "id": "ev-01",
+          "w": 354,
+          "h": 543,
+          "clip_loss": 0,
+          "clips": [],
+          "top": 3438
+        },
+        {
+          "id": "ev-02",
+          "w": 354,
+          "h": 543,
+          "clip_loss": 0,
+          "clips": [],
+          "top": 3438
+        }
+      ],
+      "decision": {
+        "sel": ".decision",
+        "top": 0,
+        "in_first_screen": true,
+        "height": 0,
+        "lines": 0
+      },
+      "map_decision": {
+        "sel": ".hmap-decide",
+        "top": 2088,
+        "in_first_screen": false,
+        "height": 99,
+        "lines": 3
+      },
+      "anchor": {
+        "exists": false,
+        "reached": false
+      },
+      "readiness": [
+        {
+          "q": "Threat level",
+          "found": false
+        },
+        {
+          "q": "top sector",
+          "found": false
+        },
+        {
+          "q": "Action today",
+          "found": false
+        },
+        {
+          "q": "qualifying incidents",
+          "found": true
+        },
+        {
+          "q": "Sources",
+          "found": true
+        },
+        {
+          "q": "Last update",
+          "found": true
+        },
+        {
+          "q": "Warnings",
+          "found": true
+        },
+        {
+          "q": "Watch",
+          "found": false
+        },
+        {
+          "q": "past 24 hours",
+          "found": false
+        },
+        {
+          "q": "Official developments",
+          "found": false
+        }
+      ],
+      "phrases": [
+        {
+          "p": "هجمات مؤكدة",
+          "count": 0,
+          "context": null
+        }
+      ],
+      "anchor_links": [
+        {
+          "href": "#sn-main",
+          "page": "(نفس الصفحة)",
+          "hash": "sn-main",
+          "text": "Skip to content",
+          "same_page_exists": true
+        },
+        {
+          "href": "/#archive",
+          "page": "/",
+          "hash": "archive",
+          "text": "Archive",
+          "same_page_exists": false
+        },
+        {
+          "href": "#sec-official",
+          "page": "(نفس الصفحة)",
+          "hash": "sec-official",
+          "text": "Official updates",
+          "same_page_exists": true
+        },
+        {
+          "href": "#sec-01",
+          "page": "(نفس الصفحة)",
+          "hash": "sec-01",
+          "text": "Event Log",
+          "same_page_exists": true
+        },
+        {
+          "href": "#sec-02",
+          "page": "(نفس الصفحة)",
+          "hash": "sec-02",
+          "text": "Threat Level",
+          "same_page_exists": true
+        },
+        {
+          "href": "#sec-03",
+          "page": "(نفس الصفحة)",
+          "hash": "sec-03",
+          "text": "Situation Indicators",
+          "same_page_exists": true
+        },
+        {
+          "href": "#sec-map",
+          "page": "(نفس الصفحة)",
+          "hash": "sec-map",
+          "text": "Sector map",
+          "same_page_exists": true
+        },
+        {
+          "href": "/reports/en/additions.html#news-card",
+          "page": "/reports/en/additions.html",
+          "hash": "news-card",
+          "text": "Additions",
+          "same_page_exists": false
+        },
+        {
+          "href": "#sec-01",
+          "page": "(نفس الصفحة)",
+          "hash": "sec-01",
+          "text": "Event Log",
+          "same_page_exists": true
+        },
+        {
+          "href": "#sec-02",
+          "page": "(نفس الصفحة)",
+          "hash": "sec-02",
+          "text": "Threat Level",
+          "same_page_exists": true
+        },
+        {
+          "href": "#sec-03",
+          "page": "(نفس الصفحة)",
+          "hash": "sec-03",
+          "text": "Situation Indicators",
+          "same_page_exists": true
+        }
+      ],
+      "anchor_targets": {
+        "#sn-main": true,
+        "/#archive": true,
+        "#sec-official": true,
+        "#sec-01": true,
+        "#sec-02": true,
+        "#sec-03": true,
+        "#sec-map": true,
+        "/reports/en/additions.html#news-card": true
+      },
+      "anchor_target_details": {
+        "#sn-main": {
+          "http_status": null,
+          "dom_wait_ms": 0,
+          "exists": true
+        },
+        "/#archive": {
+          "http_status": 200,
+          "dom_wait_ms": 15000,
+          "exists": true
+        },
+        "#sec-official": {
+          "http_status": null,
+          "dom_wait_ms": 0,
+          "exists": true
+        },
+        "#sec-01": {
+          "http_status": null,
+          "dom_wait_ms": 0,
+          "exists": true
+        },
+        "#sec-02": {
+          "http_status": null,
+          "dom_wait_ms": 0,
+          "exists": true
+        },
+        "#sec-03": {
+          "http_status": null,
+          "dom_wait_ms": 0,
+          "exists": true
+        },
+        "#sec-map": {
+          "http_status": null,
+          "dom_wait_ms": 0,
+          "exists": true
+        },
+        "/reports/en/additions.html#news-card": {
+          "http_status": 200,
+          "dom_wait_ms": 15000,
+          "exists": true
+        }
+      }
+    }
+  },
+  "dist_fingerprint": "9c6f5f3d20711bc0eda894daa00bd21ad7393d4272f17da934b8f2202f1133b2",
+  "checks": [
+    "overflow"
+  ],
+  "soft_checks": [
+    "overflow"
+  ],
+  "violations": []
+}
