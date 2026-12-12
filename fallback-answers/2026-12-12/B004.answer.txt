@@ -33,14 +33,16 @@ What raises or lowers it: A new report of injury or environmental damage raises 
 ## Traffic and Congestion
 Today's file shows no new official figure for the number of ships transiting during the period. A previous transit figure is therefore not republished as this period's total.
 ## What Remains Unresolved
+
 | Question | Authority able to confirm | Effect on the assessment |
 |---|---|---|
 | Development of warning 238-26 | UKMTO | Determines the continuing degree of risk. |
 | Status of the fire on the LNG tanker in 237-26 | UKMTO | Determines the continuing degree of risk. |
 | Details of Fogas | CENTCOM | Determines the continuity of the incident. |
 
-- Sources: 62 approved = 49 by the automated path + 13 by manual reference. Check: degraded due to known blocks. Approximately 10 unavailable. Blocking of X accounts and gCaptain is a known fault that is disclosed and is not bypassed and does not stop the line as long as it remains within the known fault limit.
-- Degraded run disclosed: Feeds: Blocking of X accounts and gCaptain from the cloud network — declared for 2026-12-12 · valid for that day only.
+- Sources: 62 approved = 49 by the automated path + 13 by manual reference. Check: 43 successful. 6 unavailable: UKMTO — recent incidents — source block · UKMTO — 2026 warnings — source block · IMO — confirmed incidents record — source block · JMIC — malformed feed · Institute for the Study of War — source block · Baird Maritime — source block. Manual reference: 13 checked manually.
+- Degraded run disclosed: Feeds: Could not fetch sources (Al Arabiya block, X accounts block, JMIC 410, ISW block) plus blocking of X accounts and gCaptain from the cloud network — declared for 2026-12-12 · valid for that day only.
+
 ## Continuous Monitoring
 - The development of the incident in warning 238-26 in the Gulf of Aden is being followed.
 - The development of the fire on the LNG tanker in warning 237-26 is being followed.
@@ -52,11 +54,23 @@ Today's file shows no new official figure for the number of ships transiting dur
 - U.S. Central Command announced on 06/12/2026 the disabling of an Angolan tanker.
 - The International Maritime Organization (IMO) record shows 151 confirmed incidents as of 03/12/2026.
 ## Sources and References Status
-Available feeds were checked. Blocking of X accounts and gCaptain is a known fault that is disclosed.
+49 feeds out of 49 feeds were checked.
+
+The total of readable items reached 1543 items.
+
+6 out of 49 feeds were unavailable.
+
+Manual reference was recorded for sources 3, 4, 13, 20, 27, 28, 29, 33, 34, 39, 52, 58, 62 — the count 13.
+
+Stale sources were marked according to the 14-day limit: 32 — the count 1; it was not relied upon alone to establish a new incident.
+
+Unavailability of source paths 1, 2, 5, 14, 17, 31, 38, 48, 51 was recorded in subsidiary attempts, while the overall feed status remained successful via the approved alternative paths.
 
 No empty feed, and no entry is hidden from the reader.
+
 ## Sources and References
-Total coded incidents: 0 new incidents today. Continuous monitoring of previous incidents.
+
+Total coded incidents: 1 incident, with a total of 1 attribution. Sources used and the number of incidents attributed to them: UKMTO one incident.
 
 - Any potential JMIC update on threat levels in the region is monitored, where previous assessments remained high without a change announcement today.
 - Monitoring continues in the Strait of Hormuz where previous warnings remain in effect without a new announced development.
