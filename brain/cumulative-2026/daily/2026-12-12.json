@@ -1,0 +1,37 @@
+[
+  {
+    "code": "NI-2026-12-12",
+    "date": "2026-12-12",
+    "sector": "خارج القطاعات",
+    "class": "no_incident",
+    "no_incident": true,
+    "title": "لا واقعة مسجّلة في المصادر الرسمية المفحوصة",
+    "description": "لم يُنشر تقرير 12/12/2026. فحص UKMTO عبر الجلب الرسمي لم يُظهر تحذيرًا جديدًا في فترة التقرير. حسابات X وgCaptain محجوبة (عطل معروف). لا يُستنتج غياب وقائع مما لم يُفحص.",
+    "source": "UKMTO — الحوادث الأخيرة",
+    "confidence": "متوسطة",
+    "evidence_kind": "official_source",
+    "evidence_ref": "https://www.ukmto.org/recent-incidents",
+    "source_url": "https://www.ukmto.org/recent-incidents",
+    "retrieved_at": "2026-12-13T04:18:00Z",
+    "counted": false,
+    "sources_checked": [
+      {
+        "source_id": "ukmto_recent",
+        "source": "UKMTO — الحوادث الأخيرة",
+        "url": "https://www.ukmto.org/recent-incidents",
+        "invoked": true,
+        "result": "قراءة الصفحة الرسمية: أحدث تحذيرات 239 و240 بتاريخ 11/12/2026، لا تحذير بتاريخ 12/12/2026 في القائمة المقروءة.",
+        "retrieved_at": "2026-12-13T04:18:00Z",
+        "http_status": 200
+      }
+    ],
+    "update_of": null,
+    "parent_id": null,
+    "duplicate_of": null,
+    "event_kind": "جديد",
+    "link_basis": "لا دليل رابط",
+    "link_evidence": "",
+    "link_status": "غير مرتبط",
+    "counts_as_new": true
+  }
+]
