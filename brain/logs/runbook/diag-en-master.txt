@@ -1,0 +1,41 @@
+rc=2
+✘ STRUCTURE_MISMATCH: nonempty_lines Arabic=68 English=70
+✘ NUMBER_MISMATCH: aligned_line=40 Arabic=['62', '49', '13', '47', '2', '13'] English=['2026', '12', '14']
+✘ STRUCTURE_MISMATCH: aligned_line=41 Arabic=h2 English=list
+✘ NUMBER_MISMATCH: aligned_line=41 Arabic=[] English=['62', '49', '13', '47', '2', '13']
+✘ STRUCTURE_MISMATCH: aligned_line=42 Arabic=list English=h2
+✘ NUMBER_MISMATCH: aligned_line=42 Arabic=['238', '26'] English=[]
+✘ NUMBER_MISMATCH: aligned_line=43 Arabic=['237', '26'] English=['238', '26']
+✘ NUMBER_MISMATCH: aligned_line=44 Arabic=[] English=['237', '26']
+✘ STRUCTURE_MISMATCH: aligned_line=46 Arabic=h2 English=list
+✘ STRUCTURE_MISMATCH: aligned_line=47 Arabic=list English=h2
+✘ NUMBER_MISMATCH: aligned_line=47 Arabic=['08', '12', '2026', '238', '26'] English=[]
+✘ NUMBER_MISMATCH: aligned_line=48 Arabic=['07', '12', '2026', '236', '26', '237', '26'] English=['238', '26', '08', '12', '2026']
+✘ NUMBER_MISMATCH: aligned_line=49 Arabic=['06', '12', '2026'] English=['236', '26', '237', '26', '07', '12', '2026']
+✘ NUMBER_MISMATCH: aligned_line=50 Arabic=['157'] English=['06', '12', '2026']
+✘ STRUCTURE_MISMATCH: aligned_line=51 Arabic=h2 English=list
+✘ NUMBER_MISMATCH: aligned_line=51 Arabic=[] English=['157']
+✘ STRUCTURE_MISMATCH: aligned_line=52 Arabic=text English=h2
+✘ NUMBER_MISMATCH: aligned_line=52 Arabic=['49', '49'] English=[]
+✘ NUMBER_MISMATCH: aligned_line=53 Arabic=['1462'] English=['49', '49']
+✘ NUMBER_MISMATCH: aligned_line=54 Arabic=['2', '49'] English=['1462']
+✘ NUMBER_MISMATCH: aligned_line=55 Arabic=['3', '4', '13', '20', '27', '28', '29', '33', '34', '39', '52', '58', '62', '13'] English=['2', '49']
+✘ NUMBER_MISMATCH: aligned_line=56 Arabic=['14', '32', '1'] English=['3', '4', '13', '20', '27', '28', '29', '33', '34', '39', '52', '58', '62', '13']
+✘ NUMBER_MISMATCH: aligned_line=57 Arabic=['14', '17', '31', '38', '48'] English=['14', '32', '1']
+✘ NUMBER_MISMATCH: aligned_line=58 Arabic=[] English=['14', '17', '31', '38', '48']
+✘ STRUCTURE_MISMATCH: aligned_line=59 Arabic=h2 English=text
+✘ STRUCTURE_MISMATCH: aligned_line=60 Arabic=list English=h2
+✘ STRUCTURE_MISMATCH: aligned_line=61 Arabic=list English=text
+✘ NUMBER_MISMATCH: aligned_line=61 Arabic=[] English=['0']
+✘ STRUCTURE_MISMATCH: aligned_line=63 Arabic=h2 English=list
+✘ NUMBER_MISMATCH: aligned_line=64 Arabic=['238', '26', '08', '12', '2026'] English=[]
+✘ STRUCTURE_MISMATCH: aligned_line=65 Arabic=list English=h2
+✘ NUMBER_MISMATCH: aligned_line=65 Arabic=['237', '26', '07', '12', '2026'] English=[]
+✘ NUMBER_MISMATCH: aligned_line=66 Arabic=['236', '26', '07', '12', '2026'] English=['238', '26', '08', '12', '2026']
+✘ NUMBER_MISMATCH: aligned_line=67 Arabic=['9012886', '06', '12', '2026'] English=['237', '26', '07', '12', '2026']
+✘ NUMBER_MISMATCH: aligned_line=68 Arabic=['157'] English=['236', '26', '07', '12', '2026']
+EN_MASTER_MEASURE: bytes=6414 nonempty_lines=70 headings=13 table_rows=16 number_tokens=117 arabic_chars=0 sha256=6a4047b1356b7cfc242eb801587a15583f554afec3775fef90c6c3d23bda7c79
+
+
+AR[40]=- المصادر: 62 معتمدة = 49 بالمسار الآلي + 13 بالمرجعية اليدوية. الفحص: 47 ناجحة. 2 متعذّر: JMIC — تغذية معطوبة · Institute for the Study of War — حجب المصدر. المرجعية اليدوية: 13 يُفحص يدويًا.
+EN[40]=- Incomplete run disclosed: feeds: blocking of X accounts and gCaptain from the cloud network — announcement for day 2026-12-14 · valid for the day alone. Additional sources could not be fetched within the known fault limit.
