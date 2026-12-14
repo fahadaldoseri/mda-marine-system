@@ -1,0 +1,41 @@
+<<<FILE cumulative-2026/daily/2026-12-14.json>>>
+[
+  {
+    "no_incident": true,
+    "code": "NI-2026-12-14",
+    "title": "لا واقعة مسجّلة في المصادر الرسمية المفحوصة",
+    "event_kind": "no_incident",
+    "date": "2026-12-14",
+    "retrieved_at": "2026-12-14T04:00:00Z",
+    "sources_checked": [
+      {
+        "source_id": "ukmto_recent",
+        "source": "UKMTO — الحوادث الأخيرة",
+        "url": "https://www.ukmto.org/recent-incidents",
+        "invoked": true,
+        "result": "لا تحذير جديد بتاريخ 14/12/2026. التحذيرات السابقة 236-26 و237-26 و238-26 لا تزال قائمة.",
+        "retrieved_at": "2026-12-14T04:00:00Z",
+        "http_status": 200
+      },
+      {
+        "source_id": "imo_confirmed",
+        "source": "IMO — سجل الحوادث المؤكدة",
+        "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+        "invoked": true,
+        "result": "السجل يعرض 157 حادثة مؤكدة. لا إضافة جديدة بتاريخ 14/12/2026.",
+        "retrieved_at": "2026-12-14T04:00:00Z",
+        "http_status": 200
+      },
+      {
+        "source_id": "centcom",
+        "source": "CENTCOM",
+        "url": "https://www.centcom.mil/",
+        "invoked": true,
+        "result": "لا بلاغ رسمي جديد اليوم. تعطيل Fogas من 06/12 يظل تحت المراقبة.",
+        "retrieved_at": "2026-12-14T04:00:00Z",
+        "http_status": 200
+      }
+    ]
+  }
+]
+<<<END>>>
