@@ -1,0 +1,13 @@
+  تغذيات مرصودة: 66
+  نجح: 47 مصدرًا (59 مسارًا) · فشل: 2 مصدرًا · يُفحص بالمتصفح: 0 · عناصر مقروءة: 1462
+  ◻ مرجعية تُراجع يدويًا: 13 مصدرًا · الأرقام: [3, 4, 13, 20, 27, 28, 29, 33, 34, 39, 52, 58, 62]
+   ✘ 31 JMIC: all routes failed: primary: HTTP Error 410: Gone · HTTP Error 410 عبر curl
+   ✘ 48 Institute for the Study of War: all routes failed: primary: حجب مصدر — blocked page: Just a moment (HTTP 403)
+   ◐ 32 IMB/ICC — القرصنة: محتوى متقادم — عمر أحدث مادة 59 يومًا
+  ✔ حُفظ: feeds-2026-12-14.json / .md / .status.json — الحالة: degraded
+  · لا علامة تشغيل: /home/ubuntu/mda-marine-system/brain/logs/pipeline-2026-12-14.json — إنشاء علامة pipeline عبر write_mark
+  ✔ العلامة (pipeline): /home/ubuntu/mda-marine-system/brain/logs/pipeline-2026-12-14.json · المخطط v1 · نص التقرير موجود: False · المصادر: 62/49/47 · البوابة: not_run
+  · أضيف أثر الإنشاء: created_by=mark_components
+  ✔ حُدّثت المكوّنات ['feeds'] من المخرجات · الحالة العامة: degraded
+     feeds: {"status": "degraded", "checked": 49, "ok": 47, "failed": 2, "failed_feeds": [{"num": 31, "name": "JMIC", "error": "HTTP Error 410
+elapsed_seconds=72.647069
