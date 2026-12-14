@@ -1180,7 +1180,7 @@
           "command": [
             "bash",
             "-lc",
-            "test -s web/zones/{date}.json"
+            "test -s brain/web/zones/{date}.json || test -s web/zones/{date}.json"
           ]
         }
       ],
@@ -4727,7 +4727,7 @@
           "ط15 — مدى بوابة الأسلوب"
         ],
         "files": [
-            "tests/run_post_build_checks.sh",
+          "tests/run_post_build_checks.sh",
           "tools/final_gate.sh",
           "tools/audit_style_coverage.py",
           "validators/check_forbidden_surface_terms.py"
