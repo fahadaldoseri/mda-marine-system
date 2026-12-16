@@ -3,6 +3,51 @@
   "decision": "قرار صاحب القرار 2026-10-23 (البند ح-4): التشغيل المنقوص قاعدة آلية لا حكمًا. كل عطل معروف في هذه القائمة يُفصح عنه آليًا في متن التقرير ويمضي التسليم؛ وكل ما ليس فيها يمنع.",
   "allowed": [
     {
+      "id": "owner-declared-2026-11-18-feeds",
+      "reason_ar": "حجب مصادر معروف",
+      "applies_to": [
+        "feeds"
+      ],
+      "reason_patterns": [
+        "حجب مصدر",
+        "HTTP 403",
+        "blocked",
+        "derived items without real content",
+        "HTTP Error 503",
+        "503",
+        "Connection reset",
+        "urlopen error",
+        "Service Unavailable"
+      ],
+      "max_items": 30,
+      "only_on": "2026-11-18",
+      "expires": "2026-11-18",
+      "reason_ar_full": "حجب مصادر — إعلان 18 نوفمبر"
+    },
+    {
+      "id": "owner-declared-2026-11-19-25-feeds",
+      "reason_ar": "حجب مصادر معروف",
+      "applies_to": [
+        "feeds"
+      ],
+      "reason_patterns": [
+        "حجب مصدر",
+        "HTTP 403",
+        "blocked",
+        "derived items without real content",
+        "HTTP Error 503",
+        "503",
+        "Connection reset",
+        "urlopen error",
+        "Service Unavailable"
+      ],
+      "max_items": 30,
+      "only_on": null,
+      "expires": "2026-11-25",
+      "since": "2026-11-19",
+      "reason_ar_full": "حجب مصادر — إعلان 19-25 نوفمبر"
+    },
+    {
       "id": "owner-declared-2026-12-14-feeds",
       "reason_ar": "حجب حسابات X وgCaptain وعطل العربية وJMIC وISW معروف يُفصح عنه",
       "applies_to": [
