@@ -3,34 +3,6 @@
   "decision": "قرار صاحب القرار 2026-10-23 (البند ح-4): التشغيل المنقوص قاعدة آلية لا حكمًا. كل عطل معروف في هذه القائمة يُفصح عنه آليًا في متن التقرير ويمضي التسليم؛ وكل ما ليس فيها يمنع.",
   "allowed": [
     {
-      "id": "base-known-blocks",
-      "reason_ar": "حجب مصدر رسمي يمنع الجلب الآلي",
-      "applies_to": [
-        "feeds"
-      ],
-      "reason_patterns": [
-        "حجب مصدر",
-        "blocked page",
-        "Just a moment",
-        "HTTP 403",
-        "x-snapshot",
-        "gCaptain",
-        "placeholder items only",
-        "derived items without real content",
-        "HTTP Error 410",
-        "410",
-        "Gone",
-        "human verification",
-        "قناة العربية",
-        "حجب",
-        "403"
-      ],
-      "max_items": 20,
-      "note": "حجب مصادر معروف يُفصح عنه ولا يوقف الخط داخل الحد.",
-      "reason_ar_full": "حجب مصدر رسمي يمنع الجلب الآلي.",
-      "reason_en_full": "Official source block prevents automated fetch."
-    },
-    {
       "id": "owner-declared-2026-12-14-feeds",
       "reason_ar": "حجب حسابات X وgCaptain وعطل العربية وJMIC وISW معروف يُفصح عنه",
       "applies_to": [
