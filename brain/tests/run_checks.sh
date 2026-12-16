@@ -161,14 +161,14 @@ else
 fi
 
 echo "7) قاعدة الأعطال المعروفة (التشغيل المنقوص قاعدة آلية)"
-FD=2026-12-16
+FD=1999-01-01
 printf '{"date":"%s","overall":"failed","weird_component":{"status":"failed","note":"عطل غريب"}}\n' "$FD" > "logs/pipeline-$FD.json"
 printf '## ما لم يُحسم\n- اختبار\n' > "reports/$FD-sectioned.md"
 python3 validators/check_run_completeness.py --date "$FD" >/dev/null 2>&1
 check "$?" "2" "عطل غير معروف في القائمة يمنع التسليم"
-printf '{"date":"%s","overall":"degraded","feeds":{"status":"degraded","failed_feeds":[{"name":"وام","block_reason":"حجب مصدر — رفض الخادم الطلب (HTTP 403)"}]}}\n' "$FD" > "logs/pipeline-$FD.json"
+printf '{"date":"%s","overall":"degraded","feeds":{"status":"degraded","failed_feeds":[{"name":"وام","block_reason":"403 حجب"}]}}\n' "$FD" > "logs/pipeline-$FD.json"
 printf '{"date":"%s","status":"degraded","checked":35,"ok":34,"failed":1,"failed_feeds":[{"num":37,"name":"وام","error":"حجب مصدر — رفض الخادم الطلب (HTTP 403)","block_reason":"all routes failed: primary: حجب مصدر (HTTP 403)"}]}\n' "$FD" > "feeds/feeds-$FD.status.json"
-printf '## ما لم يُحسم\n- المصادر: 62 معتمدة · 35 مفحوصة في هذا التشغيل · 33 ناجحة · تعذّر 1: وام — حجب المصدر · مرجع العطل ك-63.\n- تشغيل منقوص مُفصح: التغذيات: تعذر جلب مصادر (العربية حجب، حسابات X حجب، JMIC 410، ISW حجب) وحجب حسابات X وgCaptain من الشبكة السحابية — إعلان ليوم 2026-12-16 · صالح لليوم وحده.\n' > "reports/$FD-sectioned.md"
+printf '## ما لم يُحسم\n- المصادر: 62 معتمدة · 35 مفحوصة في هذا التشغيل · 33 ناجحة · تعذّر 1: وام — حجب المصدر · مرجع العطل ك-63.\n- تشغيل منقوص مُفصح: التغذيات: حجب مصدر رسمي يمنع الجلب الآلي.\n' > "reports/$FD-sectioned.md"
 python3 validators/check_run_completeness.py --date "$FD" >/dev/null 2>&1
 check "$?" "1" "عطل معروف مُفصح عنه يمرّ بتحذير لا بمنع"
 rm -f "feeds/feeds-$FD.status.json"
