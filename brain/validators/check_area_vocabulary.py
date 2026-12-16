@@ -102,7 +102,7 @@ def _row_errors(row: dict, where: str, names: set[str], non_spatial: str) -> lis
     if not str(row.get("code") or ""):
         return errors
     if is_no_incident(row):
-        if str(row.get("area") or "").strip() and str(row.get("area") or "").strip() != "عام":
+        if str(row.get("area") or "").strip():
             errors.append(f"{where} · صف «لا واقعة» يحمل قيمة موقع «{row['area']}»")
         return errors
     area = str(row.get("area") or "").strip()
