@@ -1,0 +1,31 @@
+[
+  {
+    "no_incident": true,
+    "code": "NI-2026-12-16",
+    "title": "لا واقعة مسجّلة في المصادر الرسمية المفحوصة",
+    "event_kind": "no_incident",
+    "date": "2026-12-16",
+    "retrieved_at": "2026-12-16T04:00:00Z",
+    "sources_checked": [
+      {
+        "source_id": "ukmto_recent",
+        "source": "UKMTO — الحوادث الأخيرة",
+        "url": "https://www.ukmto.org/recent-incidents",
+        "invoked": true,
+        "result": "لا تحذير جديد بتاريخ 16/12/2026. التحذيرات 245-26 و246-26 و247-26 من 15/12 لا تزال قائمة. التحذيرات السابقة لا تزال قائمة.",
+        "retrieved_at": "2026-12-16T04:00:00Z",
+        "http_status": 200
+      },
+      {
+        "source_id": "centcom",
+        "source": "CENTCOM",
+        "url": "https://www.centcom.mil/",
+        "invoked": true,
+        "result": "لا بلاغ رسمي جديد. تعطيل Fogas من 06/12 تحت المراقبة.",
+        "retrieved_at": "2026-12-16T04:00:00Z",
+        "http_status": 200
+      }
+    ],
+    "notes": "حجب حسابات X وgCaptain عطل معروف مُفصح عنه. الفحص منقوص ضمن حد العطل المعروف."
+  }
+]
