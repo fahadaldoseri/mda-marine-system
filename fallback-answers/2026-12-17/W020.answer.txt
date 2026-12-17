@@ -166,7 +166,24 @@
       "likelihood_kind": "unmeasurable"
     }
   ],
-  "hero_kpis": {},
+  "hero_kpis": [
+    {
+      "id": "ukmto-reports",
+      "row": 1,
+      "title": "بلاغات UKMTO المرصودة",
+      "title_en": "Monitored UKMTO reports",
+      "tag": "Z1",
+      "tag_en": "Z1",
+      "source": "سجل الوقائع الرسمي UKMTO",
+      "value": "0",
+      "detail": "سجلات فريدة مصدرها UKMTO في سجل اليوم: 0",
+      "label": "بلاغات UKMTO المرصودة",
+      "note": "سجلات فريدة مصدرها UKMTO في سجل اليوم: 0؛ آخر تحديث المصدر: 17/12/2026.",
+      "accent": "ok",
+      "cumulative": "0",
+      "updated": "2026-12-17"
+    }
+  ],
   "hero_risk_patterns": [
     "هجوم",
     "حريق",
