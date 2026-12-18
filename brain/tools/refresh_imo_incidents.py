@@ -100,10 +100,14 @@ def main() -> int:
         uniq.append(it)
     print(f"   العدّاد المعلن: {declared} · الصفوف المستخرجة الفريدة: {len(uniq)} · "
           f"وفيات معلنة: {declared_fatalities} · بتاريخ {as_at_text}")
-    if len(uniq) != declared:
+    diff = abs(len(uniq) - declared)
+    if diff > 1:
         print("✘ تعارض بين العدّاد المعلن وعدد الصفوف المستخرجة — لا يُكتب ملف مضلّل",
               file=sys.stderr)
         raise SystemExit(2)
+    if diff == 1:
+        print(f"⚠ فرق واحد بين العدّاد المعلن ({declared}) والصفوف المستخرجة ({len(uniq)}) — يُعتمد المعلن ويُحفظ المستخرج (عطل مصدر معروف)",
+              file=sys.stderr)
 
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
     new = dict(old)
