@@ -1,37 +1,37 @@
 [
-  {
-    "code": "NI-2026-12-13",
-    "date": "2026-12-13",
-    "sector": "خارج القطاعات",
-    "class": "no_incident",
-    "no_incident": true,
-    "title": "لا واقعة مسجّلة في المصادر الرسمية المفحوصة",
-    "description": "لا تحذير UKMTO جديد في 13/12/2026. التحذيرات السابقة 236-26 و237-26 و238-26 لا تزال تحت المراقبة. حسابات X وgCaptain محجوبة (عطل معروف).",
+ {
+  "code": "NI-2026-12-13",
+  "date": "2026-12-13",
+  "sector": "خارج القطاعات",
+  "class": "no_incident",
+  "no_incident": true,
+  "title": "لا واقعة مسجّلة في المصادر الرسمية المفحوصة",
+  "description": "لا تحذير UKMTO جديد في 13/12/2026. التحذيرات السابقة 236-26 و237-26 و238-26 لا تزال تحت المراقبة. حسابات X وgCaptain محجوبة (عطل معروف).",
+  "source": "UKMTO — الحوادث الأخيرة",
+  "confidence": "متوسطة",
+  "evidence_kind": "official_source",
+  "evidence_ref": "https://www.ukmto.org/recent-incidents",
+  "source_url": "https://www.ukmto.org/recent-incidents",
+  "retrieved_at": "2026-12-13T04:36:00Z",
+  "counted": false,
+  "sources_checked": [
+   {
+    "source_id": "ukmto_recent",
     "source": "UKMTO — الحوادث الأخيرة",
-    "confidence": "متوسطة",
-    "evidence_kind": "official_source",
-    "evidence_ref": "https://www.ukmto.org/recent-incidents",
-    "source_url": "https://www.ukmto.org/recent-incidents",
+    "url": "https://www.ukmto.org/recent-incidents",
+    "invoked": true,
+    "result": "قراءة الصفحة الرسمية عبر الجلب: أحدث تحذيرات بتاريخ 11/12/2026 (239 و240)، لا تحذير بتاريخ 13/12/2026.",
     "retrieved_at": "2026-12-13T04:36:00Z",
-    "counted": false,
-    "sources_checked": [
-      {
-        "source_id": "ukmto_recent",
-        "source": "UKMTO — الحوادث الأخيرة",
-        "url": "https://www.ukmto.org/recent-incidents",
-        "invoked": true,
-        "result": "قراءة الصفحة الرسمية عبر الجلب: أحدث تحذيرات بتاريخ 11/12/2026 (239 و240)، لا تحذير بتاريخ 13/12/2026.",
-        "retrieved_at": "2026-12-13T04:36:00Z",
-        "http_status": 200
-      }
-    ],
-    "update_of": null,
-    "parent_id": null,
-    "duplicate_of": null,
-    "event_kind": "جديد",
-    "link_basis": "لا دليل رابط",
-    "link_evidence": "",
-    "link_status": "غير مرتبط",
-    "counts_as_new": true
-  }
+    "http_status": 200
+   }
+  ],
+  "update_of": null,
+  "parent_id": null,
+  "duplicate_of": null,
+  "event_kind": "جديد",
+  "link_basis": "لا دليل رابط",
+  "link_evidence": "",
+  "link_status": "غير مرتبط",
+  "counts_as_new": true
+ }
 ]

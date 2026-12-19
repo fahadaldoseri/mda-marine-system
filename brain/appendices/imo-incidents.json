@@ -8,7 +8,7 @@
     "retrieved": "2026-10-31",
     "list_updated": "2026-12-17",
     "as_at": "17 December 2026",
-    "html_sha256": "9b8308b2cf998d3221d625c31dbcd1b6ab395687d1fa181659a9286bd4f6128f"
+    "html_sha256": "d6470db6b43a4def55f264331e1020371312d1eb7d2c5732c2220f26526c796a"
   },
   "totals": {
     "confirmed_incidents": 171,
@@ -18,11 +18,83 @@
   "comparison_warning": "رقم قائمة IMO الرسمية معياره القائمة نفسها؛ لا يُقارن بعدد سجلات المشروع الداخلية لأن المعيارين مختلفان.",
   "incidents": [
     {
+      "date": "16 December",
+      "date_iso": "2026-12-16",
+      "vessel": "OCEAN LOYALTY",
+      "imo_number": "9375238",
+      "location": "Fujairah anchorage",
+      "description": "Damaged."
+    },
+    {
+      "date": "14 December",
+      "date_iso": "2026-12-14",
+      "vessel": "LUCIA A",
+      "imo_number": "9228655",
+      "location": "Strait of Hormuz",
+      "description": "Damaged."
+    },
+    {
+      "date": "14 December",
+      "date_iso": "2026-12-14",
+      "vessel": "SS MERAK",
+      "imo_number": "9438016",
+      "location": "17NM northeast of Khasab, Oman",
+      "description": "Damaged."
+    },
+    {
+      "date": "14 December",
+      "date_iso": "2026-12-14",
+      "vessel": "ACERS",
+      "imo_number": "9301902",
+      "location": "11NM northeast of Limah, Oman",
+      "description": "Damaged."
+    },
+    {
+      "date": "14 December",
+      "date_iso": "2026-12-14",
+      "vessel": "AL KHARSAAH",
+      "imo_number": "9360881",
+      "location": "11NM west of Khasab, Oman",
+      "description": "Damaged."
+    },
+    {
+      "date": "13 December",
+      "date_iso": "2026-12-13",
+      "vessel": "AL SIDDEEQ",
+      "imo_number": "9853486",
+      "location": "Strait of Hormuz",
+      "description": "Damaged."
+    },
+    {
+      "date": "11 December",
+      "date_iso": "2026-12-11",
+      "vessel": "CAPTAIN LEON",
+      "imo_number": "9831206",
+      "location": "15NM northeast of Khasab, Oman",
+      "description": "Damaged (not the first time)."
+    },
+    {
+      "date": "7 December",
+      "date_iso": "2026-12-07",
+      "vessel": "TONGA PROSPERITY",
+      "imo_number": "9503237",
+      "location": "Strait of Hormuz",
+      "description": "Damaged."
+    },
+    {
       "date": "7 December",
       "date_iso": "2026-12-07",
       "vessel": "UMM SLAL",
       "imo_number": "9372731",
       "location": "9NM northeast of Khasab, Oman",
+      "description": "Damaged."
+    },
+    {
+      "date": "6 December",
+      "date_iso": "2026-12-06",
+      "vessel": "ALEXANDRA",
+      "imo_number": "9273260",
+      "location": "13NM east of Khor Fakkan, UAE",
       "description": "Damaged."
     },
     {
@@ -98,6 +170,14 @@
       "description": "Damaged."
     },
     {
+      "date": "25 November",
+      "date_iso": "2026-11-25",
+      "vessel": "KUN PENG",
+      "imo_number": "9272503",
+      "location": "Strait of Hormuz",
+      "description": "Damaged. One seafarer injured."
+    },
+    {
       "date": "23 November",
       "date_iso": "2026-11-23",
       "vessel": "ROMANIA PROSPERITY",
@@ -124,9 +204,33 @@
     {
       "date": "22 November",
       "date_iso": "2026-11-22",
+      "vessel": "CTI HELEN",
+      "imo_number": "9224661",
+      "location": "23NM northeast of Khor Fakkan",
+      "description": "Damaged."
+    },
+    {
+      "date": "22 November",
+      "date_iso": "2026-11-22",
       "vessel": "GM2",
       "imo_number": "9194660",
       "location": "Gulf of Oman",
+      "description": "Damaged."
+    },
+    {
+      "date": "21 November",
+      "date_iso": "2026-11-21",
+      "vessel": "TORKEL",
+      "imo_number": "9340635",
+      "location": "11NM north of Khasab, Oman",
+      "description": "Damaged."
+    },
+    {
+      "date": "21 November",
+      "date_iso": "2026-11-21",
+      "vessel": "ARINA",
+      "imo_number": "9248813",
+      "location": "17NM east of Khasab, Oman",
       "description": "Damaged."
     },
     {
@@ -1274,8 +1378,8 @@
       "description": "Four seafarers injured. Two seafarer fatalities."
     }
   ],
-  "retrieved": "2026-12-13",
-  "retrieved_at": "2026-12-13T04:20:34+00:00",
+  "retrieved": "2026-12-19",
+  "retrieved_at": "2026-12-19T08:49:38+00:00",
   "previous": {
     "totals": {
       "confirmed_incidents": 156,

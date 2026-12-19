@@ -1,31 +1,38 @@
 [
-  {
-    "no_incident": true,
-    "code": "NI-2026-12-17",
-    "title": "لا واقعة مسجّلة في المصادر الرسمية المفحوصة",
-    "event_kind": "no_incident",
-    "date": "2026-12-17",
+ {
+  "no_incident": true,
+  "code": "NI-2026-12-17",
+  "title": "لا واقعة مسجّلة في المصادر الرسمية المفحوصة",
+  "date": "2026-12-17",
+  "retrieved_at": "2026-12-17T04:00:00Z",
+  "sources_checked": [
+   {
+    "source_id": "ukmto_recent",
+    "source": "UKMTO — الحوادث الأخيرة",
+    "url": "https://www.ukmto.org/recent-incidents",
+    "invoked": true,
+    "result": "لا تحذير جديد بتاريخ 17/12/2026. التحذيرات السابقة لا تزال قائمة.",
     "retrieved_at": "2026-12-17T04:00:00Z",
-    "sources_checked": [
-      {
-        "source_id": "ukmto_recent",
-        "source": "UKMTO — الحوادث الأخيرة",
-        "url": "https://www.ukmto.org/recent-incidents",
-        "invoked": true,
-        "result": "لا تحذير جديد بتاريخ 17/12/2026. التحذيرات السابقة لا تزال قائمة.",
-        "retrieved_at": "2026-12-17T04:00:00Z",
-        "http_status": 200
-      },
-      {
-        "source_id": "imo_highlighted",
-        "source": "IMO — Highlighted incidents",
-        "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
-        "invoked": true,
-        "result": "العداد المعلن 171 حادثة مؤكدة، 27 وفاة بحارة، بتاريخ 17 ديسمبر 2026. فرق واحد مع الصفوف المستخرجة (عطل مصدر).",
-        "retrieved_at": "2026-12-17T04:00:00Z",
-        "http_status": 200
-      }
-    ],
-    "notes": "حجب حسابات X وgCaptain عطل معروف مُفصح عنه. سجل يومي مضاف لضمان استمرارية الدفتر."
-  }
+    "http_status": 200
+   },
+   {
+    "source_id": "imo_highlighted",
+    "source": "IMO — Highlighted incidents",
+    "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+    "invoked": true,
+    "result": "العداد المعلن 171 حادثة مؤكدة، 27 وفاة بحارة، بتاريخ 17 ديسمبر 2026. فرق واحد مع الصفوف المستخرجة (عطل مصدر).",
+    "retrieved_at": "2026-12-17T04:00:00Z",
+    "http_status": 200
+   }
+  ],
+  "notes": "حجب حسابات X وgCaptain عطل معروف مُفصح عنه. سجل يومي مضاف لضمان استمرارية الدفتر.",
+  "update_of": null,
+  "parent_id": null,
+  "duplicate_of": null,
+  "event_kind": "جديد",
+  "link_basis": "لا دليل رابط",
+  "link_evidence": "",
+  "link_status": "غير مرتبط",
+  "counts_as_new": true
+ }
 ]
